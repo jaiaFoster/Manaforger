@@ -1,0 +1,105 @@
+rune_id,name,parent_a,parent_b,ruling_a_pct,ruling_b_pct,proposed_scaffold,proposed_modifier,proposed_mode,confidence,basis,creator_reviewed,ink_share_a,shape_z_a,shape_z_b,status
+R0006,Life,Entropy,Order,51,49,Entropy,Order,"superimpose + symbolic addition (hand, gift dot)",low,ink share + shape evidence (creator: both inherited),True,0.494,0.63,0.29,PROVISIONAL - awaiting creator review
+R0007,Moon,Entropy,Manifest,57,43,Entropy,Manifest,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.62,-0.23,0.22,PROVISIONAL - awaiting creator review
+R0008,Change,Entropy,Time,56,44,Entropy,Time,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.578,-1.33,-1.57,PROVISIONAL - awaiting creator review
+R0009,Revoke,Entropy,Entropy,100,,Entropy,,"transform (self: subtractive cancellation, hollow core)",n/a,same parent twice,True,0.5,0.43,0.43,PROVISIONAL - awaiting creator review
+R0010,Eclipse,Revoke,Sun,37,63,Sun,Revoke,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.328,1.44,1.69,PROVISIONAL - awaiting creator review
+R0011,Sun,Order,Manifest,71,29,Order,Manifest,"transform (draw out circle, radiate fragments)",high,creator roles,True,0.625,0.27,0.2,PROVISIONAL - awaiting creator review
+R0012,Power,Order,Time,55,45,Order,Time,stack (inherited waves),low,ink share + shape evidence (creator: both inherited),True,0.584,-0.4,-0.06,PROVISIONAL - awaiting creator review
+R0013,Control,Order,Order,100,,Order,,"transform (self: focus, constricting ring)",n/a,same parent twice,True,0.5,1.24,1.24,PROVISIONAL - awaiting creator review
+R0014,Mold,Manifest,Manifest,100,,Manifest,,"transform (self: reorient, curve, drop focal dot)",n/a,same parent twice,True,0.5,0.13,0.13,PROVISIONAL - awaiting creator review
+R0015,Stagnancy,Time,Time,100,,Time,,"transform (self: close openness, angular, condense)",n/a,same parent twice,True,0.5,-1.17,-1.17,PROVISIONAL - awaiting creator review
+R0016,Speed,Stagnancy,Reverse,59,41,Stagnancy,Reverse,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.609,0.56,0.33,PROVISIONAL - awaiting creator review
+R0017,Reverse,Revoke,Time,62,38,Revoke,Time,transform (reflect/rotate scaffold on temporal axis),medium,creator roles,True,0.366,-0.65,-0.9,PROVISIONAL - awaiting creator review
+R0018,Death,Revoke,Life,20,80,Life,Revoke,transform (modifier weakens scaffold),high,creator roles,True,0.36,-0.2,-1.38,PROVISIONAL - awaiting creator review
+R0019,Revival,Reverse,Death,53,47,Reverse,Death,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.437,-1.0,-3.07,PROVISIONAL - awaiting creator review
+R0020,Undeath,Death,Revival,48,52,Revival,Death,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.493,-0.18,0.12,PROVISIONAL - awaiting creator review
+R0021,Energy,Sun,Power,52,48,Sun,Power,superimpose (rays + waves),low,ink share + shape evidence (creator: both inherited),True,0.563,-1.19,-0.62,PROVISIONAL - awaiting creator review
+R0022,Heat,Manifest,Energy,62,38,Manifest,Energy,attach (emission marks around scaffold),medium,creator roles,True,0.427,0.61,1.49,PROVISIONAL - awaiting creator review
+R0023,Light,Order,Energy,57,43,Order,Energy,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.555,0.14,-0.85,PROVISIONAL - awaiting creator review
+R0024,Beast,Nature,Life,53,47,Nature,Life,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.542,0.09,0.08,PROVISIONAL - awaiting creator review
+R0025,Darkness,Light,Revoke,80,20,Light,Revoke,transform (modifier suppresses scaffold),high,creator roles,True,0.526,-1.99,-0.34,PROVISIONAL - awaiting creator review
+R0026,Free,Revoke,Control,45,55,Control,Revoke,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.353,0.48,-0.94,PROVISIONAL - awaiting creator review
+R0027,Grow,Life,Change,57,43,Life,Change,transform (multiply curves along scaffold trajectory),low,creator roles,True,0.701,-0.86,-1.92,PROVISIONAL - awaiting creator review
+R0028,Nature,Life,Manifest,51,49,Life,Manifest,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.55,0.06,0.62,PROVISIONAL - awaiting creator review
+R0029,Cold,Heat,Reverse,57,43,Heat,Reverse,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.59,0.76,0.61,PROVISIONAL - awaiting creator review
+R0030,Ice,Cold,Manifest,49,51,Manifest,Cold,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.448,0.97,0.35,PROVISIONAL - awaiting creator review
+R0031,Water,Heat,Ice,51,49,Heat,Ice,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.396,4.79,2.39,PROVISIONAL - awaiting creator review
+R0032,Fire,Heat,Manifest,59,41,Heat,Manifest,replace-part (symbolic flame),medium,creator roles,True,0.495,6.3,2.7,PROVISIONAL - awaiting creator review
+R0033,Sphere,Mold,Moon,45,55,Moon,Mold,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.41,0.94,0.5,PROVISIONAL - awaiting creator review
+R0034,Direction,Speed,Control,80,20,Speed,Control,attach (directional modifier on scaffold),high,creator roles,True,0.442,0.86,1.41,PROVISIONAL - awaiting creator review
+R0035,Bind,Reverse,Free,49,51,Free,Reverse,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.41,1.62,0.27,PROVISIONAL - awaiting creator review
+R0037,Line,Direction,Mold,45,55,Mold,Direction,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.485,0.2,1.15,PROVISIONAL - awaiting creator review
+R0038,Square,Line,Grow,43,57,Grow,Line,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.451,0.25,1.12,PROVISIONAL - awaiting creator review
+R0039,Cube,Square,Change,89,11,Square,Change,transform (operator: extrude),high,creator roles,True,0.727,1.39,-0.31,PROVISIONAL - awaiting creator review
+R0040,Durability,Power,Control,43,57,Control,Power,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.464,-0.57,0.57,PROVISIONAL - awaiting creator review
+R0041,Triangle,Durability,Mold,54,46,Durability,Mold,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.565,0.48,0.55,PROVISIONAL - awaiting creator review
+R0042,Cone,Triangle,Sphere,50,50,Triangle,Sphere,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.398,1.28,-0.87,PROVISIONAL - awaiting creator review
+R0043,Circle,Sphere,Change,67,33,Sphere,Change,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.744,-0.66,-0.56,PROVISIONAL - awaiting creator review
+R0044,Column,Circle,Line,71,29,Circle,Line,inset or attach (small modifier) [heuristic],high,ink share + shape evidence,False,0.695,2.31,0.22,PROVISIONAL - awaiting creator review
+R0045,Target,Move,Direction,50,50,Move,Direction,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.508,0.48,0.55,PROVISIONAL - awaiting creator review
+R0046,Slow,Bind,Move,54,46,Bind,Move,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.531,-0.87,-1.48,PROVISIONAL - awaiting creator review
+R0047,Person,Order,Beast,51,49,Order,Beast,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.496,-0.69,-1.01,PROVISIONAL - awaiting creator review
+R0048,Mind,Person,Order,43,57,Order,Person,superimpose (curves organised),low,ink share + shape evidence (creator: both inherited),True,0.406,0.11,0.12,PROVISIONAL - awaiting creator review
+R0049,Ego,Mind,Entropy,62,38,Mind,Entropy,attach (fragments on scaffold),medium,creator roles,True,0.459,2.96,0.65,PROVISIONAL - awaiting creator review
+R0050,Self,Ego,Control,56,44,Ego,Control,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.594,0.79,0.85,PROVISIONAL - awaiting creator review
+R0051,This,Self,Manifest,76,24,Self,Manifest,enclose (pointed boundary around scaffold),high,creator roles,True,0.563,1.19,0.53,PROVISIONAL - awaiting creator review
+R0052,Plant,Grow,Nature,43,57,Nature,Grow,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.36,1.45,0.64,PROVISIONAL - awaiting creator review
+R0053,Entangled,Bind,Ego,43,57,Ego,Bind,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.374,-0.18,-0.77,PROVISIONAL - awaiting creator review
+R0054,Store,Stagnancy,Control,42,58,Control,Stagnancy,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.457,0.6,2.13,PROVISIONAL - awaiting creator review
+R0055,Material,Mold,Nature,47,53,Nature,Mold,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.409,0.06,-0.77,PROVISIONAL - awaiting creator review
+R0056,Violence,Death,Darkness,56,44,Death,Darkness,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.568,-0.39,-0.65,PROVISIONAL - awaiting creator review
+R0057,Harm,Violence,Manifest,62,38,Violence,Manifest,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.564,3.19,0.82,PROVISIONAL - awaiting creator review
+R0058,Destroy,Manifest,Revoke,57,43,Manifest,Revoke,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.593,0.57,0.5,PROVISIONAL - awaiting creator review
+R0059,Circumvent,Destroy,Journey,55,45,Destroy,Journey,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.561,1.66,1.36,PROVISIONAL - awaiting creator review
+R0060,Destination,Target,Journey,35,65,Journey,Target,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.436,-0.48,2.85,PROVISIONAL - awaiting creator review
+R0061,Journey,Time,Move,46,54,Move,Time,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.55,1.64,3.75,PROVISIONAL - awaiting creator review
+R0062,Sight,Light,Mind,36,64,Mind,Light,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.356,-0.28,0.66,PROVISIONAL - awaiting creator review
+R0063,Thought,Ego,Order,53,47,Ego,Order,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.525,0.34,0.05,PROVISIONAL - awaiting creator review
+R0064,Increase,Change,Light,45,55,Light,Change,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.406,-0.12,-0.42,PROVISIONAL - awaiting creator review
+R0065,Vibration,Entangled,Move,41,59,Move,Entangled,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.428,-1.81,-0.67,PROVISIONAL - awaiting creator review
+R0066,Sound,Mind,Vibration,56,44,Mind,Vibration,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.563,1.79,1.39,PROVISIONAL - awaiting creator review
+R0067,Lightning,Energy,Lost,49,51,Lost,Energy,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.51,0.12,0.65,PROVISIONAL - awaiting creator review
+R0068,Lost,Destination,Revoke,63,37,Destination,Revoke,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.707,1.14,1.56,PROVISIONAL - awaiting creator review
+R0069,Storm,Lightning,Nature,41,59,Nature,Lightning,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.427,0.43,1.36,PROVISIONAL - awaiting creator review
+R0070,Soul,Ego,Energy,59,41,Ego,Energy,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.579,-0.94,-1.74,PROVISIONAL - awaiting creator review
+R0071,Vessel,Store,Soul,57,43,Store,Soul,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.562,-0.73,-1.38,PROVISIONAL - awaiting creator review
+R0072,Repair,Destroy,Reverse,61,39,Destroy,Reverse,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.714,0.09,1.11,PROVISIONAL - awaiting creator review
+R0073,Goal,Destination,Mind,54,46,Destination,Mind,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.546,-1.05,-1.15,PROVISIONAL - awaiting creator review
+R0074,Electricity,Lightning,Entropy,41,59,Entropy,Lightning,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.398,-0.87,-0.29,PROVISIONAL - awaiting creator review
+R0075,Idea,Thought,Increase,53,47,Thought,Increase,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.512,1.23,0.54,PROVISIONAL - awaiting creator review
+R0076,Liquid,Mold,Water,36,64,Water,Mold,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.268,0.64,0.09,PROVISIONAL - awaiting creator review
+R0077,Blood,Liquid,Beast,43,57,Beast,Liquid,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.334,2.78,1.45,PROVISIONAL - awaiting creator review
+R0078,Name,Ego,Manifest,59,41,Ego,Manifest,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.648,-0.42,-0.11,PROVISIONAL - awaiting creator review
+R0079,Copy,Increase,Increase,100,,Increase,,transform (self),n/a,same parent twice,False,0.5,-0.35,-0.35,PROVISIONAL - awaiting creator review
+R0081,Community,People,Idea,43,57,Idea,People,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.407,0.82,0.86,PROVISIONAL - awaiting creator review
+R0082,Government,Control,Community,40,60,Community,Control,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.429,-0.33,1.02,PROVISIONAL - awaiting creator review
+R0083,Family,Blood,Mind,52,48,Blood,Mind,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.488,2.32,1.49,PROVISIONAL - awaiting creator review
+R0084,Dissect,Destroy,Bind,56,44,Destroy,Bind,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.607,0.17,0.67,PROVISIONAL - awaiting creator review
+R0085,Love,Dissect,Family,40,60,Family,Dissect,superimpose (stronger entropic elements),medium,ink share + shape evidence (creator: both inherited),True,0.448,-0.73,1.11,PROVISIONAL - awaiting creator review
+R0086,Apathy,Love,Reverse,55,45,Love,Reverse,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.568,-0.94,-1.04,PROVISIONAL - awaiting creator review
+R0087,Weakness,Fear,Self,44,56,Self,Fear,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.379,0.07,-0.54,PROVISIONAL - awaiting creator review
+R0088,Fear,Dissect,Violence,47,53,Violence,Dissect,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.465,-0.34,-0.21,PROVISIONAL - awaiting creator review
+R0089,Trust,Dissect,Love,54,46,Dissect,Love,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.557,-0.12,-0.06,PROVISIONAL - awaiting creator review
+R0090,Strength,Love,Self,45,55,Self,Love,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.41,-1.59,-1.92,PROVISIONAL - awaiting creator review
+R0091,Courage,Love,Power,41,59,Power,Love,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.45,0.49,2.19,PROVISIONAL - awaiting creator review
+R0092,Intent,Goal,Move,52,48,Goal,Move,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.482,-1.64,-2.59,PROVISIONAL - awaiting creator review
+R0093,Succeed,Destination,Intent,62,38,Destination,Intent,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.651,-0.88,-1.13,PROVISIONAL - awaiting creator review
+R0094,Obtain,Succeed,Manifest,52,48,Succeed,Manifest,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.497,-0.28,-0.85,PROVISIONAL - awaiting creator review
+R0095,Void,Apathy,Manifest,42,58,Manifest,Apathy,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.405,-0.27,0.04,PROVISIONAL - awaiting creator review
+R0096,Apprehension,Weakness,Stagnancy,46,54,Stagnancy,Weakness,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.463,-0.81,-0.43,PROVISIONAL - awaiting creator review
+R0097,Envy,Intent,Steal,49,51,Steal,Intent,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.478,0.66,0.58,PROVISIONAL - awaiting creator review
+R0098,Hostility,Intent,Violence,41,59,Violence,Intent,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.408,0.32,1.13,PROVISIONAL - awaiting creator review
+R0099,Exploit,Hostility,Obtain,48,52,Obtain,Hostility,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.475,-1.0,-1.06,PROVISIONAL - awaiting creator review
+R0100,Steal,Exploit,Obtain,46,54,Obtain,Exploit,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.426,0.4,0.15,PROVISIONAL - awaiting creator review
+R0101,Give,Steal,Reverse,55,45,Steal,Reverse,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.588,0.48,0.69,PROVISIONAL - awaiting creator review
+R0102,Dedicate,Give,Self,44,56,Self,Give,juxtapose or stack [heuristic],low,ink share + shape evidence,False,0.456,0.15,0.9,PROVISIONAL - awaiting creator review
+R0103,Steam,Water,Fire,69,31,Water,Fire,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.713,-0.39,-1.41,PROVISIONAL - awaiting creator review
+R0104,Earth,Nature,Nature,100,,Nature,,transform (self),n/a,same parent twice,False,0.5,0.51,0.51,PROVISIONAL - awaiting creator review
+R0105,Mud,Water,Earth,67,33,Water,Earth,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.745,-1.08,-0.98,PROVISIONAL - awaiting creator review
+R0106,Ceramic,Heat,Mud,55,45,Heat,Mud,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.526,-0.46,-1.37,PROVISIONAL - awaiting creator review
+R0107,Ichor,Liquid,Energy,36,64,Energy,Liquid,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.388,-3.69,-1.93,PROVISIONAL - awaiting creator review
+R0108,Ocean,Water,Life,66,34,Water,Life,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.691,-1.58,-2.24,PROVISIONAL - awaiting creator review
+R0109,Thunder,Sound,Lightning,64,36,Sound,Lightning,juxtapose or stack [heuristic],medium,ink share + shape evidence,False,0.652,0.12,-0.74,PROVISIONAL - awaiting creator review
+R0110,Hinder,Grow,Slow,46,54,Slow,Grow,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.467,-0.65,-0.19,PROVISIONAL - awaiting creator review
+R0111,Ignorance,Fear,Hostility,47,53,Hostility,Fear,superimpose / balanced blend [heuristic],low,ink share + shape evidence,False,0.456,-0.34,-0.35,PROVISIONAL - awaiting creator review
