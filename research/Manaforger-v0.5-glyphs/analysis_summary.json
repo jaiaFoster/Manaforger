@@ -1,0 +1,147 @@
+{
+  "runes": 111,
+  "pair_count": 6105,
+  "parent_edges_tested": 203,
+  "parent_top10_count": 32,
+  "parent_mean_distance": 5.994284729064039,
+  "all_pair_mean_distance": 6.3366382800982795,
+  "top10_random_expectation_fraction": 0.09090909090909091,
+  "top10_parent_fraction": 0.15763546798029557,
+  "closest_parent_edges": [
+    {
+      "child": "R0042",
+      "child_name": "Cone",
+      "parent": "R0041",
+      "parent_name": "Triangle",
+      "distance": 2.5325,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0051",
+      "child_name": "This",
+      "parent": "R0050",
+      "parent_name": "Self",
+      "distance": 2.701,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0077",
+      "child_name": "Blood",
+      "parent": "R0076",
+      "parent_name": "Liquid",
+      "distance": 2.9357,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0060",
+      "child_name": "Destination",
+      "parent": "R0045",
+      "parent_name": "Target",
+      "distance": 3.2661,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0048",
+      "child_name": "Mind",
+      "parent": "R0003",
+      "parent_name": "Order",
+      "distance": 3.3984,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0105",
+      "child_name": "Mud",
+      "parent": "R0104",
+      "parent_name": "Earth",
+      "distance": 3.4031,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0101",
+      "child_name": "Give",
+      "parent": "R0100",
+      "parent_name": "Steal",
+      "distance": 3.4354,
+      "rank_of_110": 5,
+      "top_10": true
+    },
+    {
+      "child": "R0067",
+      "child_name": "Lightning",
+      "parent": "R0068",
+      "parent_name": "Lost",
+      "distance": 3.5,
+      "rank_of_110": 4,
+      "top_10": true
+    },
+    {
+      "child": "R0068",
+      "child_name": "Lost",
+      "parent": "R0009",
+      "parent_name": "Revoke",
+      "distance": 3.5684,
+      "rank_of_110": 8,
+      "top_10": true
+    },
+    {
+      "child": "R0022",
+      "child_name": "Heat",
+      "parent": "R0004",
+      "parent_name": "Manifest",
+      "distance": 3.5783,
+      "rank_of_110": 5,
+      "top_10": true
+    },
+    {
+      "child": "R0084",
+      "child_name": "Dissect",
+      "parent": "R0035",
+      "parent_name": "Bind",
+      "distance": 3.6101,
+      "rank_of_110": 8,
+      "top_10": true
+    },
+    {
+      "child": "R0039",
+      "child_name": "Cube",
+      "parent": "R0038",
+      "parent_name": "Square",
+      "distance": 3.6517,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0081",
+      "child_name": "Community",
+      "parent": "R0075",
+      "parent_name": "Idea",
+      "distance": 3.6517,
+      "rank_of_110": 9,
+      "top_10": true
+    },
+    {
+      "child": "R0011",
+      "child_name": "Sun",
+      "parent": "R0003",
+      "parent_name": "Order",
+      "distance": 3.6575,
+      "rank_of_110": 1,
+      "top_10": true
+    },
+    {
+      "child": "R0049",
+      "child_name": "Ego",
+      "parent": "R0002",
+      "parent_name": "Entropy",
+      "distance": 3.7249,
+      "rank_of_110": 8,
+      "top_10": true
+    }
+  ]
+}

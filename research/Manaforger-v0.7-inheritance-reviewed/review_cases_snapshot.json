@@ -1,0 +1,1173 @@
+{
+  "cases": [
+    {
+      "id": "G01",
+      "rune_id": "R0006",
+      "name": "Life",
+      "group": "Foundational synthesis",
+      "observation": "The central dot and two uneven, roughly upright curved structures look like an organized arrangement with disruption retained.",
+      "question": "Is Life an intentionally organized version of Entropy, a blend of Order and Entropy motifs, or a new shape that conveys their balance? Which parent supplies the dot or surrounding strokes?",
+      "references": [],
+      "parents": [
+        "R0002",
+        "R0003"
+      ],
+      "recipe": [
+        "Entropy",
+        "Order"
+      ],
+      "descendants": 58,
+      "signature": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "definition": "An organized existence sustained through dynamic transformation.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          128.53125,
+          404.4375,
+          166.21875,
+          435.9375
+        ],
+        "pdf_path_seqnos": [
+          274,
+          280,
+          281,
+          282,
+          283,
+          284
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "26",
+          "whole_rank": "51",
+          "local_rank": "5",
+          "fused_rank": "31",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Order",
+          "compound_rank": "91",
+          "whole_rank": "15",
+          "local_rank": "80",
+          "fused_rank": "55",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "rune_id": "R0009",
+      "name": "Revoke",
+      "group": "Foundation amplification",
+      "observation": "A central ring is flanked by interrupted curved strokes; it does not resemble a doubled copy of Entropy.",
+      "question": "Does doubling Entropy intensify the curved fragmentation, remove/simplify parts, or produce a distinct visual operation? Is the ring a focal anchor?",
+      "references": [],
+      "parents": [
+        "R0002"
+      ],
+      "recipe": [
+        "Entropy",
+        "Entropy"
+      ],
+      "descendants": 63,
+      "signature": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "definition": "Removal or cancellation of an existing state or property.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          341.4375,
+          422.71875,
+          379.6875,
+          454.78125
+        ],
+        "pdf_path_seqnos": [
+          353,
+          354,
+          355
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "43",
+          "whole_rank": "83",
+          "local_rank": "38",
+          "fused_rank": "94",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "rune_id": "R0013",
+      "name": "Control",
+      "group": "Foundation amplification",
+      "observation": "A pointed enclosure around a dot and a stable base replace the rectangular arrangement of Order.",
+      "question": "Does compounding Order intentionally reorganize strokes around a focus and close a boundary? Is the pointed silhouette meaningful or simply a design choice?",
+      "references": [],
+      "parents": [
+        "R0003"
+      ],
+      "recipe": [
+        "Order",
+        "Order"
+      ],
+      "descendants": 48,
+      "signature": [
+        0,
+        2,
+        0,
+        0
+      ],
+      "definition": "Regulation, arrangement or constraint that makes a state more ordered.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          288.84375,
+          520.3125,
+          336.65625,
+          551.8125
+        ],
+        "pdf_path_seqnos": [
+          190,
+          195,
+          203
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "34",
+          "whole_rank": "42",
+          "local_rank": "93",
+          "fused_rank": "25",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G04",
+      "rune_id": "R0014",
+      "name": "Mold",
+      "group": "Foundation amplification",
+      "observation": "The triangular outline resembles Manifest, but the focal mark is replaced by or relocated toward a small loop at the lower corner.",
+      "question": "Is molding shown by transforming the Manifest triangle itself or by changing where its focal element sits? Which features must survive?",
+      "references": [],
+      "parents": [
+        "R0004"
+      ],
+      "recipe": [
+        "Manifest",
+        "Manifest"
+      ],
+      "descendants": 19,
+      "signature": [
+        0,
+        0,
+        2,
+        0
+      ],
+      "definition": "Shaping or reshaping an already manifested thing into a defined configuration.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          370.96875,
+          524.8125,
+          408.65625,
+          556.3125
+        ],
+        "pdf_path_seqnos": [
+          321
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "100",
+          "whole_rank": "78",
+          "local_rank": "3",
+          "fused_rank": "97",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G05",
+      "rune_id": "R0015",
+      "name": "Stagnancy",
+      "group": "Foundation amplification",
+      "observation": "The opposed curves of Time become an asymmetric hook-like form with a dot. Compound rank is high while whole-glyph rank is weaker.",
+      "question": "Is this a deliberate restriction or collapse of temporal flow, or is the hook an independent motif? How does Time compounded visually slow down?",
+      "references": [],
+      "parents": [
+        "R0005"
+      ],
+      "recipe": [
+        "Time",
+        "Time"
+      ],
+      "descendants": 27,
+      "signature": [
+        0,
+        0,
+        0,
+        2
+      ],
+      "definition": "Slowed temporal progression arising from compounded Time; not necessarily a complete stop.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          427.78125,
+          524.25,
+          465.46875,
+          555.75
+        ],
+        "pdf_path_seqnos": [
+          317,
+          318,
+          319,
+          320
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Time",
+          "compound_rank": "1",
+          "whole_rank": "27",
+          "local_rank": "15",
+          "fused_rank": "2",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G06",
+      "rune_id": "R0012",
+      "name": "Power",
+      "group": "Foundation synthesis",
+      "observation": "Stacked wave-like strokes retain a central focus and apparent directional symmetry; whole-glyph ranks are stronger than compound ranks.",
+      "question": "Are the waves inherited from Time, Order, or an original motif for inert energy? Is the shape intended to express stored potential rather than emitted energy?",
+      "references": [
+        "R0021"
+      ],
+      "parents": [
+        "R0003",
+        "R0005"
+      ],
+      "recipe": [
+        "Order",
+        "Time"
+      ],
+      "descendants": 49,
+      "signature": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "definition": "Capacity to exert influence or sustain an effect.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          205.875,
+          510.75,
+          254.25,
+          542.25
+        ],
+        "pdf_path_seqnos": [
+          211,
+          214,
+          215
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "88",
+          "whole_rank": "4",
+          "local_rank": "24",
+          "fused_rank": "43",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Time",
+          "compound_rank": "31",
+          "whole_rank": "6",
+          "local_rank": "62",
+          "fused_rank": "9",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G07",
+      "rune_id": "R0017",
+      "name": "Reverse",
+      "group": "Transformation",
+      "observation": "Two opposed arcs surround a central ring. The Revoke compound match is strong but its whole-glyph match is weak.",
+      "question": "Does Reverse intentionally reflect or rotate a Revoke fragment, with Time providing the opposed arcs? Which axis or arrangement matters?",
+      "references": [],
+      "parents": [
+        "R0009",
+        "R0005"
+      ],
+      "recipe": [
+        "Revoke",
+        "Time"
+      ],
+      "descendants": 54,
+      "signature": [
+        2,
+        0,
+        0,
+        1
+      ],
+      "definition": "Mirroring or inversion toward an opposite state, direction or effect; can also undo a condition in context.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          207.84375,
+          602.4375,
+          245.53125,
+          633.9375
+        ],
+        "pdf_path_seqnos": [
+          153,
+          154,
+          155
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Time",
+          "compound_rank": "34",
+          "whole_rank": "48",
+          "local_rank": "36",
+          "fused_rank": "50",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "1",
+          "whole_rank": "64",
+          "local_rank": "21",
+          "fused_rank": "28",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G08",
+      "rune_id": "R0018",
+      "name": "Death",
+      "group": "Foundation weighting",
+      "observation": "The dot and enclosing/curled outline differ substantially from Revoke; Life ranks closer overall despite Revoke being pure Entropy.",
+      "question": "Does Death retain Life as the main visual scaffold and modify it with Revoke, or should its 75% Entropy ancestry dominate a different motif? Is this an example of meaning overriding raw concentration?",
+      "references": [],
+      "parents": [
+        "R0009",
+        "R0006"
+      ],
+      "recipe": [
+        "Revoke",
+        "Life"
+      ],
+      "descendants": 14,
+      "signature": [
+        3,
+        1,
+        0,
+        0
+      ],
+      "definition": "Termination of the state of being alive.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          293.34375,
+          608.0625,
+          331.03125,
+          639.5625
+        ],
+        "pdf_path_seqnos": [
+          149,
+          150,
+          151,
+          152
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Life",
+          "compound_rank": "22",
+          "whole_rank": "23",
+          "local_rank": "37",
+          "fused_rank": "8",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "101",
+          "whole_rank": "94",
+          "local_rank": "79",
+          "fused_rank": "106",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G09",
+      "rune_id": "R0011",
+      "name": "Sun",
+      "group": "Foundational synthesis",
+      "observation": "A central round shape with outward rays contrasts with Moon’s paired circular contours; Order is close by whole-glyph ranking, not compound ranking.",
+      "question": "Which parts of Sun and Moon intentionally express the Order/Entropy opposition? Does Manifest contribute the central celestial form or an actual inherited stroke?",
+      "references": [
+        "R0007"
+      ],
+      "parents": [
+        "R0003",
+        "R0004"
+      ],
+      "recipe": [
+        "Order",
+        "Manifest"
+      ],
+      "descendants": 47,
+      "signature": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "definition": "The solar concept or source of illumination and energetic presence, the mythological counterpart of the Moon.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          128.8125,
+          505.6875,
+          167.0625,
+          537.1875
+        ],
+        "pdf_path_seqnos": [
+          221
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "34",
+          "whole_rank": "1",
+          "local_rank": "23",
+          "fused_rank": "7",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "95",
+          "whole_rank": "82",
+          "local_rank": "45",
+          "fused_rank": "100",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G10",
+      "rune_id": "R0021",
+      "name": "Energy",
+      "group": "Resource imagery",
+      "observation": "Curved, partly separated elements surround a center; both parents are less obvious in the complete glyph.",
+      "question": "Do Sun’s rays and Power’s waves combine into an outward-acting pattern? Is the apparent fragmentation energetic motion rather than Entropy?",
+      "references": [],
+      "parents": [
+        "R0011",
+        "R0012"
+      ],
+      "recipe": [
+        "Sun",
+        "Power"
+      ],
+      "descendants": 45,
+      "signature": [
+        0,
+        2,
+        1,
+        1
+      ],
+      "definition": "Capacity to produce activity or effects.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          205.875,
+          76.21875,
+          244.125,
+          108.28125
+        ],
+        "pdf_path_seqnos": [
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          210
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Sun",
+          "compound_rank": "38",
+          "whole_rank": "30",
+          "local_rank": "76",
+          "fused_rank": "21",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Power",
+          "compound_rank": "8",
+          "whole_rank": "54",
+          "local_rank": "90",
+          "fused_rank": "14",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G11",
+      "rune_id": "R0022",
+      "name": "Heat",
+      "group": "Compound versus whole disagreement",
+      "observation": "A triangular motif surrounded by small separated marks. Manifest is rank 5 by whole shape while Energy is rank 5 by compound comparison.",
+      "question": "Does Manifest provide the triangle while Energy contributes surrounding marks? Are the surrounding marks heat emission rather than Entropy?",
+      "references": [],
+      "parents": [
+        "R0004",
+        "R0021"
+      ],
+      "recipe": [
+        "Manifest",
+        "Energy"
+      ],
+      "descendants": 18,
+      "signature": [
+        0,
+        2,
+        2,
+        1
+      ],
+      "definition": "Manifested thermal energy or warmth.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          291.9375,
+          87.75,
+          330.1875,
+          119.25
+        ],
+        "pdf_path_seqnos": [
+          143,
+          150,
+          151,
+          152,
+          153,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "91",
+          "whole_rank": "5",
+          "local_rank": "39",
+          "fused_rank": "46",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Energy",
+          "compound_rank": "5",
+          "whole_rank": "52",
+          "local_rank": "69",
+          "fused_rank": "13",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G12",
+      "rune_id": "R0025",
+      "name": "Darkness",
+      "group": "Opposition",
+      "observation": "The dark filled fan-like form echoes Light’s radiant arrangement, but the fill and orientation differ.",
+      "question": "Is Darkness intentionally a reflected, filled, compressed or suppressed form of Light? Does Revoke contribute visible geometry or only the operation?",
+      "references": [],
+      "parents": [
+        "R0023",
+        "R0009"
+      ],
+      "recipe": [
+        "Light",
+        "Revoke"
+      ],
+      "descendants": 12,
+      "signature": [
+        2,
+        3,
+        1,
+        1
+      ],
+      "definition": "Absence or suppression of illumination.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          92.25,
+          198.28125,
+          140.625,
+          230.34375
+        ],
+        "pdf_path_seqnos": [
+          100,
+          109,
+          110,
+          111,
+          112,
+          113
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "101",
+          "whole_rank": "64",
+          "local_rank": "37",
+          "fused_rank": "95",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Light",
+          "compound_rank": "1",
+          "whole_rank": "35",
+          "local_rank": "50",
+          "fused_rank": "8",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G13",
+      "rune_id": "R0027",
+      "name": "Grow",
+      "group": "Positive inheritance control",
+      "observation": "A cluster of upward curved strokes; Life ranks highly under both analyses.",
+      "question": "Are Life’s upright curves extended/reoriented by Change to suggest growth? Which aspect of Change is retained, if any?",
+      "references": [],
+      "parents": [
+        "R0006",
+        "R0008"
+      ],
+      "recipe": [
+        "Life",
+        "Change"
+      ],
+      "descendants": 4,
+      "signature": [
+        2,
+        1,
+        0,
+        1
+      ],
+      "definition": "Development or increase of living existence.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          329.90625,
+          215.71875,
+          367.59375,
+          247.78125
+        ],
+        "pdf_path_seqnos": [
+          86,
+          87,
+          88,
+          89
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Life",
+          "compound_rank": "2",
+          "whole_rank": "5",
+          "local_rank": "17",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        },
+        {
+          "parent_name": "Change",
+          "compound_rank": "",
+          "whole_rank": "107",
+          "local_rank": "19",
+          "fused_rank": "109",
+          "cross_check": "compound unavailable; whole-only fallback"
+        }
+      ]
+    },
+    {
+      "id": "G14",
+      "rune_id": "R0048",
+      "name": "Mind",
+      "group": "Positive inheritance control",
+      "observation": "Nested curved boundaries surround a dark focal dot. Order ranks first by whole glyph and third by compound.",
+      "question": "Does Order supply the enclosing organization while Person supplies the central entity? Is the transition from rectangular to curved enclosure intentional?",
+      "references": [],
+      "parents": [
+        "R0047",
+        "R0003"
+      ],
+      "recipe": [
+        "Person",
+        "Order"
+      ],
+      "descendants": 35,
+      "signature": [
+        2,
+        4,
+        1,
+        0
+      ],
+      "definition": "The faculty of cognition and mental experience.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          321.46875,
+          80.4375,
+          359.15625,
+          111.9375
+        ],
+        "pdf_path_seqnos": [
+          603,
+          604,
+          605,
+          606,
+          607,
+          608
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "3",
+          "whole_rank": "1",
+          "local_rank": "35",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        },
+        {
+          "parent_name": "Person",
+          "compound_rank": "22",
+          "whole_rank": "58",
+          "local_rank": "32",
+          "fused_rank": "58",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G15",
+      "rune_id": "R0049",
+      "name": "Ego",
+      "group": "Foundation concentration",
+      "observation": "A Mind-like enclosure remains beneath additional irregular curved/fragmented marks. Entropy ranks better than Mind in both comparison channels.",
+      "question": "Are the added fragments deliberately an Entropy contribution surrounding a retained Mind scaffold? Does the extra Entropy change the structure itself or decorate its boundary?",
+      "references": [],
+      "parents": [
+        "R0048",
+        "R0002"
+      ],
+      "recipe": [
+        "Mind",
+        "Entropy"
+      ],
+      "descendants": 17,
+      "signature": [
+        3,
+        4,
+        1,
+        0
+      ],
+      "definition": "The individuating and chaotic aspect of Mind, contrasted with ordered thought.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          432.0,
+          86.0625,
+          470.25,
+          117.5625
+        ],
+        "pdf_path_seqnos": [
+          668,
+          669,
+          670,
+          671,
+          672,
+          673,
+          674,
+          696,
+          697,
+          698,
+          699
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "33",
+          "whole_rank": "8",
+          "local_rank": "19",
+          "fused_rank": "5",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Mind",
+          "compound_rank": "101",
+          "whole_rank": "12",
+          "local_rank": "101",
+          "fused_rank": "60",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G16",
+      "rune_id": "R0051",
+      "name": "This",
+      "group": "Positive inheritance control",
+      "observation": "A Self-like focal center is surrounded by a pointed/diamond-like shape; Self ranks first in both comparisons.",
+      "question": "Is the outer pointed boundary inherited from Manifest while Self’s center is retained? Is this a general example of one parent supplying the scaffold and the other reshaping it?",
+      "references": [],
+      "parents": [
+        "R0050",
+        "R0004"
+      ],
+      "recipe": [
+        "Self",
+        "Manifest"
+      ],
+      "descendants": 0,
+      "signature": [
+        3,
+        6,
+        2,
+        0
+      ],
+      "definition": "The particular embodied or present referent; for a person, their own corporeal body.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          236.53125,
+          224.4375,
+          274.21875,
+          263.8125
+        ],
+        "pdf_path_seqnos": [
+          538,
+          539,
+          540,
+          541,
+          547
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "70",
+          "whole_rank": "36",
+          "local_rank": "33",
+          "fused_rank": "52",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Self",
+          "compound_rank": "1",
+          "whole_rank": "1",
+          "local_rank": "42",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        }
+      ]
+    },
+    {
+      "id": "G17",
+      "rune_id": "R0032",
+      "name": "Fire",
+      "group": "Physical imagery",
+      "observation": "A recognizable flame-like shape has a curved interior and a pointed upper stroke. Heat is close in fused ranking; Manifest is close by whole glyph.",
+      "question": "Which recognizable elements of Heat and Manifest naturally produce the flame? Is any part introduced for physical recognizability rather than inherited geometry?",
+      "references": [],
+      "parents": [
+        "R0022",
+        "R0004"
+      ],
+      "recipe": [
+        "Heat",
+        "Manifest"
+      ],
+      "descendants": 1,
+      "signature": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "definition": "The manifestation of heat as fire.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          426.9375,
+          367.875,
+          465.1875,
+          399.375
+        ],
+        "pdf_path_seqnos": [
+          282,
+          283
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "85",
+          "whole_rank": "2",
+          "local_rank": "73",
+          "fused_rank": "36",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Heat",
+          "compound_rank": "11",
+          "whole_rank": "13",
+          "local_rank": "109",
+          "fused_rank": "5",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G18",
+      "rune_id": "R0085",
+      "name": "Love",
+      "group": "Deep semantic abstraction",
+      "observation": "Upper curls and lower clustered curved marks differ from both parents as complete shapes. Family is closer by whole shape; Dissect is closer by compound shape.",
+      "question": "Is the glyph an extraction of Family’s essential bond, a transformation of Dissect’s fragmented geometry, or both? Which actual visible features trace to each parent?",
+      "references": [],
+      "parents": [
+        "R0084",
+        "R0083"
+      ],
+      "recipe": [
+        "Dissect",
+        "Family"
+      ],
+      "descendants": 5,
+      "signature": [
+        12,
+        12,
+        10,
+        4
+      ],
+      "definition": "The essential attachment that makes a family, regardless of blood relation.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 4,
+        "pdf_selection_box": [
+          438.75,
+          254.25,
+          477.0,
+          293.625
+        ],
+        "pdf_path_seqnos": [
+          909,
+          910,
+          911,
+          912,
+          913,
+          914,
+          915
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Family",
+          "compound_rank": "57",
+          "whole_rank": "10",
+          "local_rank": "19",
+          "fused_rank": "20",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Dissect",
+          "compound_rank": "36",
+          "whole_rank": "17",
+          "local_rank": "92",
+          "fused_rank": "13",
+          "cross_check": "no top-10 corroboration"
+        }
+      ]
+    },
+    {
+      "id": "G19",
+      "rune_id": "R0039",
+      "name": "Cube",
+      "group": "Dimensional transformation",
+      "observation": "The square outline and lower loop are visibly retained in a three-dimensional form. Square ranks first by whole glyph and eleventh by compound.",
+      "question": "Does Change contribute any actual motif or solely transform the Square into depth? Can the visual extension rule apply without copying the modifier glyph?",
+      "references": [],
+      "parents": [
+        "R0038",
+        "R0008"
+      ],
+      "recipe": [
+        "Square",
+        "Change"
+      ],
+      "descendants": 0,
+      "signature": [
+        5,
+        3,
+        2,
+        5
+      ],
+      "definition": "A three-dimensional cubic form.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          307.96875,
+          617.0625,
+          345.65625,
+          648.5625
+        ],
+        "pdf_path_seqnos": [
+          392
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Change",
+          "compound_rank": "",
+          "whole_rank": "110",
+          "local_rank": "80",
+          "fused_rank": "110",
+          "cross_check": "compound unavailable; whole-only fallback"
+        },
+        {
+          "parent_name": "Square",
+          "compound_rank": "11",
+          "whole_rank": "1",
+          "local_rank": "24",
+          "fused_rank": "3",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ]
+    },
+    {
+      "id": "G20",
+      "rune_id": "R0034",
+      "name": "Direction",
+      "group": "Compound versus whole disagreement",
+      "observation": "An eye-like outline with a focus and trailing strokes. Control is first by compound rank but 77th by whole rank; Speed is seventh by whole rank.",
+      "question": "Does Control supply the focus or constraint while Speed supplies the flowing trajectory? Which elements are intended as inheritance versus new direction imagery?",
+      "references": [
+        "R0036"
+      ],
+      "parents": [
+        "R0016",
+        "R0013"
+      ],
+      "recipe": [
+        "Speed",
+        "Control"
+      ],
+      "descendants": 22,
+      "signature": [
+        2,
+        2,
+        0,
+        3
+      ],
+      "definition": "Orientation or course along which something may proceed.",
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          205.875,
+          485.71875,
+          254.25,
+          517.78125
+        ],
+        "pdf_path_seqnos": [
+          441,
+          442
+        ]
+      },
+      "ranks": [
+        {
+          "parent_name": "Control",
+          "compound_rank": "1",
+          "whole_rank": "77",
+          "local_rank": "7",
+          "fused_rank": "28",
+          "cross_check": "compound-only top-10; inspect"
+        },
+        {
+          "parent_name": "Speed",
+          "compound_rank": "15",
+          "whole_rank": "7",
+          "local_rank": "51",
+          "fused_rank": "5",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ]
+    }
+  ]
+}

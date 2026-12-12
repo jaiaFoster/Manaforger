@@ -1,0 +1,107 @@
+{
+  "runes": 111,
+  "compound_observations": 723,
+  "counts_by_type": {
+    "enclosed_focal_point": 8,
+    "focal_surround": 63,
+    "mirrored_curve_pair": 423,
+    "fragmented_curve_pair": 156,
+    "radial_arrangement": 25,
+    "spiral_candidate": 37,
+    "triangular_enclosure": 11
+  },
+  "runes_with_observation": 101,
+  "pair_templates": 2144,
+  "runes_with_pairs": 109,
+  "active_edges": 203,
+  "common_edges": 191,
+  "top10": {
+    "compound_rank": 41,
+    "whole_rank": 30,
+    "local_rank": 24,
+    "fused_rank": 43
+  },
+  "both_top10": 6,
+  "either_top10": 65,
+  "random_expected": 17.363636363636363,
+  "unavailable_compound_edges": 9,
+  "top_examples": [
+    {
+      "child": "R0027",
+      "child_name": "Grow",
+      "parent": "R0006",
+      "parent_name": "Life",
+      "compound_rank": 2,
+      "whole_rank": 5,
+      "local_rank": 17,
+      "fused_rank": 1,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0042",
+      "child_name": "Cone",
+      "parent": "R0041",
+      "parent_name": "Triangle",
+      "compound_rank": 1,
+      "whole_rank": 1,
+      "local_rank": 97,
+      "fused_rank": 1,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0048",
+      "child_name": "Mind",
+      "parent": "R0003",
+      "parent_name": "Order",
+      "compound_rank": 3,
+      "whole_rank": 1,
+      "local_rank": 35,
+      "fused_rank": 1,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0051",
+      "child_name": "This",
+      "parent": "R0050",
+      "parent_name": "Self",
+      "compound_rank": 1,
+      "whole_rank": 1,
+      "local_rank": 42,
+      "fused_rank": 1,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0070",
+      "child_name": "Soul",
+      "parent": "R0049",
+      "parent_name": "Ego",
+      "compound_rank": 6,
+      "whole_rank": 9,
+      "local_rank": 75,
+      "fused_rank": 1,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0081",
+      "child_name": "Community",
+      "parent": "R0075",
+      "parent_name": "Idea",
+      "compound_rank": 2,
+      "whole_rank": 9,
+      "local_rank": 5,
+      "fused_rank": 2,
+      "cross_check": "corroborated top-10"
+    },
+    {
+      "child": "R0105",
+      "child_name": "Mud",
+      "parent": "R0104",
+      "parent_name": "Earth",
+      "compound_rank": 10,
+      "whole_rank": 1,
+      "local_rank": null,
+      "fused_rank": 2,
+      "cross_check": "corroborated top-10"
+    }
+  ]
+}

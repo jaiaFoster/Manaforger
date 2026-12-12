@@ -1,0 +1,100 @@
+{
+  "scope_order": [
+    "tertiary",
+    "secondary",
+    "primary",
+    "target"
+  ],
+  "target": "center",
+  "primary": "top",
+  "secondary": "bottom right",
+  "tertiary": "bottom left",
+  "same_zone_semantics": {
+    "mode": "joint_as_one",
+    "sequence_significant": false,
+    "binary_grouping_significant": false,
+    "risk": "uncertain and chaotic; unquantified",
+    "does_not_imply_library_recipe": true
+  },
+  "special_patterns": {
+    "grammar_invariant": true,
+    "may_offer_additional_rune_spaces_or_benefits": true,
+    "specific_lobe_mapping": null
+  },
+  "source": "creator explanation; Class.pdf p16; operational review Q01–Q08",
+  "note": "Scope is not execution order. Same-zone grouping does not establish commutativity or associativity of library recipes.",
+  "rules": [
+    {
+      "id": "Q01",
+      "title": "Same-zone combination",
+      "rule": "Runes in one zone are combined as if they were a single rune. Neither binary grouping nor sequence determines their interpretation. Such combinations are risky because of their uncertain and chaotic nature.",
+      "limits": "No deterministic mapping from an arbitrary group to a named library rune, probability of failure, or risk formula is established.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "the runes are combined as if it were one rune, no bianary or sequental anything matters. this is risky due to the uncertain and chaotic nature of it"
+    },
+    {
+      "id": "Q02",
+      "title": "Central target",
+      "rule": "The central rune can select an existing referent, specify creation, or identify a concept to affect, depending on the rune. Manifest generally creates something; Remote eye is an explicit example.",
+      "limits": "No universal target-resolution algorithm or creation cost is established.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "the answer is all three, depending on the central rune. in general, and in the remote eye spell, manifest creates something. "
+    },
+    {
+      "id": "Q03",
+      "title": "Fixed references",
+      "rule": "Self refers to the caster. This refers to the object bearing the inscription. Context does not override these referents.",
+      "limits": "Person versus Life eligibility and caster identity in unusual activation arrangements remain unspecified.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "self means caster, this is object bearing the inscription, context does not ovverride. "
+    },
+    {
+      "id": "Q04",
+      "title": "Reverse",
+      "rule": "Reverse generally requires a target or property to invert; it can rarely operate on its own, for example in a blood fountain matrix.",
+      "limits": "The blood fountain matrix was cited by the creator, not independently indexed here; the exception mechanism remains unspecified.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "generally it needs a target or property to invert. but in rare cases it can work on it's own like in a blood fountain matrix "
+    },
+    {
+      "id": "Q05",
+      "title": "Encoded conditions",
+      "rule": "Triggers, proximity, targeting and exceptions should be encoded in the inscription. Caster intent matters very little, if at all, unless encoded in the runic transcription.",
+      "limits": "The exact syntax for individual conditions is not established.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "all should be encoded. intent matters very little if at all unless it's part of the encoded runic transcribing"
+    },
+    {
+      "id": "Q06",
+      "title": "Magical resource states",
+      "rule": "Magic includes manifested and inert magic. Energy is magic already manifested (e.g. fire). Power is inert energy (e.g. aura or stored energy).",
+      "limits": "Accumulated Entropy, units, conversion laws and conservation are not established by this answer.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "magic is any form of magic whether it be manifested or inert. energy is a state of magic already manifested e.g. fire. power is inert energy e.g. aura or stored energy"
+    },
+    {
+      "id": "Q07",
+      "title": "Information and transfer",
+      "rule": "An Idea is a group of Thoughts. In Translator the intended effect is to leave a copy behind while moving the original. The creator describes Move as moving the source itself, not removing its source.",
+      "limits": "The exact distinction between source, original and container in a general Move operation remains ambiguous; no universal deletion, duplication or addressing rule is inferred.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "an idea is a group of thoughts. it does not remove it's source but it moves the source itself. in this forging i wanted a copy left behind AND the original moved. "
+    },
+    {
+      "id": "Q08",
+      "title": "Layout invariance",
+      "rule": "Grammar is consistent across layouts and lobes. Some layouts grant additional benefits, including more rune spaces.",
+      "limits": "Specific lobe-to-zone assignments, extra benefits and geometry remain unspecified unless documented.",
+      "status": "creator confirmed",
+      "source": "manaforger_operational_review.json",
+      "original_response": "grammer is consistent across layouts and lobes, but some layouts offere additional benefits such as more spaces to put runes. "
+    }
+  ]
+}

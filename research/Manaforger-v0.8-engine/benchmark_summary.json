@@ -1,0 +1,34 @@
+{
+  "development": {
+    "n": 20,
+    "whole_distance": 5.20125,
+    "compound_distance": 0.28506,
+    "ink_iou": 0.15444,
+    "unweighted_whole": 5.20972,
+    "unweighted_compound": 0.28473,
+    "scaffold_copy_whole": 5.51345,
+    "scaffold_copy_compound": 0.26778,
+    "best_parent_copy_whole_oracle": 5.34149,
+    "native_parent_oracle_whole": 4.83501,
+    "better_whole_than_scaffold": 12,
+    "better_compound_than_scaffold": 7,
+    "better_both_than_scaffold": 4,
+    "weight_effective_cases": 4
+  },
+  "unreviewed_test": {
+    "n": 84,
+    "whole_distance": 5.91312,
+    "compound_distance": 0.28562,
+    "ink_iou": 0.11175,
+    "unweighted_whole": 5.92122,
+    "unweighted_compound": 0.28648,
+    "scaffold_copy_whole": 6.2995,
+    "scaffold_copy_compound": 0.30718,
+    "best_parent_copy_whole_oracle": 5.66674,
+    "native_parent_oracle_whole": 5.32226,
+    "better_whole_than_scaffold": 55,
+    "better_compound_than_scaffold": 54,
+    "better_both_than_scaffold": 47,
+    "weight_effective_cases": 25
+  }
+}

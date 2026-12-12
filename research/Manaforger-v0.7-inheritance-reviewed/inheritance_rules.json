@@ -1,0 +1,1169 @@
+{
+  "schema": "manaforger-inheritance-review/1",
+  "base_version": "0.7",
+  "status": "research_overlay",
+  "canonical_glyph_or_recipe_changes": 0,
+  "rules": [
+    {
+      "id": "IG01",
+      "rule": "Constituent roles are recipe-local: scaffold, modifier, motif donor or combinations; visible contribution may be absent.",
+      "evidence": [
+        "G08",
+        "G12",
+        "G19",
+        "G20"
+      ]
+    },
+    {
+      "id": "IG02",
+      "rule": "Conceptual foundational concentration may influence graphical contribution, but does not uniquely determine scaffold or ink share.",
+      "evidence": [
+        "G08",
+        "G18"
+      ]
+    },
+    {
+      "id": "IG03",
+      "rule": "Curved fragmentation is associated with Entropy but can also signify emission or motion; use semantic context.",
+      "evidence": [
+        "G10",
+        "G11",
+        "G15"
+      ]
+    },
+    {
+      "id": "IG04",
+      "rule": "Allow semantic transformations and anchored external imagery; no obligation to copy parent strokes literally.",
+      "evidence": [
+        "G01",
+        "G09",
+        "G17",
+        "G19"
+      ]
+    },
+    {
+      "id": "IG05",
+      "rule": "Compound and whole-glyph analysis are mandatory independent evidence channels; retain disagreements; similarity cannot veto a creator-supported semantic transformation.",
+      "evidence": [
+        "G08",
+        "G11",
+        "G12",
+        "G20"
+      ]
+    },
+    {
+      "id": "IG06",
+      "rule": "One font for now; preserve existing glyph geometry; repetition is not a universal semantic operator.",
+      "evidence": [
+        "G13",
+        "prior geometric review"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "G01",
+      "rune_id": "R0006",
+      "name": "Life",
+      "recipe_as_reviewed": [
+        "Entropy",
+        "Order"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          128.53125,
+          404.4375,
+          166.21875,
+          435.9375
+        ],
+        "pdf_path_seqnos": [
+          274,
+          280,
+          281,
+          282,
+          283,
+          284
+        ]
+      },
+      "creator_decision": "partial",
+      "creator_note_verbatim": "inherited geometry, life also gains outsuide symbolism in the form of a hand with the dot sybolizing a gift. ",
+      "question": "Is Life an intentionally organized version of Entropy, a blend of Order and Entropy motifs, or a new shape that conveys their balance? Which parent supplies the dot or surrounding strokes?",
+      "role_hypotheses": {
+        "Entropy": "inherited_geometry",
+        "Order": "inherited_geometry"
+      },
+      "operation_summary": "Combine inherited geometry; introduce hand imagery with dot representing gift.",
+      "limitations": "Specific parent-to-stroke assignments unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "26",
+          "whole_rank": "51",
+          "local_rank": "5",
+          "fused_rank": "31",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Order",
+          "compound_rank": "91",
+          "whole_rank": "15",
+          "local_rank": "80",
+          "fused_rank": "55",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G02",
+      "rune_id": "R0009",
+      "name": "Revoke",
+      "recipe_as_reviewed": [
+        "Entropy",
+        "Entropy"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          341.4375,
+          422.71875,
+          379.6875,
+          454.78125
+        ],
+        "pdf_path_seqnos": [
+          353,
+          354,
+          355
+        ]
+      },
+      "creator_decision": "partial",
+      "creator_note_verbatim": "doubling entorpy creates a subtractive interference and leaves the curved geometry, expanding the core to a hollow sphere, order from chaos. ",
+      "question": "Does doubling Entropy intensify the curved fragmentation, remove/simplify parts, or produce a distinct visual operation? Is the ring a focal anchor?",
+      "role_hypotheses": {
+        "Entropy": "self_interference"
+      },
+      "operation_summary": "Subtractive interference of doubled Entropy; retain curved geometry and expand core into hollow sphere.",
+      "limitations": "Exact cancellation and expansion geometry unknown.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "43",
+          "whole_rank": "83",
+          "local_rank": "38",
+          "fused_rank": "94",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G03",
+      "rune_id": "R0013",
+      "name": "Control",
+      "recipe_as_reviewed": [
+        "Order",
+        "Order"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          288.84375,
+          520.3125,
+          336.65625,
+          551.8125
+        ],
+        "pdf_path_seqnos": [
+          190,
+          195,
+          203
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "pointed silhouete represented teh focused order, and the bottom curve is a 3 dimensional ring around the bottom of the symbol, represenitng order constricing and focusing the energy",
+      "question": "Does compounding Order intentionally reorganize strokes around a focus and close a boundary? Is the pointed silhouette meaningful or simply a design choice?",
+      "role_hypotheses": {
+        "Order": "self_transformation"
+      },
+      "operation_summary": "Focus Order using pointed silhouette and a constricting three-dimensional basal ring.",
+      "limitations": "No exact curve construction specified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "34",
+          "whole_rank": "42",
+          "local_rank": "93",
+          "fused_rank": "25",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G04",
+      "rune_id": "R0014",
+      "name": "Mold",
+      "recipe_as_reviewed": [
+        "Manifest",
+        "Manifest"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          370.96875,
+          524.8125,
+          408.65625,
+          556.3125
+        ],
+        "pdf_path_seqnos": [
+          321
+        ]
+      },
+      "creator_decision": "uncertain",
+      "creator_note_verbatim": "molding is shown by chaning the directionality, introducing cureved compoenents, showing the mobility of the new rune, whiole keeping the main elements, removing teh focal element shows less focus but more versatility ",
+      "question": "Is molding shown by transforming the Manifest triangle itself or by changing where its focal element sits? Which features must survive?",
+      "role_hypotheses": {
+        "Manifest": "self_transformation"
+      },
+      "operation_summary": "Reorient main elements, add curved mobility, remove focal element for versatility.",
+      "limitations": "Creator marked uncertain; provisional.",
+      "status": "provisional",
+      "rank_evidence": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "100",
+          "whole_rank": "78",
+          "local_rank": "3",
+          "fused_rank": "97",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G05",
+      "rune_id": "R0015",
+      "name": "Stagnancy",
+      "recipe_as_reviewed": [
+        "Time",
+        "Time"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          427.78125,
+          524.25,
+          465.46875,
+          555.75
+        ],
+        "pdf_path_seqnos": [
+          317,
+          318,
+          319,
+          320
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "by reducing the openness of the shape, it restricts, by iuntroducing angular features, it shows a more solid identity, by condensing and moving the focal point, it shifts the univerality and makes the flow of the shapre shower",
+      "question": "Is this a deliberate restriction or collapse of temporal flow, or is the hook an independent motif? How does Time compounded visually slow down?",
+      "role_hypotheses": {
+        "Time": "self_transformation"
+      },
+      "operation_summary": "Reduce openness, introduce angularity, condense and reposition focal point to slow flow.",
+      "limitations": "Exact parameters unknown.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Time",
+          "compound_rank": "1",
+          "whole_rank": "27",
+          "local_rank": "15",
+          "fused_rank": "2",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G06",
+      "rune_id": "R0012",
+      "name": "Power",
+      "recipe_as_reviewed": [
+        "Order",
+        "Time"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          205.875,
+          510.75,
+          254.25,
+          542.25
+        ],
+        "pdf_path_seqnos": [
+          211,
+          214,
+          215
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes inherited, yes shape intdeded for stored power",
+      "question": "Are the waves inherited from Time, Order, or an original motif for inert energy? Is the shape intended to express stored potential rather than emitted energy?",
+      "role_hypotheses": {
+        "Order": "inherited_geometry",
+        "Time": "inherited_geometry"
+      },
+      "operation_summary": "Inherited waves communicate stored power.",
+      "limitations": "Exact allocation of waves to parent is unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "88",
+          "whole_rank": "4",
+          "local_rank": "24",
+          "fused_rank": "43",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Time",
+          "compound_rank": "31",
+          "whole_rank": "6",
+          "local_rank": "62",
+          "fused_rank": "9",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G07",
+      "rune_id": "R0017",
+      "name": "Reverse",
+      "recipe_as_reviewed": [
+        "Revoke",
+        "Time"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          207.84375,
+          602.4375,
+          245.53125,
+          633.9375
+        ],
+        "pdf_path_seqnos": [
+          153,
+          154,
+          155
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes intentional. horizontal axis implies the temporal aspect of movemnt ",
+      "question": "Does Reverse intentionally reflect or rotate a Revoke fragment, with Time providing the opposed arcs? Which axis or arrangement matters?",
+      "role_hypotheses": {
+        "Revoke": "inherited_geometry",
+        "Time": "temporal_axis"
+      },
+      "operation_summary": "Reflect or rotate Revoke fragments with temporal horizontal axis and opposed arcs.",
+      "limitations": "Exact reflection versus rotation is not specified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Time",
+          "compound_rank": "34",
+          "whole_rank": "48",
+          "local_rank": "36",
+          "fused_rank": "50",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "1",
+          "whole_rank": "64",
+          "local_rank": "21",
+          "fused_rank": "28",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G08",
+      "rune_id": "R0018",
+      "name": "Death",
+      "recipe_as_reviewed": [
+        "Revoke",
+        "Life"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          293.34375,
+          608.0625,
+          331.03125,
+          639.5625
+        ],
+        "pdf_path_seqnos": [
+          149,
+          150,
+          151,
+          152
+        ]
+      },
+      "creator_decision": "partial",
+      "creator_note_verbatim": "yes life is the scaffols since revoke is a modifier rune and holds less weight. ",
+      "question": "Does Death retain Life as the main visual scaffold and modify it with Revoke, or should its 75% Entropy ancestry dominate a different motif? Is this an example of meaning overriding raw concentration?",
+      "role_hypotheses": {
+        "Life": "scaffold",
+        "Revoke": "modifier"
+      },
+      "operation_summary": "Preserve Life scaffold; Revoke acts as lower graphical weight modifier.",
+      "limitations": "No numeric weight assigned.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Life",
+          "compound_rank": "22",
+          "whole_rank": "23",
+          "local_rank": "37",
+          "fused_rank": "8",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "101",
+          "whole_rank": "94",
+          "local_rank": "79",
+          "fused_rank": "106",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G09",
+      "rune_id": "R0011",
+      "name": "Sun",
+      "recipe_as_reviewed": [
+        "Order",
+        "Manifest"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 1,
+        "pdf_selection_box": [
+          128.8125,
+          505.6875,
+          167.0625,
+          537.1875
+        ],
+        "pdf_path_seqnos": [
+          221
+        ]
+      },
+      "creator_decision": "semantic_only",
+      "creator_note_verbatim": "manifest can manifest teh circular parts of order and psuh the fragments outwards, but resemblence ends there",
+      "question": "Which parts of Sun and Moon intentionally express the Order/Entropy opposition? Does Manifest contribute the central celestial form or an actual inherited stroke?",
+      "role_hypotheses": {
+        "Order": "source_motif",
+        "Manifest": "modifier"
+      },
+      "operation_summary": "Manifest circular parts of Order and push fragments outward; celestial form is symbolic.",
+      "limitations": "Semantic-only decision; not literal stroke preservation.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "34",
+          "whole_rank": "1",
+          "local_rank": "23",
+          "fused_rank": "7",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "95",
+          "whole_rank": "82",
+          "local_rank": "45",
+          "fused_rank": "100",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G10",
+      "rune_id": "R0021",
+      "name": "Energy",
+      "recipe_as_reviewed": [
+        "Sun",
+        "Power"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          205.875,
+          76.21875,
+          244.125,
+          108.28125
+        ],
+        "pdf_path_seqnos": [
+          173,
+          174,
+          175,
+          176,
+          177,
+          178,
+          179,
+          180,
+          181,
+          182,
+          183,
+          184,
+          185,
+          186,
+          210
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes and yes",
+      "question": "Do Sun’s rays and Power’s waves combine into an outward-acting pattern? Is the apparent fragmentation energetic motion rather than Entropy?",
+      "role_hypotheses": {
+        "Sun": "inherited_geometry",
+        "Power": "inherited_geometry"
+      },
+      "operation_summary": "Combine rays and waves into outward-acting geometry; fragmentation can represent energetic motion.",
+      "limitations": "No exact motif correspondences specified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Sun",
+          "compound_rank": "38",
+          "whole_rank": "30",
+          "local_rank": "76",
+          "fused_rank": "21",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Power",
+          "compound_rank": "8",
+          "whole_rank": "54",
+          "local_rank": "90",
+          "fused_rank": "14",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G11",
+      "rune_id": "R0022",
+      "name": "Heat",
+      "recipe_as_reviewed": [
+        "Manifest",
+        "Energy"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          291.9375,
+          87.75,
+          330.1875,
+          119.25
+        ],
+        "pdf_path_seqnos": [
+          143,
+          150,
+          151,
+          152,
+          153,
+          166,
+          167,
+          168,
+          169,
+          170,
+          171,
+          172
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes and yes",
+      "question": "Does Manifest provide the triangle while Energy contributes surrounding marks? Are the surrounding marks heat emission rather than Entropy?",
+      "role_hypotheses": {
+        "Manifest": "scaffold",
+        "Energy": "inherited_geometry"
+      },
+      "operation_summary": "Preserve triangular structure; Energy contributes heat-emission marks.",
+      "limitations": "Do not classify emission marks as Entropy solely from fragmentation.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "91",
+          "whole_rank": "5",
+          "local_rank": "39",
+          "fused_rank": "46",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Energy",
+          "compound_rank": "5",
+          "whole_rank": "52",
+          "local_rank": "69",
+          "fused_rank": "13",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G12",
+      "rune_id": "R0025",
+      "name": "Darkness",
+      "recipe_as_reviewed": [
+        "Light",
+        "Revoke"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          92.25,
+          198.28125,
+          140.625,
+          230.34375
+        ],
+        "pdf_path_seqnos": [
+          100,
+          109,
+          110,
+          111,
+          112,
+          113
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "revoke is a modifier so light retaines the geometry ",
+      "question": "Is Darkness intentionally a reflected, filled, compressed or suppressed form of Light? Does Revoke contribute visible geometry or only the operation?",
+      "role_hypotheses": {
+        "Light": "scaffold",
+        "Revoke": "modifier"
+      },
+      "operation_summary": "Retain Light geometry under Revoke.",
+      "limitations": "Exact reflection/fill/compression mechanism unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Revoke",
+          "compound_rank": "101",
+          "whole_rank": "64",
+          "local_rank": "37",
+          "fused_rank": "95",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Light",
+          "compound_rank": "1",
+          "whole_rank": "35",
+          "local_rank": "50",
+          "fused_rank": "8",
+          "cross_check": "compound-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": false
+    },
+    {
+      "case_id": "G13",
+      "rune_id": "R0027",
+      "name": "Grow",
+      "recipe_as_reviewed": [
+        "Life",
+        "Change"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          329.90625,
+          215.71875,
+          367.59375,
+          247.78125
+        ],
+        "pdf_path_seqnos": [
+          86,
+          87,
+          88,
+          89
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "the curves from change are retained and multipled, the upwards trajecotry of life is reatined",
+      "question": "Are Life’s upright curves extended/reoriented by Change to suggest growth? Which aspect of Change is retained, if any?",
+      "role_hypotheses": {
+        "Life": "trajectory",
+        "Change": "inherited_geometry"
+      },
+      "operation_summary": "Retain upward trajectory and multiply Change curves.",
+      "limitations": "Repetition here is a local transformation, not a universal semantic rule.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Life",
+          "compound_rank": "2",
+          "whole_rank": "5",
+          "local_rank": "17",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        },
+        {
+          "parent_name": "Change",
+          "compound_rank": "",
+          "whole_rank": "107",
+          "local_rank": "19",
+          "fused_rank": "109",
+          "cross_check": "compound unavailable; whole-only fallback"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G14",
+      "rune_id": "R0048",
+      "name": "Mind",
+      "recipe_as_reviewed": [
+        "Person",
+        "Order"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          321.46875,
+          80.4375,
+          359.15625,
+          111.9375
+        ],
+        "pdf_path_seqnos": [
+          603,
+          604,
+          605,
+          606,
+          607,
+          608
+        ]
+      },
+      "creator_decision": "partial",
+      "creator_note_verbatim": "yes and yes, order also retains curves and since person is all curves the rectangular natures falls away, leaving circular symbolism.. ",
+      "question": "Does Order supply the enclosing organization while Person supplies the central entity? Is the transition from rectangular to curved enclosure intentional?",
+      "role_hypotheses": {
+        "Person": "source_motif",
+        "Order": "source_motif"
+      },
+      "operation_summary": "Order supplies organization and curves; Person supplies central entity and curved geometry, rectangular aspects fall away.",
+      "limitations": "Exact motif boundaries unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Order",
+          "compound_rank": "3",
+          "whole_rank": "1",
+          "local_rank": "35",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        },
+        {
+          "parent_name": "Person",
+          "compound_rank": "22",
+          "whole_rank": "58",
+          "local_rank": "32",
+          "fused_rank": "58",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G15",
+      "rune_id": "R0049",
+      "name": "Ego",
+      "recipe_as_reviewed": [
+        "Mind",
+        "Entropy"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          432.0,
+          86.0625,
+          470.25,
+          117.5625
+        ],
+        "pdf_path_seqnos": [
+          668,
+          669,
+          670,
+          671,
+          672,
+          673,
+          674,
+          696,
+          697,
+          698,
+          699
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes yes",
+      "question": "Are the added fragments deliberately an Entropy contribution surrounding a retained Mind scaffold? Does the extra Entropy change the structure itself or decorate its boundary?",
+      "role_hypotheses": {
+        "Mind": "scaffold",
+        "Entropy": "inherited_geometry"
+      },
+      "operation_summary": "Retain Mind scaffold with entropy fragments.",
+      "limitations": "Yes response does not resolve structural change versus boundary decoration.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Entropy",
+          "compound_rank": "33",
+          "whole_rank": "8",
+          "local_rank": "19",
+          "fused_rank": "5",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Mind",
+          "compound_rank": "101",
+          "whole_rank": "12",
+          "local_rank": "101",
+          "fused_rank": "60",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G16",
+      "rune_id": "R0051",
+      "name": "This",
+      "recipe_as_reviewed": [
+        "Self",
+        "Manifest"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 3,
+        "pdf_selection_box": [
+          236.53125,
+          224.4375,
+          274.21875,
+          263.8125
+        ],
+        "pdf_path_seqnos": [
+          538,
+          539,
+          540,
+          541,
+          547
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes yes",
+      "question": "Is the outer pointed boundary inherited from Manifest while Self’s center is retained? Is this a general example of one parent supplying the scaffold and the other reshaping it?",
+      "role_hypotheses": {
+        "Self": "scaffold",
+        "Manifest": "boundary_modifier"
+      },
+      "operation_summary": "Retain Self center; Manifest supplies pointed outer boundary.",
+      "limitations": "No numerical transformation specified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "70",
+          "whole_rank": "36",
+          "local_rank": "33",
+          "fused_rank": "52",
+          "cross_check": "no top-10 corroboration"
+        },
+        {
+          "parent_name": "Self",
+          "compound_rank": "1",
+          "whole_rank": "1",
+          "local_rank": "42",
+          "fused_rank": "1",
+          "cross_check": "corroborated top-10"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G17",
+      "rune_id": "R0032",
+      "name": "Fire",
+      "recipe_as_reviewed": [
+        "Heat",
+        "Manifest"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          426.9375,
+          367.875,
+          465.1875,
+          399.375
+        ],
+        "pdf_path_seqnos": [
+          282,
+          283
+        ]
+      },
+      "creator_decision": "semantic_only",
+      "creator_note_verbatim": "the dots and radiant heat proiduce the flame but this is genrealy symbolic ",
+      "question": "Which recognizable elements of Heat and Manifest naturally produce the flame? Is any part introduced for physical recognizability rather than inherited geometry?",
+      "role_hypotheses": {
+        "Heat": "source_motif",
+        "Manifest": "unspecified"
+      },
+      "operation_summary": "Dots and radiant heat lead to flame imagery.",
+      "limitations": "Semantic-only; Manifest-specific strokes unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Manifest",
+          "compound_rank": "85",
+          "whole_rank": "2",
+          "local_rank": "73",
+          "fused_rank": "36",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Heat",
+          "compound_rank": "11",
+          "whole_rank": "13",
+          "local_rank": "109",
+          "fused_rank": "5",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G18",
+      "rune_id": "R0085",
+      "name": "Love",
+      "recipe_as_reviewed": [
+        "Dissect",
+        "Family"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 4,
+        "pdf_selection_box": [
+          438.75,
+          254.25,
+          477.0,
+          293.625
+        ],
+        "pdf_path_seqnos": [
+          909,
+          910,
+          911,
+          912,
+          913,
+          914,
+          915
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "both. more dissect passign on entroopic elemtnts from it;s operation. ",
+      "question": "Is the glyph an extraction of Family’s essential bond, a transformation of Dissect’s fragmented geometry, or both? Which actual visible features trace to each parent?",
+      "role_hypotheses": {
+        "Family": "inherited_geometry",
+        "Dissect": "inherited_geometry"
+      },
+      "operation_summary": "Combine both, with Dissect contributing more entropic elements through its operation.",
+      "limitations": "Exact visible Family elements and weight unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Family",
+          "compound_rank": "57",
+          "whole_rank": "10",
+          "local_rank": "19",
+          "fused_rank": "20",
+          "cross_check": "whole-only top-10; inspect"
+        },
+        {
+          "parent_name": "Dissect",
+          "compound_rank": "36",
+          "whole_rank": "17",
+          "local_rank": "92",
+          "fused_rank": "13",
+          "cross_check": "no top-10 corroboration"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G19",
+      "rune_id": "R0039",
+      "name": "Cube",
+      "recipe_as_reviewed": [
+        "Square",
+        "Change"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          307.96875,
+          617.0625,
+          345.65625,
+          648.5625
+        ],
+        "pdf_path_seqnos": [
+          392
+        ]
+      },
+      "creator_decision": "partial",
+      "creator_note_verbatim": "it;s a sole operating rune in thisn case",
+      "question": "Does Change contribute any actual motif or solely transform the Square into depth? Can the visual extension rule apply without copying the modifier glyph?",
+      "role_hypotheses": {
+        "Square": "scaffold",
+        "Change": "modifier_only"
+      },
+      "operation_summary": "Change transforms Square into depth without needing copied modifier geometry.",
+      "limitations": "Specific projection unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Change",
+          "compound_rank": "",
+          "whole_rank": "110",
+          "local_rank": "80",
+          "fused_rank": "110",
+          "cross_check": "compound unavailable; whole-only fallback"
+        },
+        {
+          "parent_name": "Square",
+          "compound_rank": "11",
+          "whole_rank": "1",
+          "local_rank": "24",
+          "fused_rank": "3",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": false,
+      "any_parent_whole_top10": true
+    },
+    {
+      "case_id": "G20",
+      "rune_id": "R0034",
+      "name": "Direction",
+      "recipe_as_reviewed": [
+        "Speed",
+        "Control"
+      ],
+      "source": {
+        "document": "Class.pdf",
+        "page": 2,
+        "pdf_selection_box": [
+          205.875,
+          485.71875,
+          254.25,
+          517.78125
+        ],
+        "pdf_path_seqnos": [
+          441,
+          442
+        ]
+      },
+      "creator_decision": "intentional",
+      "creator_note_verbatim": "yes yes. ciontrol provides direction speed provides the main form",
+      "question": "Does Control supply the focus or constraint while Speed supplies the flowing trajectory? Which elements are intended as inheritance versus new direction imagery?",
+      "role_hypotheses": {
+        "Speed": "scaffold",
+        "Control": "modifier"
+      },
+      "operation_summary": "Speed provides main form; Control supplies direction/focus.",
+      "limitations": "Exact division of strokes unspecified.",
+      "status": "creator_supported_interpretation",
+      "rank_evidence": [
+        {
+          "parent_name": "Control",
+          "compound_rank": "1",
+          "whole_rank": "77",
+          "local_rank": "7",
+          "fused_rank": "28",
+          "cross_check": "compound-only top-10; inspect"
+        },
+        {
+          "parent_name": "Speed",
+          "compound_rank": "15",
+          "whole_rank": "7",
+          "local_rank": "51",
+          "fused_rank": "5",
+          "cross_check": "whole-only top-10; inspect"
+        }
+      ],
+      "any_parent_compound_top10": true,
+      "any_parent_whole_top10": true
+    }
+  ],
+  "sample_audit": {
+    "total": 20,
+    "decisions": {
+      "partial": 5,
+      "intentional": 12,
+      "uncertain": 1,
+      "semantic_only": 2
+    },
+    "compound_any_parent_top10": 9,
+    "whole_any_parent_top10": 11,
+    "either_any_parent_top10": 15,
+    "neither_any_parent_top10": 5,
+    "selection": "purposeful review sample, not held-out or representative"
+  },
+  "open_questions": [
+    "Exact numerical concentration-to-geometry weighting",
+    "Recipe-local role prediction on unseen compositions",
+    "Curve transformation parameters and focal-point behavior",
+    "Mold interpretation remains provisional",
+    "No generator or held-out reconstruction validation yet"
+  ]
+}

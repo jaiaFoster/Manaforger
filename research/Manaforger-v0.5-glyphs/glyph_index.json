@@ -1,0 +1,4606 @@
+[
+  {
+    "rune_id": "R0001",
+    "name": "Magic",
+    "svg": "svg/R0001.svg",
+    "original": "originals/R0001.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        114.46875,
+        152.71875,
+        152.15625,
+        184.78125
+      ],
+      "pdf_path_seqnos": [
+        118
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      127.63910217285157,
+      162.0436279296875,
+      139.59519653320314,
+      175.47022705078126
+    ],
+    "normalization": {
+      "scale": 5.958321930854144,
+      "translate": [
+        -746.1339913283564,
+        -955.508102048626
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0002",
+    "name": "Entropy",
+    "svg": "svg/R0002.svg",
+    "original": "originals/R0002.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        110.8125,
+        203.625,
+        149.0625,
+        235.125
+      ],
+      "pdf_path_seqnos": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        109,
+        110,
+        111
+      ]
+    },
+    "native_path_count": 11,
+    "pdf_ink_bounds": [
+      118.12130279541016,
+      205.05760498046874,
+      141.80100708007814,
+      230.49378662109376
+    ],
+    "normalization": {
+      "scale": 3.1451261486601894,
+      "translate": [
+        -358.74422670477736,
+        -634.9320354057041
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0003",
+    "name": "Order",
+    "svg": "svg/R0003.svg",
+    "original": "originals/R0003.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        110.8125,
+        241.3125,
+        149.0625,
+        272.8125
+      ],
+      "pdf_path_seqnos": [
+        85,
+        86,
+        89,
+        90,
+        91,
+        92,
+        93
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      116.24229736328125,
+      243.29228515625,
+      144.8238037109375,
+      270.3623779296875
+    ],
+    "normalization": {
+      "scale": 2.799012726163055,
+      "translate": [
+        -315.36366963825435,
+        -668.8629694152677
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0004",
+    "name": "Manifest",
+    "svg": "svg/R0004.svg",
+    "original": "originals/R0004.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        114.75,
+        281.25,
+        153.0,
+        312.75
+      ],
+      "pdf_path_seqnos": [
+        72,
+        81,
+        82
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      124.53460235595703,
+      284.1413146972656,
+      142.1278045654297,
+      309.4141052246094
+    ],
+    "normalization": {
+      "scale": 3.1654597031318876,
+      "translate": [
+        -372.0545517249037,
+        -889.4378816691107
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0005",
+    "name": "Time",
+    "svg": "svg/R0005.svg",
+    "original": "originals/R0005.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        113.90625,
+        315.28125,
+        151.59375,
+        347.34375
+      ],
+      "pdf_path_seqnos": [
+        65,
+        66,
+        67
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      122.24709625244141,
+      323.27470703125,
+      142.78139953613282,
+      338.9888122558594
+    ],
+    "normalization": {
+      "scale": 3.8959198612566,
+      "translate": [
+        -466.2648902708337,
+        -1240.0627990881715
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0006",
+    "name": "Life",
+    "svg": "svg/R0006.svg",
+    "original": "originals/R0006.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        128.53125,
+        404.4375,
+        166.21875,
+        435.9375
+      ],
+      "pdf_path_seqnos": [
+        274,
+        280,
+        281,
+        282,
+        283,
+        284
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      137.97389526367186,
+      408.6490966796875,
+      156.8334930419922,
+      432.77808837890626
+    ],
+    "normalization": {
+      "scale": 3.315513594486013,
+      "translate": [
+        -438.718951841173,
+        -1344.8816354159328
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0007",
+    "name": "Moon",
+    "svg": "svg/R0007.svg",
+    "original": "originals/R0007.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        199.96875,
+        417.65625,
+        237.65625,
+        449.71875
+      ],
+      "pdf_path_seqnos": [
+        279
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      206.88620300292968,
+      421.0671875,
+      230.36170654296876,
+      444.4610107421875
+    ],
+    "normalization": {
+      "scale": 3.407807626513932,
+      "translate": [
+        -695.0283804138933,
+        -1424.7767974662945
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0008",
+    "name": "Change",
+    "svg": "svg/R0008.svg",
+    "original": "originals/R0008.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        262.40625,
+        417.65625,
+        300.09375,
+        449.71875
+      ],
+      "pdf_path_seqnos": [
+        271,
+        272,
+        273
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      273.551806640625,
+      424.66200561523436,
+      289.75608520507814,
+      441.601513671875
+    ],
+    "normalization": {
+      "scale": 4.72268732554121,
+      "translate": [
+        -1280.1635205985203,
+        -1995.5458715579773
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0009",
+    "name": "Revoke",
+    "svg": "svg/R0009.svg",
+    "original": "originals/R0009.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        341.4375,
+        422.71875,
+        379.6875,
+        454.78125
+      ],
+      "pdf_path_seqnos": [
+        353,
+        354,
+        355
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      354.2694885253906,
+      424.66200561523436,
+      367.61439208984376,
+      453.03928833007814
+    ],
+    "normalization": {
+      "scale": 2.819156464130129,
+      "translate": [
+        -967.5518041938901,
+        -1187.188638200653
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0010",
+    "name": "Eclipse",
+    "svg": "svg/R0010.svg",
+    "original": "originals/R0010.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        434.8125,
+        427.21875,
+        473.0625,
+        459.28125
+      ],
+      "pdf_path_seqnos": [
+        341,
+        343,
+        344
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      439.8889953613281,
+      429.5638000488281,
+      466.95921020507814,
+      456.3072021484375
+    ],
+    "normalization": {
+      "scale": 2.9552776164416152,
+      "translate": [
+        -1289.9941017103224,
+        -1258.99737192414
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0011",
+    "name": "Sun",
+    "svg": "svg/R0011.svg",
+    "original": "originals/R0011.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        128.8125,
+        505.6875,
+        167.0625,
+        537.1875
+      ],
+      "pdf_path_seqnos": [
+        221
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      134.66519470214843,
+      508.32069702148436,
+      160.10140686035157,
+      534.042919921875
+    ],
+    "normalization": {
+      "scale": 3.110151105905594,
+      "translate": [
+        -408.3843359168215,
+        -1570.954177996072
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0012",
+    "name": "Power",
+    "svg": "svg/R0012.svg",
+    "original": "originals/R0012.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        205.875,
+        510.75,
+        254.25,
+        542.25
+      ],
+      "pdf_path_seqnos": [
+        211,
+        214,
+        215
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      218.32399291992186,
+      516.8173095703125,
+      241.472607421875,
+      534.08369140625
+    ],
+    "normalization": {
+      "scale": 3.4559303751526924,
+      "translate": [
+        -744.5125187565793,
+        -1765.9203452766358
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0013",
+    "name": "Control",
+    "svg": "svg/R0013.svg",
+    "original": "originals/R0013.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        288.84375,
+        520.3125,
+        336.65625,
+        551.8125
+      ],
+      "pdf_path_seqnos": [
+        190,
+        195,
+        203
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      299.36839599609374,
+      524.0067626953125,
+      323.1706970214844,
+      548.7893798828125
+    ],
+    "normalization": {
+      "scale": 3.228069069329415,
+      "translate": [
+        -954.7995953092159,
+        -1681.5300227761772
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0014",
+    "name": "Mold",
+    "svg": "svg/R0014.svg",
+    "original": "originals/R0014.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        370.96875,
+        524.8125,
+        408.65625,
+        556.3125
+      ],
+      "pdf_path_seqnos": [
+        321
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      379.43251342773436,
+      531.1962158203125,
+      399.8443115234375,
+      550.5050170898437
+    ],
+    "normalization": {
+      "scale": 3.9193019461054077,
+      "translate": [
+        -1477.1105882929855,
+        -2069.756873624697
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0015",
+    "name": "Stagnancy",
+    "svg": "svg/R0015.svg",
+    "original": "originals/R0015.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        427.78125,
+        524.25,
+        465.46875,
+        555.75
+      ],
+      "pdf_path_seqnos": [
+        317,
+        318,
+        319,
+        320
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      436.94789428710936,
+      530.13408203125,
+      457.15540771484376,
+      549.7697875976562
+    ],
+    "normalization": {
+      "scale": 3.958923510608764,
+      "translate": [
+        -1719.8432916042302,
+        -2087.6284093356294
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0016",
+    "name": "Speed",
+    "svg": "svg/R0016.svg",
+    "original": "originals/R0016.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        132.46875,
+        601.3125,
+        170.15625,
+        632.8125
+      ],
+      "pdf_path_seqnos": [
+        156,
+        157,
+        158,
+        159
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      141.6095001220703,
+      610.8109008789063,
+      161.40850524902345,
+      622.9712036132812
+    ],
+    "normalization": {
+      "scale": 4.0406070652051564,
+      "translate": [
+        -562.1883466934078,
+        -2442.61434416741
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0017",
+    "name": "Reverse",
+    "svg": "svg/R0017.svg",
+    "original": "originals/R0017.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        207.84375,
+        602.4375,
+        245.53125,
+        633.9375
+      ],
+      "pdf_path_seqnos": [
+        153,
+        154,
+        155
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      214.402392578125,
+      611.0969116210938,
+      241.10499267578126,
+      625.7080810546875
+    ],
+    "normalization": {
+      "scale": 2.9959629289816507,
+      "translate": [
+        -632.341620049033,
+        -1802.7109542180312
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0018",
+    "name": "Death",
+    "svg": "svg/R0018.svg",
+    "original": "originals/R0018.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        293.34375,
+        608.0625,
+        331.03125,
+        639.5625
+      ],
+      "pdf_path_seqnos": [
+        149,
+        150,
+        151,
+        152
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      301.32921142578124,
+      615.8353759765625,
+      323.08900146484376,
+      630.4873779296875
+    ],
+    "normalization": {
+      "scale": 3.676506062622222,
+      "translate": [
+        -1097.838672652058,
+        -2241.0565803601758
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0019",
+    "name": "Revival",
+    "svg": "svg/R0019.svg",
+    "original": "originals/R0019.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 1,
+      "pdf_selection_box": [
+        377.4375,
+        617.625,
+        415.6875,
+        649.125
+      ],
+      "pdf_path_seqnos": [
+        296,
+        297,
+        298,
+        299,
+        300
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      388.9095031738281,
+      623.6783935546875,
+      401.92759399414064,
+      641.9251220703125
+    ],
+    "normalization": {
+      "scale": 4.384347579430196,
+      "translate": [
+        -1683.6523563459934,
+        -2724.4228551244078
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0020",
+    "name": "Undeath",
+    "svg": "svg/R0020.svg",
+    "original": "originals/R0020.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        102.375,
+        66.65625,
+        140.625,
+        98.71875
+      ],
+      "pdf_path_seqnos": [
+        212,
+        213,
+        214
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      108.52230377197266,
+      71.1713134765625,
+      134.5496032714844,
+      93.33961181640625
+    ],
+    "normalization": {
+      "scale": 3.0736957555470097,
+      "translate": [
+        -323.5645444860956,
+        -202.82826640705463
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0021",
+    "name": "Energy",
+    "svg": "svg/R0021.svg",
+    "original": "originals/R0021.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        205.875,
+        76.21875,
+        244.125,
+        108.28125
+      ],
+      "pdf_path_seqnos": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        210
+      ]
+    },
+    "native_path_count": 15,
+    "pdf_ink_bounds": [
+      211.2888977050781,
+      80.0524169921875,
+      236.99900512695314,
+      106.0269287109375
+    ],
+    "normalization": {
+      "scale": 3.0799424014677856,
+      "translate": [
+        -640.3504599987218,
+        -236.55683343421856
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0022",
+    "name": "Heat",
+    "svg": "svg/R0022.svg",
+    "original": "originals/R0022.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        291.9375,
+        87.75,
+        330.1875,
+        119.25
+      ],
+      "pdf_path_seqnos": [
+        143,
+        150,
+        151,
+        152,
+        153,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172
+      ]
+    },
+    "native_path_count": 12,
+    "pdf_ink_bounds": [
+      294.91881103515624,
+      86.39598388671875,
+      322.584912109375,
+      117.4453857421875
+    ],
+    "normalization": {
+      "scale": 2.5765391672403366,
+      "translate": [
+        -745.511264299309,
+        -212.60263637639588
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0023",
+    "name": "Light",
+    "svg": "svg/R0023.svg",
+    "original": "originals/R0023.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        380.8125,
+        83.25,
+        429.1875,
+        114.75
+      ],
+      "pdf_path_seqnos": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165
+      ]
+    },
+    "native_path_count": 8,
+    "pdf_ink_bounds": [
+      385.84389038085936,
+      87.6647216796875,
+      422.39100341796876,
+      108.98719482421875
+    ],
+    "normalization": {
+      "scale": 2.188955388043077,
+      "translate": [
+        -834.5950627926845,
+        -165.23113610011146
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0024",
+    "name": "Beast",
+    "svg": "svg/R0024.svg",
+    "original": "originals/R0024.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        499.78125,
+        91.125,
+        537.46875,
+        122.625
+      ],
+      "pdf_path_seqnos": [
+        262,
+        265,
+        266,
+        267,
+        268,
+        269
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      502.1435119628906,
+      91.4708740234375,
+      529.3866088867187,
+      118.71412353515625
+    ],
+    "normalization": {
+      "scale": 2.9365072608386096,
+      "translate": [
+        -1464.5478448243032,
+        -258.60488572507796
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0025",
+    "name": "Darkness",
+    "svg": "svg/R0025.svg",
+    "original": "originals/R0025.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        92.25,
+        198.28125,
+        140.625,
+        230.34375
+      ],
+      "pdf_path_seqnos": [
+        100,
+        109,
+        110,
+        111,
+        112,
+        113
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      99.53554077148438,
+      206.924609375,
+      134.28530578613282,
+      223.59510498046876
+    ],
+    "normalization": {
+      "scale": 2.3021738410684716,
+      "translate": [
+        -219.14811822071562,
+        -445.56561222671536
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0026",
+    "name": "Free",
+    "svg": "svg/R0026.svg",
+    "original": "originals/R0026.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        205.875,
+        204.75,
+        244.125,
+        236.25
+      ],
+      "pdf_path_seqnos": [
+        92,
+        93,
+        106,
+        107,
+        108
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      211.606005859375,
+      206.50169677734374,
+      237.58050231933595,
+      233.0576904296875
+    ],
+    "normalization": {
+      "scale": 3.0125026028894,
+      "translate": [
+        -626.5877625355838,
+        -612.0868990428257
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0027",
+    "name": "Grow",
+    "svg": "svg/R0027.svg",
+    "original": "originals/R0027.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        329.90625,
+        215.71875,
+        367.59375,
+        247.78125
+      ],
+      "pdf_path_seqnos": [
+        86,
+        87,
+        88,
+        89
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      341.7557861328125,
+      217.92021484375,
+      357.5804870605469,
+      246.85499267578126
+    ],
+    "normalization": {
+      "scale": 2.764838923747971,
+      "translate": [
+        -916.7760744569224,
+        -592.5142922715204
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0028",
+    "name": "Nature",
+    "svg": "svg/R0028.svg",
+    "original": "originals/R0028.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        451.40625,
+        224.4375,
+        489.09375,
+        255.9375
+      ],
+      "pdf_path_seqnos": [
+        254,
+        255,
+        256,
+        257
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      458.1610900878906,
+      227.64708251953124,
+      484.13560180664064,
+      256.1590087890625
+    ],
+    "normalization": {
+      "scale": 2.8058433949266512,
+      "translate": [
+        -1271.968474506752,
+        -628.7420628617491
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0029",
+    "name": "Cold",
+    "svg": "svg/R0029.svg",
+    "original": "originals/R0029.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        93.9375,
+        351.28125,
+        132.1875,
+        383.34375
+      ],
+      "pdf_path_seqnos": [
+        33,
+        40,
+        48
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      105.2447998046875,
+      349.4445068359375,
+      121.86240081787109,
+      384.3
+    ],
+    "normalization": {
+      "scale": 2.295190592296177,
+      "translate": [
+        -210.62715515580845,
+        -792.0417446194208
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0030",
+    "name": "Ice",
+    "svg": "svg/R0030.svg",
+    "original": "originals/R0030.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        208.96875,
+        354.65625,
+        246.65625,
+        386.71875
+      ],
+      "pdf_path_seqnos": [
+        39
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      217.31529541015624,
+      355.78810424804686,
+      239.589306640625,
+      383.0312927246094
+    ],
+    "normalization": {
+      "scale": 2.936513839737389,
+      "translate": [
+        -620.8533436809117,
+        -1034.7766921383186
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0031",
+    "name": "Water",
+    "svg": "svg/R0031.svg",
+    "original": "originals/R0031.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        305.4375,
+        358.875,
+        353.8125,
+        390.375
+      ],
+      "pdf_path_seqnos": [
+        36,
+        37,
+        38
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      319.44749755859374,
+      362.13170166015624,
+      341.087109375,
+      385.56870727539064
+    ],
+    "normalization": {
+      "scale": 3.413405334852112,
+      "translate": [
+        -1077.3361755807857,
+        -1226.1022823658507
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0032",
+    "name": "Fire",
+    "svg": "svg/R0032.svg",
+    "original": "originals/R0032.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        426.9375,
+        367.875,
+        465.1875,
+        399.375
+      ],
+      "pdf_path_seqnos": [
+        282,
+        283
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      439.1302978515625,
+      367.206591796875,
+      452.6818054199219,
+      399.10169677734376
+    ],
+    "normalization": {
+      "scale": 2.50822187445342,
+      "translate": [
+        -1068.431312663925,
+        -911.0356059884097
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0033",
+    "name": "Sphere",
+    "svg": "svg/R0033.svg",
+    "original": "originals/R0033.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        93.375,
+        479.8125,
+        131.625,
+        511.3125
+      ],
+      "pdf_path_seqnos": [
+        443,
+        451
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      97.42100067138672,
+      480.75731201171874,
+      127.62450103759765,
+      510.0091979980469
+    ],
+    "normalization": {
+      "scale": 2.6486996218986953,
+      "translate": [
+        -248.03896764329454,
+        -1262.1214402263781
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0034",
+    "name": "Direction",
+    "svg": "svg/R0034.svg",
+    "original": "originals/R0034.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        205.875,
+        485.71875,
+        254.25,
+        517.78125
+      ],
+      "pdf_path_seqnos": [
+        441,
+        442
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      213.29770202636718,
+      492.810107421875,
+      244.7698944091797,
+      507.789013671875
+    ],
+    "normalization": {
+      "scale": 2.541926505370795,
+      "translate": [
+        -532.1870823155047,
+        -1221.7247135794626
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0035",
+    "name": "Bind",
+    "svg": "svg/R0035.svg",
+    "original": "originals/R0035.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        331.875,
+        494.4375,
+        370.125,
+        533.8125
+      ],
+      "pdf_path_seqnos": [
+        439,
+        440
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      336.998095703125,
+      492.38719482421874,
+      361.65101318359376,
+      534.432080078125
+    ],
+    "normalization": {
+      "scale": 1.902728465469353,
+      "translate": [
+        -614.6697734267786,
+        -926.8791316246452
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0036",
+    "name": "Move",
+    "svg": "svg/R0036.svg",
+    "original": "originals/R0036.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        439.875,
+        498.375,
+        488.25,
+        529.875
+      ],
+      "pdf_path_seqnos": [
+        490,
+        491,
+        492,
+        493,
+        509
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      450.5487854003906,
+      501.6912109375,
+      478.2148864746094,
+      528.51142578125
+    ],
+    "normalization": {
+      "scale": 2.8916253788485453,
+      "translate": [
+        -1292.8183022731564,
+        -1439.480044846313
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0037",
+    "name": "Line",
+    "svg": "svg/R0037.svg",
+    "original": "originals/R0037.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        83.8125,
+        597.375,
+        122.0625,
+        628.875
+      ],
+      "pdf_path_seqnos": [
+        396
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      95.09501190185547,
+      601.603076171875,
+      113.56290130615234,
+      624.9343994140625
+    ],
+    "normalization": {
+      "scale": 3.4288668143496035,
+      "translate": [
+        -307.7300970751889,
+        -2052.816823296379
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0038",
+    "name": "Square",
+    "svg": "svg/R0038.svg",
+    "original": "originals/R0038.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        198.0,
+        615.65625,
+        236.25,
+        647.71875
+      ],
+      "pdf_path_seqnos": [
+        395
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      202.989306640625,
+      617.3563720703125,
+      228.91090087890626,
+      644.388134765625
+    ],
+    "normalization": {
+      "scale": 2.9594814404712437,
+      "translate": [
+        -589.1003241448657,
+        -1817.0547252987496
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0039",
+    "name": "Cube",
+    "svg": "svg/R0039.svg",
+    "original": "originals/R0039.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        307.96875,
+        617.0625,
+        345.65625,
+        648.5625
+      ],
+      "pdf_path_seqnos": [
+        392
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      310.4077941894531,
+      619.2595092773438,
+      338.65540771484376,
+      648.194287109375
+    ],
+    "normalization": {
+      "scale": 2.7648389237479822,
+      "translate": [
+        -847.2776022987478,
+        -1702.1527951510748
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0040",
+    "name": "Durability",
+    "svg": "svg/R0040.svg",
+    "original": "originals/R0040.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        427.21875,
+        621.28125,
+        475.03125,
+        653.34375
+      ],
+      "pdf_path_seqnos": [
+        485,
+        502,
+        503
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      441.03331298828124,
+      623.0656005859375,
+      467.9593933105469,
+      650.3087890625
+    ],
+    "normalization": {
+      "scale": 2.936513839737401,
+      "translate": [
+        -1284.6348311334318,
+        -1819.6407591849013
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0041",
+    "name": "Triangle",
+    "svg": "svg/R0041.svg",
+    "original": "originals/R0041.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        85.78125,
+        719.4375,
+        123.46875,
+        750.9375
+      ],
+      "pdf_path_seqnos": [
+        346,
+        352
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      89.38576049804688,
+      722.8718139648438,
+      111.87119750976562,
+      744.6171997070312
+    ],
+    "normalization": {
+      "scale": 3.557858357758685,
+      "translate": [
+        -308.0218750525922,
+        -2560.5590261057646
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0042",
+    "name": "Cone",
+    "svg": "svg/R0042.svg",
+    "original": "originals/R0042.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        183.375,
+        722.25,
+        221.625,
+        753.75
+      ],
+      "pdf_path_seqnos": [
+        351
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      191.5708038330078,
+      724.7220336914063,
+      214.74349670410157,
+      750.4849975585937
+    ],
+    "normalization": {
+      "scale": 3.1052327834799605,
+      "translate": [
+        -580.8502432122807,
+        -2240.4306179288233
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0043",
+    "name": "Circle",
+    "svg": "svg/R0043.svg",
+    "original": "originals/R0043.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        280.40625,
+        719.4375,
+        318.09375,
+        750.9375
+      ],
+      "pdf_path_seqnos": [
+        349,
+        350
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      285.03331298828124,
+      722.8718139648438,
+      310.10911254882814,
+      746.3087890625
+    ],
+    "normalization": {
+      "scale": 3.190326984662467,
+      "translate": [
+        -899.3494699542564,
+        -2293.583261590405
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0044",
+    "name": "Column",
+    "svg": "svg/R0044.svg",
+    "original": "originals/R0044.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        374.90625,
+        725.0625,
+        412.59375,
+        756.5625
+      ],
+      "pdf_path_seqnos": [
+        348
+      ]
+    },
+    "native_path_count": 1,
+    "pdf_ink_bounds": [
+      376.1169921875,
+      726.3607666015625,
+      399.13108520507814,
+      755.1369750976562
+    ],
+    "normalization": {
+      "scale": 2.7800743802248973,
+      "translate": [
+        -1027.6236591388574,
+        -2009.3369580295202
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0045",
+    "name": "Target",
+    "svg": "svg/R0045.svg",
+    "original": "originals/R0045.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 2,
+      "pdf_selection_box": [
+        451.96875,
+        723.65625,
+        499.78125,
+        755.71875
+      ],
+      "pdf_path_seqnos": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    "native_path_count": 17,
+    "pdf_ink_bounds": [
+      459.1992588162422,
+      727.6231479763985,
+      487.1745204806328,
+      753.7873134493827
+    ],
+    "normalization": {
+      "scale": 2.859669409342153,
+      "translate": [
+        -1303.1580732293978,
+        -2068.172089609375
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0046",
+    "name": "Slow",
+    "svg": "svg/R0046.svg",
+    "original": "originals/R0046.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        87.75,
+        85.21875,
+        126.0,
+        117.28125
+      ],
+      "pdf_path_seqnos": [
+        601,
+        602,
+        611,
+        612,
+        613,
+        614
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      94.03773803710938,
+      84.9158203125,
+      120.43510131835937,
+      115.33082275390625
+    ],
+    "normalization": {
+      "scale": 2.630280900161624,
+      "translate": [
+        -232.06190648006083,
+        -213.3524602895252
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0047",
+    "name": "Person",
+    "svg": "svg/R0047.svg",
+    "original": "originals/R0047.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        208.96875,
+        77.0625,
+        246.65625,
+        108.5625
+      ],
+      "pdf_path_seqnos": [
+        609,
+        610
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      214.56639404296874,
+      78.5721923828125,
+      239.27210693359376,
+      106.0269287109375
+    ],
+    "normalization": {
+      "scale": 2.9138870264088803,
+      "translate": [
+        -611.2170600402297,
+        -218.95049202078002
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0048",
+    "name": "Mind",
+    "svg": "svg/R0048.svg",
+    "original": "originals/R0048.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        321.46875,
+        80.4375,
+        359.15625,
+        111.9375
+      ],
+      "pdf_path_seqnos": [
+        603,
+        604,
+        605,
+        606,
+        607,
+        608
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      326.002490234375,
+      82.48411865234375,
+      355.88880615234376,
+      109.5686767578125
+    ],
+    "normalization": {
+      "scale": 2.676810357609216,
+      "translate": [
+        -862.6468424657724,
+        -207.044455980855
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0049",
+    "name": "Ego",
+    "svg": "svg/R0049.svg",
+    "original": "originals/R0049.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        432.0,
+        86.0625,
+        470.25,
+        117.5625
+      ],
+      "pdf_path_seqnos": [
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        696,
+        697,
+        698,
+        699
+      ]
+    },
+    "native_path_count": 11,
+    "pdf_ink_bounds": [
+      436.59279174804686,
+      85.9730712890625,
+      466.7963073730469,
+      118.13258056640625
+    ],
+    "normalization": {
+      "scale": 2.487600146820639,
+      "translate": [
+        -1073.6354278048987,
+        -203.86662476129314
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0050",
+    "name": "Self",
+    "svg": "svg/R0050.svg",
+    "original": "originals/R0050.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        111.9375,
+        219.375,
+        150.1875,
+        258.75
+      ],
+      "pdf_path_seqnos": [
+        548,
+        549,
+        550
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      119.25359649658203,
+      220.03477783203124,
+      145.3865936279297,
+      259.5423095703125
+    ],
+    "normalization": {
+      "scale": 2.0249303482172007,
+      "translate": [
+        -217.93897617054688,
+        -435.55509929530945
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0051",
+    "name": "This",
+    "svg": "svg/R0051.svg",
+    "original": "originals/R0051.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        236.53125,
+        224.4375,
+        274.21875,
+        263.8125
+      ],
+      "pdf_path_seqnos": [
+        538,
+        539,
+        540,
+        541,
+        547
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      242.47830505371093,
+      226.0612060546875,
+      268.87559204101564,
+      261.23389892578126
+    ],
+    "normalization": {
+      "scale": 2.2744917568067975,
+      "translate": [
+        -531.5351118764935,
+        -504.17434970518957
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0052",
+    "name": "Plant",
+    "svg": "svg/R0052.svg",
+    "original": "originals/R0052.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        344.8125,
+        222.1875,
+        383.0625,
+        261.5625
+      ],
+      "pdf_path_seqnos": [
+        534,
+        535,
+        536,
+        537,
+        542,
+        543,
+        544,
+        545,
+        546
+      ]
+    },
+    "native_path_count": 9,
+    "pdf_ink_bounds": [
+      343.8702880859375,
+      225.4269287109375,
+      380.52320556640626,
+      258.90791015625
+    ],
+    "normalization": {
+      "scale": 2.1826366221087197,
+      "translate": [
+        -740.5438840314429,
+        -478.56347833732457
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0053",
+    "name": "Entangled",
+    "svg": "svg/R0053.svg",
+    "original": "originals/R0053.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        447.75,
+        232.3125,
+        496.125,
+        263.8125
+      ],
+      "pdf_path_seqnos": [
+        653,
+        654
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      465.1390869140625,
+      235.36522216796874,
+      478.63779907226564,
+      262.07972412109376
+    ],
+    "normalization": {
+      "scale": 2.9946281663934116,
+      "translate": [
+        -1363.1304227828607,
+        -694.8313236936422
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0054",
+    "name": "Store",
+    "svg": "svg/R0054.svg",
+    "original": "originals/R0054.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        112.78125,
+        362.25,
+        150.46875,
+        393.75
+      ],
+      "pdf_path_seqnos": [
+        478,
+        479,
+        485,
+        486
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      120.68090362548828,
+      361.7087890625,
+      140.8404052734375,
+      391.0137145996094
+    ],
+    "normalization": {
+      "scale": 2.7299165083594716,
+      "translate": [
+        -306.96566922547714,
+        -977.4347944804326
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0055",
+    "name": "Material",
+    "svg": "svg/R0055.svg",
+    "original": "originals/R0055.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        228.375,
+        364.21875,
+        266.625,
+        396.28125
+      ],
+      "pdf_path_seqnos": [
+        473,
+        474,
+        475,
+        476,
+        477,
+        483,
+        484
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      236.55760498046874,
+      369.32109375,
+      259.99461059570314,
+      392.33518676757814
+    ],
+    "normalization": {
+      "scale": 3.413405334852112,
+      "translate": [
+        -797.4669908401705,
+        -1249.920805621159
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0056",
+    "name": "Violence",
+    "svg": "svg/R0056.svg",
+    "original": "originals/R0056.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        330.75,
+        358.3125,
+        369.0,
+        389.8125
+      ],
+      "pdf_path_seqnos": [
+        472,
+        480,
+        481,
+        482
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      337.6324951171875,
+      360.01719970703124,
+      363.1840026855469,
+      387.57749633789064
+    ],
+    "normalization": {
+      "scale": 2.9027263774230794,
+      "translate": [
+        -967.1392669526304,
+        -1035.031421915592
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0057",
+    "name": "Harm",
+    "svg": "svg/R0057.svg",
+    "original": "originals/R0057.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        448.3125,
+        360.0,
+        486.5625,
+        399.375
+      ],
+      "pdf_path_seqnos": [
+        643,
+        644,
+        645,
+        646,
+        854
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      453.08619995117186,
+      363.823291015625,
+      477.5804870605469,
+      398.9431884765625
+    ],
+    "normalization": {
+      "scale": 2.2779109787829204,
+      "translate": [
+        -1009.9879319657609,
+        -818.7570689414256
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0058",
+    "name": "Destroy",
+    "svg": "svg/R0058.svg",
+    "original": "originals/R0058.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        111.9375,
+        467.4375,
+        150.1875,
+        498.9375
+      ],
+      "pdf_path_seqnos": [
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        773
+      ]
+    },
+    "native_path_count": 14,
+    "pdf_ink_bounds": [
+      119.90935708284378,
+      470.69892312288283,
+      140.29784201383592,
+      493.25136374235154
+    ],
+    "normalization": {
+      "scale": 3.547287912197799,
+      "translate": [
+        -411.5149260112489,
+        -1659.7046002783234
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0059",
+    "name": "Circumvent",
+    "svg": "svg/R0059.svg",
+    "original": "originals/R0059.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        221.34375,
+        469.125,
+        259.03125,
+        500.625
+      ],
+      "pdf_path_seqnos": [
+        768,
+        769,
+        771,
+        772
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      228.2052032470703,
+      474.41371459960936,
+      251.21920471191407,
+      495.94761352539064
+    ],
+    "normalization": {
+      "scale": 3.4761447339876175,
+      "translate": [
+        -783.2743155358773,
+        -1636.5582104134746
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0060",
+    "name": "Destination",
+    "svg": "svg/R0060.svg",
+    "original": "originals/R0060.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        340.3125,
+        473.0625,
+        388.6875,
+        504.5625
+      ],
+      "pdf_path_seqnos": [
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436
+      ]
+    },
+    "native_path_count": 28,
+    "pdf_ink_bounds": [
+      349.1210283756256,
+      473.4361223697662,
+      378.94629340171815,
+      503.0148358821869
+    ],
+    "normalization": {
+      "scale": 2.6822896604610964,
+      "translate": [
+        -926.4437246614856,
+        -1259.5621546332718
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0061",
+    "name": "Journey",
+    "svg": "svg/R0061.svg",
+    "original": "originals/R0061.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        450.84375,
+        471.375,
+        498.65625,
+        502.875
+      ],
+      "pdf_path_seqnos": [
+        386,
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        832
+      ]
+    },
+    "native_path_count": 24,
+    "pdf_ink_bounds": [
+      453.7205409377813,
+      473.89354508817195,
+      497.45716291964055,
+      496.4761448532343
+    ],
+    "normalization": {
+      "scale": 1.829130746155518,
+      "translate": [
+        -819.9141915916092,
+        -837.4665175046115
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0062",
+    "name": "Sight",
+    "svg": "svg/R0062.svg",
+    "original": "originals/R0062.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        110.53125,
+        573.1875,
+        148.21875,
+        604.6875
+      ],
+      "pdf_path_seqnos": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190
+      ]
+    },
+    "native_path_count": 24,
+    "pdf_ink_bounds": [
+      116.01490349769593,
+      579.4872698307038,
+      141.73091559410096,
+      598.4808087825775
+    ],
+    "normalization": {
+      "scale": 3.1109022542100755,
+      "translate": [
+        -350.9110248129466,
+        -1782.271775572784
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0063",
+    "name": "Thought",
+    "svg": "svg/R0063.svg",
+    "original": "originals/R0063.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        214.3125,
+        578.25,
+        252.5625,
+        609.75
+      ],
+      "pdf_path_seqnos": [
+        336,
+        337,
+        338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345
+      ]
+    },
+    "native_path_count": 10,
+    "pdf_ink_bounds": [
+      218.76312638521193,
+      584.065876019001,
+      248.46062849760057,
+      602.8124809145927
+    ],
+    "normalization": {
+      "scale": 2.693829255310572,
+      "translate": [
+        -579.3105098396879,
+        -1548.623820201329
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0064",
+    "name": "Increase",
+    "svg": "svg/R0064.svg",
+    "original": "originals/R0064.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        304.875,
+        581.0625,
+        343.125,
+        612.5625
+      ],
+      "pdf_path_seqnos": [
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222
+      ]
+    },
+    "native_path_count": 12,
+    "pdf_ink_bounds": [
+      316.02231092453,
+      584.4458949089051,
+      334.86156969070436,
+      607.6730015754699
+    ],
+    "normalization": {
+      "scale": 3.4442516301506925,
+      "translate": [
+        -1070.9039334239149,
+        -2002.9787262748764
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0065",
+    "name": "Vibration",
+    "svg": "svg/R0065.svg",
+    "original": "originals/R0065.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        418.78125,
+        588.375,
+        456.46875,
+        619.875
+      ],
+      "pdf_path_seqnos": [
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      427.81970061063765,
+      593.2310165286065,
+      448.7323928952217,
+      613.7587906002998
+    ],
+    "normalization": {
+      "scale": 3.825428065948856,
+      "translate": [
+        -1626.5934898817702,
+        -2258.6263417525574
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0066",
+    "name": "Sound",
+    "svg": "svg/R0066.svg",
+    "original": "originals/R0066.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        99.84375,
+        677.8125,
+        137.53125,
+        709.3125
+      ],
+      "pdf_path_seqnos": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244
+      ]
+    },
+    "native_path_count": 22,
+    "pdf_ink_bounds": [
+      107.54483361244202,
+      681.1541399478913,
+      130.4420056819916,
+      703.69284491539
+    ],
+    "normalization": {
+      "scale": 3.4938812424958883,
+      "translate": [
+        -365.74887688585244,
+        -2369.2454520704027
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0067",
+    "name": "Lightning",
+    "svg": "svg/R0067.svg",
+    "original": "originals/R0067.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        192.375,
+        679.21875,
+        230.625,
+        711.28125
+      ],
+      "pdf_path_seqnos": [
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278
+      ]
+    },
+    "native_path_count": 10,
+    "pdf_ink_bounds": [
+      201.29832715988158,
+      680.9877039909363,
+      223.34850816726686,
+      709.8965123176574
+    ],
+    "normalization": {
+      "scale": 2.7673226476808486,
+      "translate": [
+        -537.5674023334088,
+        -1874.5126960462999
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0068",
+    "name": "Lost",
+    "svg": "svg/R0068.svg",
+    "original": "originals/R0068.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        282.9375,
+        686.25,
+        321.1875,
+        717.75
+      ],
+      "pdf_path_seqnos": [
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268
+      ]
+    },
+    "native_path_count": 24,
+    "pdf_ink_bounds": [
+      289.154987347126,
+      685.3430366635323,
+      311.6727714419365,
+      722.154582965374
+    ],
+    "normalization": {
+      "scale": 2.1732311743719843,
+      "translate": [
+        -602.8688079142208,
+        -1479.4088524159502
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0069",
+    "name": "Storm",
+    "svg": "svg/R0069.svg",
+    "original": "originals/R0069.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        389.25,
+        692.4375,
+        437.625,
+        723.9375
+      ],
+      "pdf_path_seqnos": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318
+      ]
+    },
+    "native_path_count": 21,
+    "pdf_ink_bounds": [
+      399.5863604068756,
+      694.9273943424225,
+      428.9795880794525,
+      720.5731549739837
+    ],
+    "normalization": {
+      "scale": 2.7217153859777636,
+      "translate": [
+        -1077.5603451462491,
+        -1876.2948119672196
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0070",
+    "name": "Soul",
+    "svg": "svg/R0070.svg",
+    "original": "originals/R0070.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 3,
+      "pdf_selection_box": [
+        482.34375,
+        701.4375,
+        520.03125,
+        732.9375
+      ],
+      "pdf_path_seqnos": [
+        327,
+        328,
+        329,
+        330,
+        331,
+        332,
+        333,
+        334,
+        335
+      ]
+    },
+    "native_path_count": 9,
+    "pdf_ink_bounds": [
+      490.26717985868453,
+      703.935972583294,
+      511.7135635495186,
+      729.004212963581
+    ],
+    "normalization": {
+      "scale": 3.1912890089768577,
+      "translate": [
+        -1548.8050668225299,
+        -2236.4631323285007
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0071",
+    "name": "Vessel",
+    "svg": "svg/R0071.svg",
+    "original": "originals/R0071.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        128.8125,
+        46.6875,
+        167.0625,
+        78.1875
+      ],
+      "pdf_path_seqnos": [
+        1149,
+        1150,
+        1151,
+        1152,
+        1153,
+        1154,
+        1155,
+        1156
+      ]
+    },
+    "native_path_count": 8,
+    "pdf_ink_bounds": [
+      139.63601500988005,
+      51.562147212028506,
+      155.73933594226838,
+      69.37358276844024
+    ],
+    "normalization": {
+      "scale": 4.491496474084129,
+      "translate": [
+        -613.3386736664685,
+        -221.59120239903285
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0072",
+    "name": "Repair",
+    "svg": "svg/R0072.svg",
+    "original": "originals/R0072.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        194.90625,
+        50.625,
+        232.59375,
+        82.125
+      ],
+      "pdf_path_seqnos": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    },
+    "native_path_count": 14,
+    "pdf_ink_bounds": [
+      207.48918281197547,
+      55.37107978463173,
+      223.0304399907589,
+      73.46699394583702
+    ],
+    "normalization": {
+      "scale": 4.420887460413968,
+      "translate": [
+        -901.6394009553799,
+        -234.78931228945976
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0073",
+    "name": "Goal",
+    "svg": "svg/R0073.svg",
+    "original": "originals/R0073.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        266.34375,
+        48.375,
+        304.03125,
+        79.875
+      ],
+      "pdf_path_seqnos": [
+        1122,
+        1123,
+        1124,
+        1125,
+        1126,
+        1127,
+        1128,
+        1129,
+        1130,
+        1131,
+        1132
+      ]
+    },
+    "native_path_count": 11,
+    "pdf_ink_bounds": [
+      275.7244565606117,
+      54.40469337701798,
+      294.00924705266954,
+      72.43917869329452
+    ],
+    "normalization": {
+      "scale": 4.375221036016178,
+      "translate": [
+        -1196.3554424881174,
+        -227.48498868588814
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0074",
+    "name": "Electricity",
+    "svg": "svg/R0074.svg",
+    "original": "originals/R0074.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        333.84375,
+        50.0625,
+        371.53125,
+        81.5625
+      ],
+      "pdf_path_seqnos": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124
+      ]
+    },
+    "native_path_count": 26,
+    "pdf_ink_bounds": [
+      345.2996213555336,
+      57.96676613092423,
+      360.4131166815758,
+      73.57711814641952
+    ],
+    "normalization": {
+      "scale": 5.124804355506503,
+      "translate": [
+        -1758.3198568144987,
+        -287.0683355423873
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0075",
+    "name": "Idea",
+    "svg": "svg/R0075.svg",
+    "original": "originals/R0075.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        394.3125,
+        52.3125,
+        432.5625,
+        83.8125
+      ],
+      "pdf_path_seqnos": [
+        393,
+        394,
+        395,
+        396,
+        397,
+        398,
+        399,
+        400,
+        401,
+        402,
+        403,
+        404,
+        405,
+        406,
+        407,
+        408,
+        409,
+        410,
+        411,
+        412,
+        413,
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431,
+        432,
+        433,
+        434,
+        435,
+        436
+      ]
+    },
+    "native_path_count": 44,
+    "pdf_ink_bounds": [
+      402.9419584095478,
+      57.27069376111031,
+      423.1008882701397,
+      79.31042196154594
+    ],
+    "normalization": {
+      "scale": 3.629808828514443,
+      "translate": [
+        -1449.188808804566,
+        -197.88166982922522
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0076",
+    "name": "Liquid",
+    "svg": "svg/R0076.svg",
+    "original": "originals/R0076.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        129.9375,
+        130.21875,
+        168.1875,
+        162.28125
+      ],
+      "pdf_path_seqnos": [
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219
+      ]
+    },
+    "native_path_count": 28,
+    "pdf_ink_bounds": [
+      143.69409157037734,
+      136.22854591608046,
+      156.29455589056016,
+      156.42172263860704
+    ],
+    "normalization": {
+      "scale": 3.961734258025668,
+      "translate": [
+        -544.2376508323904,
+        -529.7012972767586
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0077",
+    "name": "Blood",
+    "svg": "svg/R0077.svg",
+    "original": "originals/R0077.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        206.4375,
+        134.4375,
+        254.8125,
+        173.8125
+      ],
+      "pdf_path_seqnos": [
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721
+      ]
+    },
+    "native_path_count": 30,
+    "pdf_ink_bounds": [
+      224.48266885876654,
+      144.1099271595478,
+      236.15993978381158,
+      164.83544637560846
+    ],
+    "normalization": {
+      "scale": 3.8599756737580906,
+      "translate": [
+        -839.0346318284099,
+        -546.2608131829048
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0078",
+    "name": "Name",
+    "svg": "svg/R0078.svg",
+    "original": "originals/R0078.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        292.78125,
+        140.625,
+        330.46875,
+        180.0
+      ],
+      "pdf_path_seqnos": [
+        280,
+        281,
+        282,
+        283,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307
+      ]
+    },
+    "native_path_count": 28,
+    "pdf_ink_bounds": [
+      304.1776562452316,
+      149.79060180187224,
+      318.30803101062776,
+      171.7933215379715
+    ],
+    "normalization": {
+      "scale": 3.635914148774352,
+      "translate": [
+        -1081.6522588515527,
+        -534.6257684448523
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0079",
+    "name": "Copy",
+    "svg": "svg/R0079.svg",
+    "original": "originals/R0079.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        376.875,
+        152.4375,
+        415.125,
+        183.9375
+      ],
+      "pdf_path_seqnos": [
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
+        359,
+        360,
+        361,
+        362
+      ]
+    },
+    "native_path_count": 12,
+    "pdf_ink_bounds": [
+      385.28369424939154,
+      158.0265531361103,
+      403.49987508654596,
+      177.05663778185846
+    ],
+    "normalization": {
+      "scale": 4.203869898070799,
+      "translate": [
+        -1607.9717516120943,
+        -654.3230698247797
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0080",
+    "name": "People",
+    "svg": "svg/R0080.svg",
+    "original": "originals/R0080.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        443.25,
+        154.6875,
+        491.625,
+        186.1875
+      ],
+      "pdf_path_seqnos": [
+        1439,
+        1440,
+        1441,
+        1442,
+        1443,
+        1444
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      449.78419799804686,
+      160.0380126953125,
+      485.48899536132814,
+      178.66358642578126
+    ],
+    "normalization": {
+      "scale": 2.240595267522,
+      "translate": [
+        -997.784345440602,
+        -329.4466000464281
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0081",
+    "name": "Community",
+    "svg": "svg/R0081.svg",
+    "original": "originals/R0081.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        125.4375,
+        233.4375,
+        173.8125,
+        264.9375
+      ],
+      "pdf_path_seqnos": [
+        496,
+        497,
+        498,
+        499,
+        500,
+        501,
+        502,
+        503,
+        504,
+        505,
+        506,
+        507,
+        508,
+        509,
+        510,
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        526,
+        527,
+        528,
+        529,
+        530,
+        531,
+        532,
+        533,
+        534,
+        535,
+        536,
+        537,
+        538,
+        539,
+        540,
+        541,
+        542,
+        543,
+        544,
+        545,
+        546,
+        547,
+        548,
+        549,
+        550,
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559
+      ]
+    },
+    "native_path_count": 64,
+    "pdf_ink_bounds": [
+      137.2545972585678,
+      236.86659677028655,
+      162.0457720041275,
+      258.4340013742447
+    ],
+    "normalization": {
+      "scale": 3.226954786171583,
+      "translate": [
+        -432.9143795475884,
+        -749.1563178880715
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0082",
+    "name": "Government",
+    "svg": "svg/R0082.svg",
+    "original": "originals/R0082.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        213.75,
+        232.875,
+        252.0,
+        264.375
+      ],
+      "pdf_path_seqnos": [
+        636,
+        637,
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675
+      ]
+    },
+    "native_path_count": 40,
+    "pdf_ink_bounds": [
+      225.19559000134467,
+      238.83838174939154,
+      239.6387300670147,
+      259.84472371935846
+    ],
+    "normalization": {
+      "scale": 3.808373686117137,
+      "translate": [
+        -835.1313964762454,
+        -899.5858082891822
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0083",
+    "name": "Family",
+    "svg": "svg/R0083.svg",
+    "original": "originals/R0083.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        297.0,
+        232.875,
+        335.25,
+        272.25
+      ],
+      "pdf_path_seqnos": [
+        795,
+        796,
+        797,
+        798,
+        799,
+        800,
+        801,
+        802,
+        803
+      ]
+    },
+    "native_path_count": 9,
+    "pdf_ink_bounds": [
+      305.8761487722397,
+      240.63734872341155,
+      323.30894033908845,
+      265.3778490304947
+    ],
+    "normalization": {
+      "scale": 3.2335643583204408,
+      "translate": [
+        -967.2552394685305,
+        -768.1163541127504
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0084",
+    "name": "Dissect",
+    "svg": "svg/R0084.svg",
+    "original": "originals/R0084.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        362.25,
+        243.84375,
+        410.625,
+        282.65625
+      ],
+      "pdf_path_seqnos": [
+        833,
+        834,
+        835,
+        836,
+        837,
+        838,
+        839,
+        840,
+        841,
+        842,
+        843,
+        844
+      ]
+    },
+    "native_path_count": 12,
+    "pdf_ink_bounds": [
+      378.4448133230209,
+      250.7124830007553,
+      395.0783800363541,
+      275.23997061252595
+    ],
+    "normalization": {
+      "scale": 3.261646739619931,
+      "translate": [
+        -1211.4797008205014,
+        -807.7355527614309
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0085",
+    "name": "Love",
+    "svg": "svg/R0085.svg",
+    "original": "originals/R0085.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        438.75,
+        254.25,
+        477.0,
+        293.625
+      ],
+      "pdf_path_seqnos": [
+        909,
+        910,
+        911,
+        912,
+        913,
+        914,
+        915
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      453.22756935358046,
+      260.78787208795546,
+      468.8156130194664,
+      281.70785545110704
+    ],
+    "normalization": {
+      "scale": 3.8240948193540096,
+      "translate": [
+        -1712.9902784667265,
+        -987.2775506019066
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0086",
+    "name": "Apathy",
+    "svg": "svg/R0086.svg",
+    "original": "originals/R0086.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        124.3125,
+        311.0625,
+        162.5625,
+        342.5625
+      ],
+      "pdf_path_seqnos": [
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908
+      ]
+    },
+    "native_path_count": 8,
+    "pdf_ink_bounds": [
+      135.85171793103217,
+      317.1626920521259,
+      150.59203817248346,
+      336.7066011607647
+    ],
+    "normalization": {
+      "scale": 4.093346912089274,
+      "translate": [
+        -536.2568322667894,
+        -1288.2569261414908
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0087",
+    "name": "Weakness",
+    "svg": "svg/R0087.svg",
+    "original": "originals/R0087.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        192.375,
+        313.875,
+        230.625,
+        345.375
+      ],
+      "pdf_path_seqnos": [
+        942,
+        1305,
+        1306,
+        1307,
+        1308,
+        1309
+      ]
+    },
+    "native_path_count": 6,
+    "pdf_ink_bounds": [
+      203.42701984643935,
+      319.6757381081581,
+      219.50694011449815,
+      339.981274831295
+    ],
+    "normalization": {
+      "scale": 3.939812135516953,
+      "translate": [
+        -783.1401739881713,
+        -1249.4623524288606
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0088",
+    "name": "Fear",
+    "svg": "svg/R0088.svg",
+    "original": "originals/R0088.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        267.75,
+        325.40625,
+        306.0,
+        364.21875
+      ],
+      "pdf_path_seqnos": [
+        1063,
+        1064,
+        1065,
+        1066,
+        1067,
+        1068,
+        1069,
+        1070,
+        1071,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1077,
+        1078
+      ]
+    },
+    "native_path_count": 16,
+    "pdf_ink_bounds": [
+      278.5854902386665,
+      330.7274274945259,
+      293.0212297320366,
+      352.7042131304741
+    ],
+    "normalization": {
+      "scale": 3.6402047744935535,
+      "translate": [
+        -990.3827555849766,
+        -1193.9155606215438
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0089",
+    "name": "Trust",
+    "svg": "svg/R0089.svg",
+    "original": "originals/R0089.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        331.3125,
+        331.3125,
+        369.5625,
+        362.8125
+      ],
+      "pdf_path_seqnos": [
+        892,
+        893,
+        894,
+        895,
+        896,
+        897,
+        898,
+        899,
+        900
+      ]
+    },
+    "native_path_count": 9,
+    "pdf_ink_bounds": [
+      344.3173046827316,
+      334.246595454216,
+      356.13749878406526,
+      357.6634082078934
+    ],
+    "normalization": {
+      "scale": 3.416348793558028,
+      "translate": [
+        -1146.4989613828586,
+        -1131.902953130889
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0090",
+    "name": "Strength",
+    "svg": "svg/R0090.svg",
+    "original": "originals/R0090.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        385.875,
+        331.3125,
+        434.25,
+        362.8125
+      ],
+      "pdf_path_seqnos": [
+        1322,
+        1323,
+        1324,
+        1325
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      398.7752790570259,
+      333.6294050335884,
+      421.1217851519585,
+      357.4134416460991
+    ],
+    "normalization": {
+      "scale": 3.3636006075570446,
+      "translate": [
+        -1328.9031316537885,
+        -1112.1960694698732
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0091",
+    "name": "Courage",
+    "svg": "svg/R0091.svg",
+    "original": "originals/R0091.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        457.875,
+        332.4375,
+        496.125,
+        371.8125
+      ],
+      "pdf_path_seqnos": [
+        976,
+        977,
+        978,
+        979,
+        980
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      468.2926878452301,
+      339.78981919288634,
+      486.2115846157074,
+      360.94760756492616
+    ],
+    "normalization": {
+      "scale": 3.7811135357474615,
+      "translate": [
+        -1754.5445122654169,
+        -1274.7838846594052
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0092",
+    "name": "Intent",
+    "svg": "svg/R0092.svg",
+    "original": "originals/R0092.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        117.0,
+        398.8125,
+        155.25,
+        430.3125
+      ],
+      "pdf_path_seqnos": [
+        1169,
+        1170,
+        1171,
+        1172,
+        1173,
+        1174,
+        1175
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      125.32948432564736,
+      403.4031537592411,
+      147.67848076224328,
+      425.22590507864953
+    ],
+    "normalization": {
+      "scale": 3.5795790753719032,
+      "translate": [
+        -438.62679961923817,
+        -1433.0716201306134
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0093",
+    "name": "Succeed",
+    "svg": "svg/R0093.svg",
+    "original": "originals/R0093.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        183.9375,
+        401.0625,
+        222.1875,
+        432.5625
+      ],
+      "pdf_path_seqnos": [
+        1216,
+        1217,
+        1218,
+        1219
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      193.4275755405426,
+      406.5751585483551,
+      216.1144166469574,
+      428.88471083641053
+    ],
+    "normalization": {
+      "scale": 3.526273209423572,
+      "translate": [
+        -672.0784775923695,
+        -1423.0298774800078
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0094",
+    "name": "Obtain",
+    "svg": "svg/R0094.svg",
+    "original": "originals/R0094.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        250.875,
+        403.875,
+        289.125,
+        435.375
+      ],
+      "pdf_path_seqnos": [
+        1220,
+        1221,
+        1222,
+        1223
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      260.42568345069884,
+      411.77724595069884,
+      283.2532105922699,
+      430.3440309047699
+    ],
+    "normalization": {
+      "scale": 3.5045407898918888,
+      "translate": [
+        -902.6724303884471,
+        -1425.6241823879152
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0095",
+    "name": "Void",
+    "svg": "svg/R0095.svg",
+    "original": "originals/R0095.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        313.875,
+        406.6875,
+        352.125,
+        438.1875
+      ],
+      "pdf_path_seqnos": [
+        1133,
+        1134,
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140
+      ]
+    },
+    "native_path_count": 8,
+    "pdf_ink_bounds": [
+      322.5512967824936,
+      411.2875028371811,
+      343.4594454050064,
+      431.7352937936783
+    ],
+    "normalization": {
+      "scale": 3.826259390267584,
+      "translate": [
+        -1224.1649281570024,
+        -1562.8119459092327
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0096",
+    "name": "Apprehension",
+    "svg": "svg/R0096.svg",
+    "original": "originals/R0096.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        383.90625,
+        410.0625,
+        421.59375,
+        441.5625
+      ],
+      "pdf_path_seqnos": [
+        1080,
+        1081,
+        1082,
+        1083,
+        1084
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      394.7307066440582,
+      414.70330185890197,
+      411.85407118797303,
+      435.5030580043793
+    ],
+    "normalization": {
+      "scale": 3.846198938125298,
+      "translate": [
+        -1501.1427580027942,
+        -1585.0313992467636
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0097",
+    "name": "Envy",
+    "svg": "svg/R0097.svg",
+    "original": "originals/R0097.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        452.8125,
+        412.3125,
+        501.1875,
+        443.8125
+      ],
+      "pdf_path_seqnos": [
+        1113,
+        1114,
+        1115,
+        1116,
+        1117,
+        1118,
+        1119
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      464.78982521295546,
+      417.89245582818984,
+      488.10812400579454,
+      437.61239646673204
+    ],
+    "normalization": {
+      "scale": 3.430782009902351,
+      "translate": [
+        -1584.5925707262659,
+        -1417.525328318793
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0098",
+    "name": "Hostility",
+    "svg": "svg/R0098.svg",
+    "original": "originals/R0098.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        109.96875,
+        484.3125,
+        157.78125,
+        515.8125
+      ],
+      "pdf_path_seqnos": [
+        1020,
+        1021,
+        1022,
+        1023,
+        1024
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      123.53106827735901,
+      489.0011839389801,
+      140.99353652000428,
+      511.52863173484803
+    ],
+    "normalization": {
+      "scale": 3.5512234108771903,
+      "translate": [
+        -419.6929846547166,
+        -1726.5524523507693
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0099",
+    "name": "Exploit",
+    "svg": "svg/R0099.svg",
+    "original": "originals/R0099.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        175.78125,
+        485.71875,
+        213.46875,
+        517.78125
+      ],
+      "pdf_path_seqnos": [
+        1240,
+        1241,
+        1242,
+        1243
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      188.48134751319884,
+      494.2731565952301,
+      201.26872878074647,
+      511.4110169887543
+    ],
+    "normalization": {
+      "scale": 4.668027289464281,
+      "translate": [
+        -859.6819961054612,
+        -2297.280583436186
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0100",
+    "name": "Steal",
+    "svg": "svg/R0100.svg",
+    "original": "originals/R0100.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        241.3125,
+        489.375,
+        279.5625,
+        520.875
+      ],
+      "pdf_path_seqnos": [
+        1185,
+        1186,
+        1187,
+        1188
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      255.1328733086586,
+      494.69009376764296,
+      266.77722190618516,
+      514.3908998847007
+    ],
+    "normalization": {
+      "scale": 4.060747541225368,
+      "translate": [
+        -1009.6725679421872,
+        -1998.811581935503
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0101",
+    "name": "Give",
+    "svg": "svg/R0101.svg",
+    "original": "originals/R0101.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        308.8125,
+        492.75,
+        347.0625,
+        524.25
+      ],
+      "pdf_path_seqnos": [
+        1041,
+        1042,
+        1043
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      322.40040717720984,
+      497.9059918940067,
+      333.9958635747433,
+      518.3195940434932
+    ],
+    "normalization": {
+      "scale": 3.918955577470797,
+      "translate": [
+        -1236.193913147199,
+        -1941.2714639891472
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0102",
+    "name": "Dedicate",
+    "svg": "svg/R0102.svg",
+    "original": "originals/R0102.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 4,
+      "pdf_selection_box": [
+        381.9375,
+        496.6875,
+        420.1875,
+        528.1875
+      ],
+      "pdf_path_seqnos": [
+        1058,
+        1059,
+        1060,
+        1061,
+        1062
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      389.8588285267353,
+      502.0031461536884,
+      410.1333589732647,
+      522.7600069224834
+    ],
+    "normalization": {
+      "scale": 3.8541473535472544,
+      "translate": [
+        -1491.643886155802,
+        -1924.7940972206338
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0103",
+    "name": "Steam",
+    "svg": "svg/R0103.svg",
+    "original": "originals/R0103.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        98.4375,
+        70.875,
+        146.8125,
+        110.25
+      ],
+      "pdf_path_seqnos": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      107.10132606029511,
+      75.84568030834198,
+      139.18279259204866,
+      105.10720055103302
+    ],
+    "normalization": {
+      "scale": 2.4936515891758786,
+      "translate": [
+        -257.07339193309883,
+        -175.61671946046695
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0104",
+    "name": "Earth",
+    "svg": "svg/R0104.svg",
+    "original": "originals/R0104.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        206.4375,
+        70.875,
+        254.8125,
+        102.375
+      ],
+      "pdf_path_seqnos": [
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      212.56861276626586,
+      77.38057870864868,
+      248.28047780990602,
+      95.15799551010132
+    ],
+    "normalization": {
+      "scale": 2.240151834754063,
+      "translate": [
+        -466.1859678994764,
+        -143.25630180099145
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0105",
+    "name": "Mud",
+    "svg": "svg/R0105.svg",
+    "original": "originals/R0105.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        327.375,
+        80.71875,
+        375.75,
+        112.78125
+      ],
+      "pdf_path_seqnos": [
+        27,
+        28
+      ]
+    },
+    "native_path_count": 2,
+    "pdf_ink_bounds": [
+      332.85068066120147,
+      85.51312572956085,
+      371.43706958293916,
+      107.3038298368454
+    ],
+    "normalization": {
+      "scale": 2.073269933661294,
+      "translate": [
+        -680.0893086135657,
+        -149.88079833796786
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0106",
+    "name": "Ceramic",
+    "svg": "svg/R0106.svg",
+    "original": "originals/R0106.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        450.28125,
+        81.0,
+        498.09375,
+        120.375
+      ],
+      "pdf_path_seqnos": [
+        36,
+        37,
+        38,
+        39,
+        40
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      457.0219223022461,
+      84.44214935302735,
+      491.71761016845704,
+      116.1755874633789
+    ],
+    "normalization": {
+      "scale": 2.3057620390316425,
+      "translate": [
+        -1043.7837994497877,
+        -181.28838095385515
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0107",
+    "name": "Ichor",
+    "svg": "svg/R0107.svg",
+    "original": "originals/R0107.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        95.34375,
+        182.25,
+        133.03125,
+        213.75
+      ],
+      "pdf_path_seqnos": [
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ]
+    },
+    "native_path_count": 9,
+    "pdf_ink_bounds": [
+      100.14352495670319,
+      185.46511919498442,
+      131.1176292181015,
+      208.12338178157808
+    ],
+    "normalization": {
+      "scale": 2.582802696241341,
+      "translate": [
+        -248.650966269285,
+        -458.2807207659267
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0108",
+    "name": "Ocean",
+    "svg": "svg/R0108.svg",
+    "original": "originals/R0108.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        201.375,
+        186.1875,
+        239.625,
+        217.6875
+      ],
+      "pdf_path_seqnos": [
+        142,
+        143,
+        144,
+        145
+      ]
+    },
+    "native_path_count": 4,
+    "pdf_ink_bounds": [
+      206.16114206314086,
+      191.15151376724242,
+      240.17073659896852,
+      211.45999746322633
+    ],
+    "normalization": {
+      "scale": 2.3522773820700333,
+      "translate": [
+        -474.9481915368532,
+        -423.5269758142334
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0109",
+    "name": "Thunder",
+    "svg": "svg/R0109.svg",
+    "original": "originals/R0109.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        302.90625,
+        196.875,
+        340.59375,
+        228.375
+      ],
+      "pdf_path_seqnos": [
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132
+      ]
+    },
+    "native_path_count": 7,
+    "pdf_ink_bounds": [
+      310.9631287574768,
+      199.90694589614867,
+      333.06778554916383,
+      225.23544912338258
+    ],
+    "normalization": {
+      "scale": 3.158496942447897,
+      "translate": [
+        -967.084836839724,
+        -621.4054773870828
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0110",
+    "name": "Hinder",
+    "svg": "svg/R0110.svg",
+    "original": "originals/R0110.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        397.40625,
+        195.75,
+        445.21875,
+        235.125
+      ],
+      "pdf_path_seqnos": [
+        153,
+        154,
+        155
+      ]
+    },
+    "native_path_count": 3,
+    "pdf_ink_bounds": [
+      410.41010982990264,
+      202.7225793123245,
+      437.021195101738,
+      229.015579867363
+    ],
+    "normalization": {
+      "scale": 3.0062659670881753,
+      "translate": [
+        -1223.8019457305566,
+        -598.9598673175959
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  },
+  {
+    "rune_id": "R0111",
+    "name": "Ignorance",
+    "svg": "svg/R0111.svg",
+    "original": "originals/R0111.png",
+    "source": {
+      "document": "Class.pdf",
+      "page": 5,
+      "pdf_selection_box": [
+        481.21875,
+        206.4375,
+        529.03125,
+        237.9375
+      ],
+      "pdf_path_seqnos": [
+        185,
+        186,
+        187,
+        188,
+        189
+      ]
+    },
+    "native_path_count": 5,
+    "pdf_ink_bounds": [
+      493.5655663728714,
+      213.429244351387,
+      516.2386023283004,
+      230.506058382988
+    ],
+    "normalization": {
+      "scale": 3.528420285543809,
+      "translate": [
+        -1731.506756635959,
+        -733.1951638185004
+      ]
+    },
+    "status": "native vector extraction; provisional pending glyph review"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "total": 20,
+  "decisions": {
+    "partial": 5,
+    "intentional": 12,
+    "uncertain": 1,
+    "semantic_only": 2
+  },
+  "compound_any_parent_top10": 9,
+  "whole_any_parent_top10": 11,
+  "either_any_parent_top10": 15,
+  "neither_any_parent_top10": 5,
+  "selection": "purposeful review sample, not held-out or representative"
+}

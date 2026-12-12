@@ -1,0 +1,166 @@
+{
+  "schema": "manaforger-priority-geometry-review/1",
+  "base_version": "0.7",
+  "reviews": [
+    {
+      "case_id": "G01",
+      "rune_id": "R0006",
+      "name": "Life",
+      "question": "Is Life an intentionally organized version of Entropy, a blend of Order and Entropy motifs, or a new shape that conveys their balance? Which parent supplies the dot or surrounding strokes?",
+      "decision": "partial",
+      "note": "inherited geometry, life also gains outsuide symbolism in the form of a hand with the dot sybolizing a gift. "
+    },
+    {
+      "case_id": "G02",
+      "rune_id": "R0009",
+      "name": "Revoke",
+      "question": "Does doubling Entropy intensify the curved fragmentation, remove/simplify parts, or produce a distinct visual operation? Is the ring a focal anchor?",
+      "note": "doubling entorpy creates a subtractive interference and leaves the curved geometry, expanding the core to a hollow sphere, order from chaos. ",
+      "decision": "partial"
+    },
+    {
+      "case_id": "G03",
+      "rune_id": "R0013",
+      "name": "Control",
+      "question": "Does compounding Order intentionally reorganize strokes around a focus and close a boundary? Is the pointed silhouette meaningful or simply a design choice?",
+      "decision": "intentional",
+      "note": "pointed silhouete represented teh focused order, and the bottom curve is a 3 dimensional ring around the bottom of the symbol, represenitng order constricing and focusing the energy"
+    },
+    {
+      "case_id": "G04",
+      "rune_id": "R0014",
+      "name": "Mold",
+      "question": "Is molding shown by transforming the Manifest triangle itself or by changing where its focal element sits? Which features must survive?",
+      "decision": "uncertain",
+      "note": "molding is shown by chaning the directionality, introducing cureved compoenents, showing the mobility of the new rune, whiole keeping the main elements, removing teh focal element shows less focus but more versatility "
+    },
+    {
+      "case_id": "G05",
+      "rune_id": "R0015",
+      "name": "Stagnancy",
+      "question": "Is this a deliberate restriction or collapse of temporal flow, or is the hook an independent motif? How does Time compounded visually slow down?",
+      "note": "by reducing the openness of the shape, it restricts, by iuntroducing angular features, it shows a more solid identity, by condensing and moving the focal point, it shifts the univerality and makes the flow of the shapre shower",
+      "decision": "intentional"
+    },
+    {
+      "case_id": "G06",
+      "rune_id": "R0012",
+      "name": "Power",
+      "question": "Are the waves inherited from Time, Order, or an original motif for inert energy? Is the shape intended to express stored potential rather than emitted energy?",
+      "note": "yes inherited, yes shape intdeded for stored power",
+      "decision": "intentional"
+    },
+    {
+      "case_id": "G07",
+      "rune_id": "R0017",
+      "name": "Reverse",
+      "question": "Does Reverse intentionally reflect or rotate a Revoke fragment, with Time providing the opposed arcs? Which axis or arrangement matters?",
+      "decision": "intentional",
+      "note": "yes intentional. horizontal axis implies the temporal aspect of movemnt "
+    },
+    {
+      "case_id": "G08",
+      "rune_id": "R0018",
+      "name": "Death",
+      "question": "Does Death retain Life as the main visual scaffold and modify it with Revoke, or should its 75% Entropy ancestry dominate a different motif? Is this an example of meaning overriding raw concentration?",
+      "decision": "partial",
+      "note": "yes life is the scaffols since revoke is a modifier rune and holds less weight. "
+    },
+    {
+      "case_id": "G09",
+      "rune_id": "R0011",
+      "name": "Sun",
+      "question": "Which parts of Sun and Moon intentionally express the Order/Entropy opposition? Does Manifest contribute the central celestial form or an actual inherited stroke?",
+      "decision": "semantic_only",
+      "note": "manifest can manifest teh circular parts of order and psuh the fragments outwards, but resemblence ends there"
+    },
+    {
+      "case_id": "G10",
+      "rune_id": "R0021",
+      "name": "Energy",
+      "question": "Do Sun’s rays and Power’s waves combine into an outward-acting pattern? Is the apparent fragmentation energetic motion rather than Entropy?",
+      "decision": "intentional",
+      "note": "yes and yes"
+    },
+    {
+      "case_id": "G11",
+      "rune_id": "R0022",
+      "name": "Heat",
+      "question": "Does Manifest provide the triangle while Energy contributes surrounding marks? Are the surrounding marks heat emission rather than Entropy?",
+      "decision": "intentional",
+      "note": "yes and yes"
+    },
+    {
+      "case_id": "G12",
+      "rune_id": "R0025",
+      "name": "Darkness",
+      "question": "Is Darkness intentionally a reflected, filled, compressed or suppressed form of Light? Does Revoke contribute visible geometry or only the operation?",
+      "decision": "intentional",
+      "note": "revoke is a modifier so light retaines the geometry "
+    },
+    {
+      "case_id": "G13",
+      "rune_id": "R0027",
+      "name": "Grow",
+      "question": "Are Life’s upright curves extended/reoriented by Change to suggest growth? Which aspect of Change is retained, if any?",
+      "decision": "intentional",
+      "note": "the curves from change are retained and multipled, the upwards trajecotry of life is reatined"
+    },
+    {
+      "case_id": "G14",
+      "rune_id": "R0048",
+      "name": "Mind",
+      "question": "Does Order supply the enclosing organization while Person supplies the central entity? Is the transition from rectangular to curved enclosure intentional?",
+      "decision": "partial",
+      "note": "yes and yes, order also retains curves and since person is all curves the rectangular natures falls away, leaving circular symbolism.. "
+    },
+    {
+      "case_id": "G15",
+      "rune_id": "R0049",
+      "name": "Ego",
+      "question": "Are the added fragments deliberately an Entropy contribution surrounding a retained Mind scaffold? Does the extra Entropy change the structure itself or decorate its boundary?",
+      "decision": "intentional",
+      "note": "yes yes"
+    },
+    {
+      "case_id": "G16",
+      "rune_id": "R0051",
+      "name": "This",
+      "question": "Is the outer pointed boundary inherited from Manifest while Self’s center is retained? Is this a general example of one parent supplying the scaffold and the other reshaping it?",
+      "decision": "intentional",
+      "note": "yes yes"
+    },
+    {
+      "case_id": "G17",
+      "rune_id": "R0032",
+      "name": "Fire",
+      "question": "Which recognizable elements of Heat and Manifest naturally produce the flame? Is any part introduced for physical recognizability rather than inherited geometry?",
+      "decision": "semantic_only",
+      "note": "the dots and radiant heat proiduce the flame but this is genrealy symbolic "
+    },
+    {
+      "case_id": "G18",
+      "rune_id": "R0085",
+      "name": "Love",
+      "question": "Is the glyph an extraction of Family’s essential bond, a transformation of Dissect’s fragmented geometry, or both? Which actual visible features trace to each parent?",
+      "decision": "intentional",
+      "note": "both. more dissect passign on entroopic elemtnts from it;s operation. "
+    },
+    {
+      "case_id": "G19",
+      "rune_id": "R0039",
+      "name": "Cube",
+      "question": "Does Change contribute any actual motif or solely transform the Square into depth? Can the visual extension rule apply without copying the modifier glyph?",
+      "decision": "partial",
+      "note": "it;s a sole operating rune in thisn case"
+    },
+    {
+      "case_id": "G20",
+      "rune_id": "R0034",
+      "name": "Direction",
+      "question": "Does Control supply the focus or constraint while Speed supplies the flowing trajectory? Which elements are intended as inheritance versus new direction imagery?",
+      "decision": "intentional",
+      "note": "yes yes. ciontrol provides direction speed provides the main form"
+    }
+  ]
+}

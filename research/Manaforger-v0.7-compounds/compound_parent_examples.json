@@ -1,0 +1,3206 @@
+[
+  {
+    "child": "R0006",
+    "parent": "R0002",
+    "child_members": [
+      "R0006-M001",
+      "R0006-M002"
+    ],
+    "parent_members": [
+      "R0002-M001",
+      "R0002-M006"
+    ],
+    "distance": 0.06099,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0006",
+    "parent": "R0003",
+    "child_members": [
+      "R0006-M025",
+      "R0006-M026"
+    ],
+    "parent_members": [
+      "R0003-M003",
+      "R0003-M006"
+    ],
+    "distance": 0.0935,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0007",
+    "parent": "R0002",
+    "child_members": [
+      "R0007-M003",
+      "R0007-M042"
+    ],
+    "parent_members": [
+      "R0002-M006",
+      "R0002-M015"
+    ],
+    "distance": 0.19689,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0007",
+    "parent": "R0004",
+    "child_members": [
+      "R0007-M003",
+      "R0007-M042"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.34303,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0010",
+    "parent": "R0009",
+    "child_members": [
+      "R0010-M001",
+      "R0010-M036"
+    ],
+    "parent_members": [
+      "R0009-M001",
+      "R0009-M010"
+    ],
+    "distance": 0.23921,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0010",
+    "parent": "R0011",
+    "child_members": [
+      "R0010-M036",
+      "R0010-M037"
+    ],
+    "parent_members": [
+      "R0011-M009",
+      "R0011-M015"
+    ],
+    "distance": 0.02634,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0011",
+    "parent": "R0003",
+    "child_members": [
+      "R0011-M009",
+      "R0011-M019"
+    ],
+    "parent_members": [
+      "R0003-M012",
+      "R0003-M015"
+    ],
+    "distance": 0.04818,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0011",
+    "parent": "R0004",
+    "child_members": [
+      "R0011-M015",
+      "R0011-M016"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.13046,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0012",
+    "parent": "R0003",
+    "child_members": [
+      "R0012-M011",
+      "R0012-M021"
+    ],
+    "parent_members": [
+      "R0003-M015",
+      "R0003-M018"
+    ],
+    "distance": 0.07158,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0012",
+    "parent": "R0005",
+    "child_members": [
+      "R0012-M017",
+      "R0012-M025"
+    ],
+    "parent_members": [
+      "R0005-M004",
+      "R0005-M029"
+    ],
+    "distance": 0.05676,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0013",
+    "parent": "R0003",
+    "child_members": [
+      "R0013-M005",
+      "R0013-M030"
+    ],
+    "parent_members": [
+      "R0003-M003",
+      "R0003-M006"
+    ],
+    "distance": 0.10326,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0014",
+    "parent": "R0004",
+    "child_members": [
+      "R0014-M002",
+      "R0014-M018"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.15366,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0015",
+    "parent": "R0005",
+    "child_members": [
+      "R0015-M001",
+      "R0015-M035"
+    ],
+    "parent_members": [
+      "R0005-M002",
+      "R0005-M020"
+    ],
+    "distance": 0.0967,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0016",
+    "parent": "R0015",
+    "child_members": [
+      "R0016-M006",
+      "R0016-M011"
+    ],
+    "parent_members": [
+      "R0015-M035",
+      "R0015-M036"
+    ],
+    "distance": 0.20964,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0017",
+    "parent": "R0005",
+    "child_members": [
+      "R0017-M001",
+      "R0017-M002"
+    ],
+    "parent_members": [
+      "R0005-M003",
+      "R0005-M022"
+    ],
+    "distance": 0.14343,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0017",
+    "parent": "R0009",
+    "child_members": [
+      "R0017-M001",
+      "R0017-M002"
+    ],
+    "parent_members": [
+      "R0009-M001",
+      "R0009-M002"
+    ],
+    "distance": 0.04603,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0018",
+    "parent": "R0006",
+    "child_members": [
+      "R0018-M002",
+      "R0018-M021"
+    ],
+    "parent_members": [
+      "R0006-M025",
+      "R0006-M026"
+    ],
+    "distance": 0.15654,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0019",
+    "parent": "R0017",
+    "child_members": [
+      "R0019-M004",
+      "R0019-M012"
+    ],
+    "parent_members": [
+      "R0017-M002",
+      "R0017-M019"
+    ],
+    "distance": 0.18768,
+    "type_pair": [
+      4,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0019",
+    "parent": "R0018",
+    "child_members": [
+      "R0019-M004",
+      "R0019-M008"
+    ],
+    "parent_members": [
+      "R0018-M002",
+      "R0018-M013"
+    ],
+    "distance": 0.1529,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0020",
+    "parent": "R0018",
+    "child_members": [
+      "R0020-M001",
+      "R0020-M020"
+    ],
+    "parent_members": [
+      "R0018-M001",
+      "R0018-M021"
+    ],
+    "distance": 0.11561,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0020",
+    "parent": "R0019",
+    "child_members": [
+      "R0020-M002",
+      "R0020-M011"
+    ],
+    "parent_members": [
+      "R0019-M004",
+      "R0019-M008"
+    ],
+    "distance": 0.10392,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0021",
+    "parent": "R0011",
+    "child_members": [
+      "R0021-M008",
+      "R0021-M018"
+    ],
+    "parent_members": [
+      "R0011-M014",
+      "R0011-M019"
+    ],
+    "distance": 0.06588,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0021",
+    "parent": "R0012",
+    "child_members": [
+      "R0021-M009",
+      "R0021-M019"
+    ],
+    "parent_members": [
+      "R0012-M011",
+      "R0012-M021"
+    ],
+    "distance": 0.07089,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0022",
+    "parent": "R0004",
+    "child_members": [
+      "R0022-M015",
+      "R0022-M021"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.18401,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0022",
+    "parent": "R0021",
+    "child_members": [
+      "R0022-M003",
+      "R0022-M020"
+    ],
+    "parent_members": [
+      "R0021-M004",
+      "R0021-M020"
+    ],
+    "distance": 0.03559,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0023",
+    "parent": "R0003",
+    "child_members": [
+      "R0023-M006",
+      "R0023-M013"
+    ],
+    "parent_members": [
+      "R0003-M012",
+      "R0003-M015"
+    ],
+    "distance": 0.08533,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0023",
+    "parent": "R0021",
+    "child_members": [
+      "R0023-M001",
+      "R0023-M009"
+    ],
+    "parent_members": [
+      "R0021-M002",
+      "R0021-M015"
+    ],
+    "distance": 0.0401,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0024",
+    "parent": "R0006",
+    "child_members": [
+      "R0024-M016",
+      "R0024-M017"
+    ],
+    "parent_members": [
+      "R0006-M025",
+      "R0006-M026"
+    ],
+    "distance": 0.06787,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0024",
+    "parent": "R0028",
+    "child_members": [
+      "R0024-M014",
+      "R0024-M017"
+    ],
+    "parent_members": [
+      "R0028-M004",
+      "R0028-M007"
+    ],
+    "distance": 0.15946,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0025",
+    "parent": "R0023",
+    "child_members": [
+      "R0025-M002",
+      "R0025-M005"
+    ],
+    "parent_members": [
+      "R0023-M001",
+      "R0023-M003"
+    ],
+    "distance": 0.01695,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0027",
+    "parent": "R0006",
+    "child_members": [
+      "R0027-M001",
+      "R0027-M019"
+    ],
+    "parent_members": [
+      "R0006-M002",
+      "R0006-M014"
+    ],
+    "distance": 0.05904,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0028",
+    "parent": "R0004",
+    "child_members": [
+      "R0028-M004",
+      "R0028-M007"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.23398,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0028",
+    "parent": "R0006",
+    "child_members": [
+      "R0028-M007",
+      "R0028-M011"
+    ],
+    "parent_members": [
+      "R0006-M002",
+      "R0006-M014"
+    ],
+    "distance": 0.13274,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0029",
+    "parent": "R0017",
+    "child_members": [
+      "R0029-M019",
+      "R0029-M022"
+    ],
+    "parent_members": [
+      "R0017-M002",
+      "R0017-M019"
+    ],
+    "distance": 0.19063,
+    "type_pair": [
+      4,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0029",
+    "parent": "R0022",
+    "child_members": [
+      "R0029-M002",
+      "R0029-M019"
+    ],
+    "parent_members": [
+      "R0022-M015",
+      "R0022-M021"
+    ],
+    "distance": 0.25534,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0030",
+    "parent": "R0004",
+    "child_members": [
+      "R0030-M006",
+      "R0030-M011"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.16529,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0030",
+    "parent": "R0029",
+    "child_members": [
+      "R0030-M001",
+      "R0030-M002"
+    ],
+    "parent_members": [
+      "R0029-M002",
+      "R0029-M019"
+    ],
+    "distance": 0.21347,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0031",
+    "parent": "R0022",
+    "child_members": [
+      "R0031-M011",
+      "R0031-M013"
+    ],
+    "parent_members": [
+      "R0022-M013",
+      "R0022-M020"
+    ],
+    "distance": 0.06342,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0031",
+    "parent": "R0030",
+    "child_members": [
+      "R0031-M008",
+      "R0031-M012"
+    ],
+    "parent_members": [
+      "R0030-M005",
+      "R0030-M007"
+    ],
+    "distance": 0.04695,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0032",
+    "parent": "R0004",
+    "child_members": [
+      "R0032-M001",
+      "R0032-M018"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.12298,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0032",
+    "parent": "R0022",
+    "child_members": [
+      "R0032-M016",
+      "R0032-M018"
+    ],
+    "parent_members": [
+      "R0022-M013",
+      "R0022-M021"
+    ],
+    "distance": 0.09304,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0033",
+    "parent": "R0007",
+    "child_members": [
+      "R0033-M001",
+      "R0033-M002"
+    ],
+    "parent_members": [
+      "R0007-M001",
+      "R0007-M003"
+    ],
+    "distance": 0.14479,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0033",
+    "parent": "R0014",
+    "child_members": [
+      "R0033-M031",
+      "R0033-M037"
+    ],
+    "parent_members": [
+      "R0014-M014",
+      "R0014-M018"
+    ],
+    "distance": 0.13632,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0034",
+    "parent": "R0013",
+    "child_members": [
+      "R0034-M011",
+      "R0034-M022"
+    ],
+    "parent_members": [
+      "R0013-M004",
+      "R0013-M005"
+    ],
+    "distance": 0.03487,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0034",
+    "parent": "R0016",
+    "child_members": [
+      "R0034-M003",
+      "R0034-M019"
+    ],
+    "parent_members": [
+      "R0016-M003",
+      "R0016-M010"
+    ],
+    "distance": 0.05969,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0035",
+    "parent": "R0017",
+    "child_members": [
+      "R0035-M002",
+      "R0035-M008"
+    ],
+    "parent_members": [
+      "R0017-M001",
+      "R0017-M002"
+    ],
+    "distance": 0.16286,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0037",
+    "parent": "R0014",
+    "child_members": [
+      "R0037-M001",
+      "R0037-M004"
+    ],
+    "parent_members": [
+      "R0014-M001",
+      "R0014-M018"
+    ],
+    "distance": 0.06283,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0037",
+    "parent": "R0034",
+    "child_members": [
+      "R0037-M003",
+      "R0037-M008"
+    ],
+    "parent_members": [
+      "R0034-M011",
+      "R0034-M022"
+    ],
+    "distance": 0.05082,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0038",
+    "parent": "R0027",
+    "child_members": [
+      "R0038-M035",
+      "R0038-M036"
+    ],
+    "parent_members": [
+      "R0027-M001",
+      "R0027-M019"
+    ],
+    "distance": 0.10112,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0038",
+    "parent": "R0037",
+    "child_members": [
+      "R0038-M003",
+      "R0038-M016"
+    ],
+    "parent_members": [
+      "R0037-M004",
+      "R0037-M008"
+    ],
+    "distance": 0.04954,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0039",
+    "parent": "R0038",
+    "child_members": [
+      "R0039-M003",
+      "R0039-M012"
+    ],
+    "parent_members": [
+      "R0038-M001",
+      "R0038-M007"
+    ],
+    "distance": 0.04279,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0040",
+    "parent": "R0012",
+    "child_members": [
+      "R0040-M001",
+      "R0040-M003"
+    ],
+    "parent_members": [
+      "R0012-M001",
+      "R0012-M002"
+    ],
+    "distance": 0.08864,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0040",
+    "parent": "R0013",
+    "child_members": [
+      "R0040-M003",
+      "R0040-M020"
+    ],
+    "parent_members": [
+      "R0013-M005",
+      "R0013-M013"
+    ],
+    "distance": 0.076,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0041",
+    "parent": "R0014",
+    "child_members": [
+      "R0041-M005",
+      "R0041-M022"
+    ],
+    "parent_members": [
+      "R0014-M014",
+      "R0014-M018"
+    ],
+    "distance": 0.06889,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0041",
+    "parent": "R0040",
+    "child_members": [
+      "R0041-M014",
+      "R0041-M022"
+    ],
+    "parent_members": [
+      "R0040-M003",
+      "R0040-M012"
+    ],
+    "distance": 0.0662,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0042",
+    "parent": "R0033",
+    "child_members": [
+      "R0042-M011",
+      "R0042-M030"
+    ],
+    "parent_members": [
+      "R0033-M037",
+      "R0033-M040"
+    ],
+    "distance": 0.05396,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0042",
+    "parent": "R0041",
+    "child_members": [
+      "R0042-M005",
+      "R0042-M011"
+    ],
+    "parent_members": [
+      "R0041-M005",
+      "R0041-M014"
+    ],
+    "distance": 0.03276,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0044",
+    "parent": "R0037",
+    "child_members": [
+      "R0044-M004",
+      "R0044-M024"
+    ],
+    "parent_members": [
+      "R0037-M003",
+      "R0037-M008"
+    ],
+    "distance": 0.04754,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0044",
+    "parent": "R0043",
+    "child_members": [
+      "R0044-M002",
+      "R0044-M003"
+    ],
+    "parent_members": [
+      "R0043-M001",
+      "R0043-M002"
+    ],
+    "distance": 0.31494,
+    "type_pair": [
+      1,
+      1
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0045",
+    "parent": "R0034",
+    "child_members": [
+      "R0045-M021",
+      "R0045-M024"
+    ],
+    "parent_members": [
+      "R0034-M003",
+      "R0034-M021"
+    ],
+    "distance": 0.04532,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0045",
+    "parent": "R0036",
+    "child_members": [
+      "R0045-M021",
+      "R0045-M024"
+    ],
+    "parent_members": [
+      "R0036-M013",
+      "R0036-M017"
+    ],
+    "distance": 0.08992,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0046",
+    "parent": "R0035",
+    "child_members": [
+      "R0046-M007",
+      "R0046-M010"
+    ],
+    "parent_members": [
+      "R0035-M015",
+      "R0035-M019"
+    ],
+    "distance": 0.08787,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0046",
+    "parent": "R0036",
+    "child_members": [
+      "R0046-M002",
+      "R0046-M022"
+    ],
+    "parent_members": [
+      "R0036-M001",
+      "R0036-M017"
+    ],
+    "distance": 0.11841,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0047",
+    "parent": "R0003",
+    "child_members": [
+      "R0047-M017",
+      "R0047-M039"
+    ],
+    "parent_members": [
+      "R0003-M003",
+      "R0003-M006"
+    ],
+    "distance": 0.09299,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0047",
+    "parent": "R0024",
+    "child_members": [
+      "R0047-M017",
+      "R0047-M039"
+    ],
+    "parent_members": [
+      "R0024-M016",
+      "R0024-M017"
+    ],
+    "distance": 0.04578,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0048",
+    "parent": "R0003",
+    "child_members": [
+      "R0048-M005",
+      "R0048-M011"
+    ],
+    "parent_members": [
+      "R0003-M015",
+      "R0003-M021"
+    ],
+    "distance": 0.0695,
+    "type_pair": [
+      4,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0049",
+    "parent": "R0002",
+    "child_members": [
+      "R0049-M001",
+      "R0049-M007"
+    ],
+    "parent_members": [
+      "R0002-M001",
+      "R0002-M006"
+    ],
+    "distance": 0.09405,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0050",
+    "parent": "R0013",
+    "child_members": [
+      "R0050-M001",
+      "R0050-M037"
+    ],
+    "parent_members": [
+      "R0013-M001",
+      "R0013-M013"
+    ],
+    "distance": 0.11156,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0050",
+    "parent": "R0049",
+    "child_members": [
+      "R0050-M001",
+      "R0050-M033"
+    ],
+    "parent_members": [
+      "R0049-M001",
+      "R0049-M006"
+    ],
+    "distance": 0.12166,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0051",
+    "parent": "R0004",
+    "child_members": [
+      "R0051-M001",
+      "R0051-M011"
+    ],
+    "parent_members": [
+      "R0004-M001",
+      "R0004-M003"
+    ],
+    "distance": 0.08044,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0051",
+    "parent": "R0050",
+    "child_members": [
+      "R0051-M002",
+      "R0051-M020"
+    ],
+    "parent_members": [
+      "R0050-M033",
+      "R0050-M037"
+    ],
+    "distance": 0.11379,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0052",
+    "parent": "R0027",
+    "child_members": [
+      "R0052-M016",
+      "R0052-M024"
+    ],
+    "parent_members": [
+      "R0027-M001",
+      "R0027-M022"
+    ],
+    "distance": 0.17143,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0052",
+    "parent": "R0028",
+    "child_members": [
+      "R0052-M008",
+      "R0052-M016"
+    ],
+    "parent_members": [
+      "R0028-M007",
+      "R0028-M011"
+    ],
+    "distance": 0.05788,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0053",
+    "parent": "R0035",
+    "child_members": [
+      "R0053-M001",
+      "R0053-M009"
+    ],
+    "parent_members": [
+      "R0035-M008",
+      "R0035-M015"
+    ],
+    "distance": 0.27596,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0053",
+    "parent": "R0049",
+    "child_members": [
+      "R0053-M001",
+      "R0053-M009"
+    ],
+    "parent_members": [
+      "R0049-M014",
+      "R0049-M038"
+    ],
+    "distance": 0.24658,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0054",
+    "parent": "R0013",
+    "child_members": [
+      "R0054-M036",
+      "R0054-M040"
+    ],
+    "parent_members": [
+      "R0013-M005",
+      "R0013-M030"
+    ],
+    "distance": 0.07979,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0054",
+    "parent": "R0015",
+    "child_members": [
+      "R0054-M035",
+      "R0054-M040"
+    ],
+    "parent_members": [
+      "R0015-M035",
+      "R0015-M036"
+    ],
+    "distance": 0.13187,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0055",
+    "parent": "R0014",
+    "child_members": [
+      "R0055-M002",
+      "R0055-M023"
+    ],
+    "parent_members": [
+      "R0014-M002",
+      "R0014-M014"
+    ],
+    "distance": 0.21838,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0055",
+    "parent": "R0028",
+    "child_members": [
+      "R0055-M024",
+      "R0055-M025"
+    ],
+    "parent_members": [
+      "R0028-M002",
+      "R0028-M003"
+    ],
+    "distance": 0.18308,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0056",
+    "parent": "R0018",
+    "child_members": [
+      "R0056-M039",
+      "R0056-M041"
+    ],
+    "parent_members": [
+      "R0018-M002",
+      "R0018-M021"
+    ],
+    "distance": 0.15059,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0056",
+    "parent": "R0025",
+    "child_members": [
+      "R0056-M037",
+      "R0056-M041"
+    ],
+    "parent_members": [
+      "R0025-M006",
+      "R0025-M010"
+    ],
+    "distance": 0.09629,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0057",
+    "parent": "R0004",
+    "child_members": [
+      "R0057-M001",
+      "R0057-M026"
+    ],
+    "parent_members": [
+      "R0004-M001",
+      "R0004-M003"
+    ],
+    "distance": 0.1641,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0057",
+    "parent": "R0056",
+    "child_members": [
+      "R0057-M001",
+      "R0057-M026"
+    ],
+    "parent_members": [
+      "R0056-M001",
+      "R0056-M014"
+    ],
+    "distance": 0.05419,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0058",
+    "parent": "R0004",
+    "child_members": [
+      "R0058-M001",
+      "R0058-M037"
+    ],
+    "parent_members": [
+      "R0004-M001",
+      "R0004-M003"
+    ],
+    "distance": 0.12601,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0058",
+    "parent": "R0009",
+    "child_members": [
+      "R0058-M003",
+      "R0058-M053"
+    ],
+    "parent_members": [
+      "R0009-M001",
+      "R0009-M018"
+    ],
+    "distance": 0.06877,
+    "type_pair": [
+      1,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0059",
+    "parent": "R0058",
+    "child_members": [
+      "R0059-M001",
+      "R0059-M034"
+    ],
+    "parent_members": [
+      "R0058-M002",
+      "R0058-M004"
+    ],
+    "distance": 0.12018,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0059",
+    "parent": "R0061",
+    "child_members": [
+      "R0059-M002",
+      "R0059-M063"
+    ],
+    "parent_members": [
+      "R0061-M007",
+      "R0061-M019"
+    ],
+    "distance": 0.44823,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0060",
+    "parent": "R0045",
+    "child_members": [
+      "R0060-M016",
+      "R0060-M018"
+    ],
+    "parent_members": [
+      "R0045-M012",
+      "R0045-M025"
+    ],
+    "distance": 0.02728,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0060",
+    "parent": "R0061",
+    "child_members": [
+      "R0060-M016",
+      "R0060-M017"
+    ],
+    "parent_members": [
+      "R0061-M002",
+      "R0061-M017"
+    ],
+    "distance": 0.04459,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0061",
+    "parent": "R0005",
+    "child_members": [
+      "R0061-M003",
+      "R0061-M006"
+    ],
+    "parent_members": [
+      "R0005-M023",
+      "R0005-M029"
+    ],
+    "distance": 0.07162,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0061",
+    "parent": "R0036",
+    "child_members": [
+      "R0061-M002",
+      "R0061-M007"
+    ],
+    "parent_members": [
+      "R0036-M013",
+      "R0036-M018"
+    ],
+    "distance": 0.06585,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0062",
+    "parent": "R0023",
+    "child_members": [
+      "R0062-M001",
+      "R0062-M002"
+    ],
+    "parent_members": [
+      "R0023-M011",
+      "R0023-M014"
+    ],
+    "distance": 0.09286,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0063",
+    "parent": "R0003",
+    "child_members": [
+      "R0063-M002",
+      "R0063-M046"
+    ],
+    "parent_members": [
+      "R0003-M015",
+      "R0003-M018"
+    ],
+    "distance": 0.27627,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0063",
+    "parent": "R0049",
+    "child_members": [
+      "R0063-M001",
+      "R0063-M002"
+    ],
+    "parent_members": [
+      "R0049-M003",
+      "R0049-M007"
+    ],
+    "distance": 0.14038,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0064",
+    "parent": "R0023",
+    "child_members": [
+      "R0064-M002",
+      "R0064-M006"
+    ],
+    "parent_members": [
+      "R0023-M003",
+      "R0023-M009"
+    ],
+    "distance": 0.14725,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0065",
+    "parent": "R0036",
+    "child_members": [
+      "R0065-M014",
+      "R0065-M026"
+    ],
+    "parent_members": [
+      "R0036-M002",
+      "R0036-M018"
+    ],
+    "distance": 0.25493,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0065",
+    "parent": "R0053",
+    "child_members": [
+      "R0065-M002",
+      "R0065-M026"
+    ],
+    "parent_members": [
+      "R0053-M001",
+      "R0053-M009"
+    ],
+    "distance": 0.21927,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0066",
+    "parent": "R0065",
+    "child_members": [
+      "R0066-M011",
+      "R0066-M029"
+    ],
+    "parent_members": [
+      "R0065-M002",
+      "R0065-M026"
+    ],
+    "distance": 0.15299,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0067",
+    "parent": "R0021",
+    "child_members": [
+      "R0067-M002",
+      "R0067-M003"
+    ],
+    "parent_members": [
+      "R0021-M009",
+      "R0021-M019"
+    ],
+    "distance": 0.05824,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0067",
+    "parent": "R0068",
+    "child_members": [
+      "R0067-M009",
+      "R0067-M012"
+    ],
+    "parent_members": [
+      "R0068-M020",
+      "R0068-M021"
+    ],
+    "distance": 0.04539,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0068",
+    "parent": "R0009",
+    "child_members": [
+      "R0068-M004",
+      "R0068-M022"
+    ],
+    "parent_members": [
+      "R0009-M001",
+      "R0009-M010"
+    ],
+    "distance": 0.1051,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0068",
+    "parent": "R0060",
+    "child_members": [
+      "R0068-M017",
+      "R0068-M020"
+    ],
+    "parent_members": [
+      "R0060-M019",
+      "R0060-M020"
+    ],
+    "distance": 0.05201,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0069",
+    "parent": "R0028",
+    "child_members": [
+      "R0069-M050",
+      "R0069-M051"
+    ],
+    "parent_members": [
+      "R0028-M007",
+      "R0028-M011"
+    ],
+    "distance": 0.12654,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0069",
+    "parent": "R0067",
+    "child_members": [
+      "R0069-M049",
+      "R0069-M051"
+    ],
+    "parent_members": [
+      "R0067-M001",
+      "R0067-M003"
+    ],
+    "distance": 0.03261,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0070",
+    "parent": "R0021",
+    "child_members": [
+      "R0070-M020",
+      "R0070-M023"
+    ],
+    "parent_members": [
+      "R0021-M009",
+      "R0021-M019"
+    ],
+    "distance": 0.10541,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0070",
+    "parent": "R0049",
+    "child_members": [
+      "R0070-M020",
+      "R0070-M023"
+    ],
+    "parent_members": [
+      "R0049-M035",
+      "R0049-M046"
+    ],
+    "distance": 0.06817,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0071",
+    "parent": "R0054",
+    "child_members": [
+      "R0071-M001",
+      "R0071-M018"
+    ],
+    "parent_members": [
+      "R0054-M036",
+      "R0054-M040"
+    ],
+    "distance": 0.07308,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0071",
+    "parent": "R0070",
+    "child_members": [
+      "R0071-M001",
+      "R0071-M018"
+    ],
+    "parent_members": [
+      "R0070-M020",
+      "R0070-M026"
+    ],
+    "distance": 0.12612,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0072",
+    "parent": "R0017",
+    "child_members": [
+      "R0072-M002",
+      "R0072-M042"
+    ],
+    "parent_members": [
+      "R0017-M001",
+      "R0017-M019"
+    ],
+    "distance": 0.06877,
+    "type_pair": [
+      1,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0072",
+    "parent": "R0058",
+    "child_members": [
+      "R0072-M002",
+      "R0072-M042"
+    ],
+    "parent_members": [
+      "R0058-M003",
+      "R0058-M053"
+    ],
+    "distance": 0.2045,
+    "type_pair": [
+      1,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0073",
+    "parent": "R0060",
+    "child_members": [
+      "R0073-M016",
+      "R0073-M019"
+    ],
+    "parent_members": [
+      "R0060-M019",
+      "R0060-M020"
+    ],
+    "distance": 0.12951,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0074",
+    "parent": "R0002",
+    "child_members": [
+      "R0074-M001",
+      "R0074-M025"
+    ],
+    "parent_members": [
+      "R0002-M014",
+      "R0002-M027"
+    ],
+    "distance": 0.07843,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0074",
+    "parent": "R0067",
+    "child_members": [
+      "R0074-M001",
+      "R0074-M025"
+    ],
+    "parent_members": [
+      "R0067-M001",
+      "R0067-M004"
+    ],
+    "distance": 0.05206,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0075",
+    "parent": "R0063",
+    "child_members": [
+      "R0075-M002",
+      "R0075-M003"
+    ],
+    "parent_members": [
+      "R0063-M001",
+      "R0063-M008"
+    ],
+    "distance": 0.02751,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0075",
+    "parent": "R0064",
+    "child_members": [
+      "R0075-M039",
+      "R0075-M067"
+    ],
+    "parent_members": [
+      "R0064-M006",
+      "R0064-M008"
+    ],
+    "distance": 0.08848,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0076",
+    "parent": "R0014",
+    "child_members": [
+      "R0076-M002",
+      "R0076-M027"
+    ],
+    "parent_members": [
+      "R0014-M002",
+      "R0014-M018"
+    ],
+    "distance": 0.15318,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0076",
+    "parent": "R0031",
+    "child_members": [
+      "R0076-M026",
+      "R0076-M027"
+    ],
+    "parent_members": [
+      "R0031-M010",
+      "R0031-M011"
+    ],
+    "distance": 0.06025,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0077",
+    "parent": "R0024",
+    "child_members": [
+      "R0077-M036",
+      "R0077-M038"
+    ],
+    "parent_members": [
+      "R0024-M016",
+      "R0024-M017"
+    ],
+    "distance": 0.12097,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0077",
+    "parent": "R0076",
+    "child_members": [
+      "R0077-M036",
+      "R0077-M038"
+    ],
+    "parent_members": [
+      "R0076-M026",
+      "R0076-M027"
+    ],
+    "distance": 0.08199,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0078",
+    "parent": "R0004",
+    "child_members": [
+      "R0078-M001",
+      "R0078-M007"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.14691,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0078",
+    "parent": "R0049",
+    "child_members": [
+      "R0078-M005",
+      "R0078-M009"
+    ],
+    "parent_members": [
+      "R0049-M005",
+      "R0049-M035"
+    ],
+    "distance": 0.05197,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0079",
+    "parent": "R0064",
+    "child_members": [
+      "R0079-M004",
+      "R0079-M010"
+    ],
+    "parent_members": [
+      "R0064-M008",
+      "R0064-M010"
+    ],
+    "distance": 0.10695,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0080",
+    "parent": "R0047",
+    "child_members": [
+      "R0080-M001",
+      "R0080-M004"
+    ],
+    "parent_members": [
+      "R0047-M001",
+      "R0047-M002"
+    ],
+    "distance": 0.03257,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0081",
+    "parent": "R0075",
+    "child_members": [
+      "R0081-M001",
+      "R0081-M003"
+    ],
+    "parent_members": [
+      "R0075-M002",
+      "R0075-M003"
+    ],
+    "distance": 0.07935,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0081",
+    "parent": "R0080",
+    "child_members": [
+      "R0081-M001",
+      "R0081-M003"
+    ],
+    "parent_members": [
+      "R0080-M001",
+      "R0080-M004"
+    ],
+    "distance": 0.22758,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0082",
+    "parent": "R0013",
+    "child_members": [
+      "R0082-M003",
+      "R0082-M008"
+    ],
+    "parent_members": [
+      "R0013-M005",
+      "R0013-M013"
+    ],
+    "distance": 0.09733,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0082",
+    "parent": "R0081",
+    "child_members": [
+      "R0082-M001",
+      "R0082-M009"
+    ],
+    "parent_members": [
+      "R0081-M002",
+      "R0081-M038"
+    ],
+    "distance": 0.13402,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0083",
+    "parent": "R0077",
+    "child_members": [
+      "R0083-M028",
+      "R0083-M034"
+    ],
+    "parent_members": [
+      "R0077-M028",
+      "R0077-M038"
+    ],
+    "distance": 0.08709,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0084",
+    "parent": "R0035",
+    "child_members": [
+      "R0084-M012",
+      "R0084-M022"
+    ],
+    "parent_members": [
+      "R0035-M005",
+      "R0035-M007"
+    ],
+    "distance": 0.07706,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0084",
+    "parent": "R0058",
+    "child_members": [
+      "R0084-M001",
+      "R0084-M004"
+    ],
+    "parent_members": [
+      "R0058-M001",
+      "R0058-M050"
+    ],
+    "distance": 0.05991,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0085",
+    "parent": "R0083",
+    "child_members": [
+      "R0085-M001",
+      "R0085-M003"
+    ],
+    "parent_members": [
+      "R0083-M001",
+      "R0083-M020"
+    ],
+    "distance": 0.15804,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0085",
+    "parent": "R0084",
+    "child_members": [
+      "R0085-M001",
+      "R0085-M018"
+    ],
+    "parent_members": [
+      "R0084-M001",
+      "R0084-M011"
+    ],
+    "distance": 0.02904,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0086",
+    "parent": "R0017",
+    "child_members": [
+      "R0086-M004",
+      "R0086-M013"
+    ],
+    "parent_members": [
+      "R0017-M002",
+      "R0017-M019"
+    ],
+    "distance": 0.21182,
+    "type_pair": [
+      4,
+      5
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0086",
+    "parent": "R0085",
+    "child_members": [
+      "R0086-M002",
+      "R0086-M010"
+    ],
+    "parent_members": [
+      "R0085-M001",
+      "R0085-M019"
+    ],
+    "distance": 0.07113,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0087",
+    "parent": "R0050",
+    "child_members": [
+      "R0087-M002",
+      "R0087-M017"
+    ],
+    "parent_members": [
+      "R0050-M001",
+      "R0050-M037"
+    ],
+    "distance": 0.1003,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0087",
+    "parent": "R0088",
+    "child_members": [
+      "R0087-M005",
+      "R0087-M007"
+    ],
+    "parent_members": [
+      "R0088-M001",
+      "R0088-M002"
+    ],
+    "distance": 0.18712,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0088",
+    "parent": "R0056",
+    "child_members": [
+      "R0088-M001",
+      "R0088-M002"
+    ],
+    "parent_members": [
+      "R0056-M037",
+      "R0056-M041"
+    ],
+    "distance": 0.10726,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0088",
+    "parent": "R0084",
+    "child_members": [
+      "R0088-M001",
+      "R0088-M002"
+    ],
+    "parent_members": [
+      "R0084-M015",
+      "R0084-M021"
+    ],
+    "distance": 0.12146,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0089",
+    "parent": "R0084",
+    "child_members": [
+      "R0089-M001",
+      "R0089-M016"
+    ],
+    "parent_members": [
+      "R0084-M001",
+      "R0084-M021"
+    ],
+    "distance": 0.02393,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0089",
+    "parent": "R0085",
+    "child_members": [
+      "R0089-M001",
+      "R0089-M011"
+    ],
+    "parent_members": [
+      "R0085-M001",
+      "R0085-M019"
+    ],
+    "distance": 0.05506,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0090",
+    "parent": "R0050",
+    "child_members": [
+      "R0090-M001",
+      "R0090-M013"
+    ],
+    "parent_members": [
+      "R0050-M001",
+      "R0050-M002"
+    ],
+    "distance": 0.08421,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0090",
+    "parent": "R0085",
+    "child_members": [
+      "R0090-M001",
+      "R0090-M002"
+    ],
+    "parent_members": [
+      "R0085-M001",
+      "R0085-M016"
+    ],
+    "distance": 0.18763,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0091",
+    "parent": "R0012",
+    "child_members": [
+      "R0091-M001",
+      "R0091-M009"
+    ],
+    "parent_members": [
+      "R0012-M001",
+      "R0012-M002"
+    ],
+    "distance": 0.0694,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0091",
+    "parent": "R0085",
+    "child_members": [
+      "R0091-M003",
+      "R0091-M004"
+    ],
+    "parent_members": [
+      "R0085-M019",
+      "R0085-M020"
+    ],
+    "distance": 0.07248,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0092",
+    "parent": "R0036",
+    "child_members": [
+      "R0092-M009",
+      "R0092-M016"
+    ],
+    "parent_members": [
+      "R0036-M013",
+      "R0036-M017"
+    ],
+    "distance": 0.10818,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0092",
+    "parent": "R0073",
+    "child_members": [
+      "R0092-M001",
+      "R0092-M009"
+    ],
+    "parent_members": [
+      "R0073-M001",
+      "R0073-M002"
+    ],
+    "distance": 0.04387,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0093",
+    "parent": "R0060",
+    "child_members": [
+      "R0093-M026",
+      "R0093-M029"
+    ],
+    "parent_members": [
+      "R0060-M018",
+      "R0060-M020"
+    ],
+    "distance": 0.19313,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0093",
+    "parent": "R0092",
+    "child_members": [
+      "R0093-M026",
+      "R0093-M029"
+    ],
+    "parent_members": [
+      "R0092-M002",
+      "R0092-M012"
+    ],
+    "distance": 0.08449,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0094",
+    "parent": "R0004",
+    "child_members": [
+      "R0094-M001",
+      "R0094-M002"
+    ],
+    "parent_members": [
+      "R0004-M001",
+      "R0004-M003"
+    ],
+    "distance": 0.10212,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0094",
+    "parent": "R0093",
+    "child_members": [
+      "R0094-M002",
+      "R0094-M024"
+    ],
+    "parent_members": [
+      "R0093-M026",
+      "R0093-M029"
+    ],
+    "distance": 0.16405,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0095",
+    "parent": "R0004",
+    "child_members": [
+      "R0095-M003",
+      "R0095-M006"
+    ],
+    "parent_members": [
+      "R0004-M002",
+      "R0004-M003"
+    ],
+    "distance": 0.19986,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0095",
+    "parent": "R0086",
+    "child_members": [
+      "R0095-M002",
+      "R0095-M008"
+    ],
+    "parent_members": [
+      "R0086-M003",
+      "R0086-M010"
+    ],
+    "distance": 0.06611,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0096",
+    "parent": "R0015",
+    "child_members": [
+      "R0096-M002",
+      "R0096-M029"
+    ],
+    "parent_members": [
+      "R0015-M023",
+      "R0015-M035"
+    ],
+    "distance": 0.26749,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0096",
+    "parent": "R0087",
+    "child_members": [
+      "R0096-M029",
+      "R0096-M032"
+    ],
+    "parent_members": [
+      "R0087-M003",
+      "R0087-M004"
+    ],
+    "distance": 0.07574,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0097",
+    "parent": "R0092",
+    "child_members": [
+      "R0097-M033",
+      "R0097-M035"
+    ],
+    "parent_members": [
+      "R0092-M002",
+      "R0092-M012"
+    ],
+    "distance": 0.07369,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0097",
+    "parent": "R0100",
+    "child_members": [
+      "R0097-M002",
+      "R0097-M005"
+    ],
+    "parent_members": [
+      "R0100-M021",
+      "R0100-M022"
+    ],
+    "distance": 0.0398,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0098",
+    "parent": "R0056",
+    "child_members": [
+      "R0098-M002",
+      "R0098-M006"
+    ],
+    "parent_members": [
+      "R0056-M037",
+      "R0056-M038"
+    ],
+    "distance": 0.14165,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0098",
+    "parent": "R0092",
+    "child_members": [
+      "R0098-M001",
+      "R0098-M002"
+    ],
+    "parent_members": [
+      "R0092-M001",
+      "R0092-M020"
+    ],
+    "distance": 0.03179,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0099",
+    "parent": "R0094",
+    "child_members": [
+      "R0099-M001",
+      "R0099-M002"
+    ],
+    "parent_members": [
+      "R0094-M001",
+      "R0094-M002"
+    ],
+    "distance": 0.04352,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0099",
+    "parent": "R0098",
+    "child_members": [
+      "R0099-M001",
+      "R0099-M002"
+    ],
+    "parent_members": [
+      "R0098-M001",
+      "R0098-M014"
+    ],
+    "distance": 0.0574,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0100",
+    "parent": "R0094",
+    "child_members": [
+      "R0100-M001",
+      "R0100-M021"
+    ],
+    "parent_members": [
+      "R0094-M002",
+      "R0094-M020"
+    ],
+    "distance": 0.07758,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0100",
+    "parent": "R0099",
+    "child_members": [
+      "R0100-M021",
+      "R0100-M022"
+    ],
+    "parent_members": [
+      "R0099-M016",
+      "R0099-M017"
+    ],
+    "distance": 0.07553,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0101",
+    "parent": "R0017",
+    "child_members": [
+      "R0101-M001",
+      "R0101-M022"
+    ],
+    "parent_members": [
+      "R0017-M001",
+      "R0017-M002"
+    ],
+    "distance": 0.2684,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0101",
+    "parent": "R0100",
+    "child_members": [
+      "R0101-M008",
+      "R0101-M011"
+    ],
+    "parent_members": [
+      "R0100-M012",
+      "R0100-M023"
+    ],
+    "distance": 0.2262,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0102",
+    "parent": "R0050",
+    "child_members": [
+      "R0102-M004",
+      "R0102-M025"
+    ],
+    "parent_members": [
+      "R0050-M002",
+      "R0050-M033"
+    ],
+    "distance": 0.20141,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0102",
+    "parent": "R0101",
+    "child_members": [
+      "R0102-M002",
+      "R0102-M028"
+    ],
+    "parent_members": [
+      "R0101-M001",
+      "R0101-M008"
+    ],
+    "distance": 0.18382,
+    "type_pair": [
+      1,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0103",
+    "parent": "R0031",
+    "child_members": [
+      "R0103-M009",
+      "R0103-M031"
+    ],
+    "parent_members": [
+      "R0031-M029",
+      "R0031-M033"
+    ],
+    "distance": 0.12409,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0103",
+    "parent": "R0032",
+    "child_members": [
+      "R0103-M001",
+      "R0103-M009"
+    ],
+    "parent_members": [
+      "R0032-M001",
+      "R0032-M016"
+    ],
+    "distance": 0.18161,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0104",
+    "parent": "R0028",
+    "child_members": [
+      "R0104-M002",
+      "R0104-M021"
+    ],
+    "parent_members": [
+      "R0028-M002",
+      "R0028-M003"
+    ],
+    "distance": 0.24562,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0106",
+    "parent": "R0022",
+    "child_members": [
+      "R0106-M001",
+      "R0106-M002"
+    ],
+    "parent_members": [
+      "R0022-M003",
+      "R0022-M020"
+    ],
+    "distance": 0.06273,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0107",
+    "parent": "R0021",
+    "child_members": [
+      "R0107-M004",
+      "R0107-M016"
+    ],
+    "parent_members": [
+      "R0021-M004",
+      "R0021-M020"
+    ],
+    "distance": 0.03935,
+    "type_pair": [
+      0,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0107",
+    "parent": "R0076",
+    "child_members": [
+      "R0107-M010",
+      "R0107-M013"
+    ],
+    "parent_members": [
+      "R0076-M026",
+      "R0076-M027"
+    ],
+    "distance": 0.08992,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0108",
+    "parent": "R0006",
+    "child_members": [
+      "R0108-M002",
+      "R0108-M011"
+    ],
+    "parent_members": [
+      "R0006-M025",
+      "R0006-M026"
+    ],
+    "distance": 0.08841,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0108",
+    "parent": "R0031",
+    "child_members": [
+      "R0108-M002",
+      "R0108-M011"
+    ],
+    "parent_members": [
+      "R0031-M013",
+      "R0031-M017"
+    ],
+    "distance": 0.10765,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0109",
+    "parent": "R0066",
+    "child_members": [
+      "R0109-M024",
+      "R0109-M025"
+    ],
+    "parent_members": [
+      "R0066-M019",
+      "R0066-M022"
+    ],
+    "distance": 0.07276,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0109",
+    "parent": "R0067",
+    "child_members": [
+      "R0109-M025",
+      "R0109-M026"
+    ],
+    "parent_members": [
+      "R0067-M009",
+      "R0067-M012"
+    ],
+    "distance": 0.05808,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0110",
+    "parent": "R0027",
+    "child_members": [
+      "R0110-M002",
+      "R0110-M011"
+    ],
+    "parent_members": [
+      "R0027-M001",
+      "R0027-M015"
+    ],
+    "distance": 0.25603,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  },
+  {
+    "child": "R0110",
+    "parent": "R0046",
+    "child_members": [
+      "R0110-M002",
+      "R0110-M011"
+    ],
+    "parent_members": [
+      "R0046-M003",
+      "R0046-M010"
+    ],
+    "distance": 0.25819,
+    "type_pair": [
+      4,
+      4
+    ],
+    "status": "nearest type-matched pair only, not proof of inheritance"
+  }
+]

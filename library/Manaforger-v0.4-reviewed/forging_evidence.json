@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "F001",
+    "name": "Conditional damage reversal",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Increase",
+        "Harm"
+      ],
+      "secondary": [
+        "Reverse",
+        "Time"
+      ],
+      "tertiary": [
+        "Harm"
+      ]
+    },
+    "outcome_summary": "When major harm would occur, reverse HP to an earlier turn.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Increase",
+        "Harm"
+      ],
+      "secondary": [
+        "Reverse",
+        "Time"
+      ],
+      "tertiary": [
+        "Harm"
+      ]
+    },
+    "audit_note": "Written trigger is major harm (approximately a quarter of life) and an earlier-turn HP reset. Primary Increase + Harm does not alone establish a threshold syntax; the same Harm appears in tertiary.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 8,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F002",
+    "name": "Fireball",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Fire"
+      ],
+      "primary": [
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Direction"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Fireball (named in Class p8; no outcome written here).",
+    "evidence_type": "cross-source",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Fire"
+      ],
+      "primary": [
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Direction"
+      ],
+      "tertiary": []
+    },
+    "audit_note": "Fireball label is on Class p8, not on forgings p3. Fire is central, Manifest and Sphere above, Direction right. No detailed outcome or mechanics.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "label only",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 8,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F003",
+    "name": "Revival",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Vessel"
+      ],
+      "secondary": [
+        "Revival",
+        "Control"
+      ],
+      "tertiary": [
+        "Material",
+        "Circumvent"
+      ]
+    },
+    "outcome_summary": "Moves a willing soul back into a body and heals it; consumes wealth; failure can cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Vessel"
+      ],
+      "secondary": [
+        "Revival",
+        "Control"
+      ],
+      "tertiary": [
+        "Material",
+        "Circumvent"
+      ]
+    },
+    "audit_note": "Written outcome is a willing soul returning to a body, with wealth consumption and failure conditions. Vessel is top, Revival + Control right, Material + Circumvent left; individual contributions are not isolated.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 8,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F004",
+    "name": "Pseudo time travel",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Move",
+        "Soul"
+      ],
+      "secondary": [
+        "Circumvent",
+        "Time"
+      ],
+      "tertiary": [
+        "Reverse"
+      ]
+    },
+    "outcome_summary": "Moves the caster’s soul back into their earlier body; failure may cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Move",
+        "Soul"
+      ],
+      "secondary": [
+        "Circumvent",
+        "Time"
+      ],
+      "tertiary": [
+        "Reverse"
+      ]
+    },
+    "audit_note": "Soul is primary alongside Move; Self is central. Circumvent + Time are secondary and Reverse tertiary. Distinct from reversal of the physical body in F018.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 8,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F005",
+    "name": "Disorienting fog",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Destination",
+        "Reverse"
+      ],
+      "secondary": [
+        "Change",
+        "Slow"
+      ],
+      "tertiary": [
+        "Darkness"
+      ]
+    },
+    "outcome_summary": "Dark fog makes persons lost and causes them to exit the side they entered after wandering.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Destination",
+        "Reverse"
+      ],
+      "secondary": [
+        "Change",
+        "Slow"
+      ],
+      "tertiary": [
+        "Darkness"
+      ]
+    },
+    "audit_note": "Destination spiral variant and Reverse are primary; Change + Slow right, Darkness left. Dark fog and failed navigation are the joint result, not proof Darkness alone disorients.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 9,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F006",
+    "name": "Healing",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Reverse",
+        "Harm"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "Heals target for 1d8 per slot plus intelligence.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Reverse",
+        "Harm"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "audit_note": "Person center; Reverse + Harm share the primary zone. The written healing outcome is strong evidence for reversal of harm, not a rule for all same-zone pairs.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 9,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F007",
+    "name": "Teleportation column",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Column"
+      ],
+      "primary": [
+        "Journey",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Transports creatures standing in the column to the location they are thinking of.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Column"
+      ],
+      "primary": [
+        "Journey",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "audit_note": "Column center selects a spatial region, not a creature. Journey + Circumvent top, Target + Destination right, Stagnancy left. Written result moves occupants to thought-of locations; not proof of a universal targeting syntax.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 9,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F008",
+    "name": "Remote eye",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Manifest"
+      ],
+      "primary": [
+        "Control",
+        "Sight",
+        "Sphere"
+      ],
+      "secondary": [
+        "Store",
+        "Sight"
+      ],
+      "tertiary": [
+        "Self",
+        "Mind"
+      ]
+    },
+    "outcome_summary": "Creates a hovering traveling eyeball-like sphere; caster sees what it sees.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Manifest"
+      ],
+      "primary": [
+        "Control",
+        "Sight",
+        "Sphere"
+      ],
+      "secondary": [
+        "Store",
+        "Sight"
+      ],
+      "tertiary": [
+        "Self",
+        "Mind"
+      ]
+    },
+    "audit_note": "Manifest center; Control + Sight + Sphere top; Store + Sight right; Self + Mind left. Written hovering eye and shared sight support joint interpretation. How a Manifest target selects a not-yet-existing entity is unresolved.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 9,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "creator_clarification": {
+      "rule": "Q02",
+      "text": "Central Manifest creates something in this forging."
+    },
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F009",
+    "name": "Invisibility",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Sight",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Change",
+        "Light"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Grants invisibility for a duration.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Sight",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Change",
+        "Light"
+      ],
+      "tertiary": []
+    },
+    "audit_note": "Sight + Circumvent top and Change + Light right. Invisibility is the combined outcome; no evidence that it bypasses nonvisual senses.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 9,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F010",
+    "name": "Fling / Blight?",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Move",
+        "Energy"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "outcome_summary": "Fling label also occurs in Class p10; no definite effect text here.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Move",
+        "Energy"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "audit_note": "Same drawing has ambiguous “Blight?” and “Fling” labels on forgings p5; Class p10 labels it Fling. No written effect. Do not use as proof of movement or damage mechanics.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "label only",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 10,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F011",
+    "name": "Magical night",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Sun"
+      ],
+      "primary": [
+        "Bind"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "outcome_summary": "On successful roll, creates magical night/darkness with limited visibility.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Sun"
+      ],
+      "primary": [
+        "Bind"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "audit_note": "Sun center; Bind top; Speed right; Entropy left. Magical night is the written outcome; literal solar alteration is not established.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 10,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F012",
+    "name": "Mana absorption inscription",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Vessel",
+        "Destroy",
+        "Entropy"
+      ],
+      "secondary": [
+        "Magic",
+        "Store",
+        "Goal"
+      ],
+      "tertiary": [
+        "Death"
+      ]
+    },
+    "outcome_summary": "Absorbs mana used by host; stores it until threshold then releases necrotic damage. Specialized pattern: zone ordering not established.",
+    "evidence_type": "special pattern",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established. Specialized geometry; listed zones are positional observations only; inventory may be incomplete.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Vessel",
+        "Destroy",
+        "Entropy"
+      ],
+      "secondary": [
+        "Magic",
+        "Store",
+        "Goal"
+      ],
+      "tertiary": [
+        "Death"
+      ]
+    },
+    "audit_note": "Specialized pattern with additional lobes. Written mana absorption, storage and necrotic discharge are reliable, but the ordinary four-zone chain is not established for this shape.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "partial / special",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "specialized layout; do not apply ordinary zone syntax",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "layout_note": "Grammar invariant across layouts per Q08; these specific lobe assignments remain partial and unverified."
+  },
+  {
+    "id": "F013",
+    "name": "Adrian’s forging",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Revival",
+        "Fire"
+      ],
+      "secondary": [
+        "Store",
+        "Fire",
+        "Magic"
+      ],
+      "tertiary": [
+        "Ego",
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Named specialized multi-zone diagram; no written outcome. Partial glyph inventory only.",
+    "evidence_type": "special pattern",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established. Specialized geometry; listed zones are positional observations only; inventory may be incomplete.",
+    "prior_transcription": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Revival",
+        "Fire"
+      ],
+      "secondary": [
+        "Store",
+        "Fire",
+        "Magic"
+      ],
+      "tertiary": [
+        "Ego",
+        "Stagnancy"
+      ]
+    },
+    "audit_note": "Specialized multi-lobed pattern; no written outcome beyond name. Existing glyph inventory is partial and zone names provisional.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "partial / special",
+    "outcome_status": "no described outcome",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 10,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "unresolved specialized pattern",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "layout_note": "Grammar invariant across layouts per Q08; these specific lobe assignments remain partial and unverified."
+  },
+  {
+    "id": "F014",
+    "name": "Mana storage (fire)",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Store"
+      ],
+      "secondary": [
+        "Fire"
+      ],
+      "tertiary": [
+        "Grow",
+        "Power"
+      ]
+    },
+    "outcome_summary": "Named fire mana storage; mechanism not fully specified.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Store"
+      ],
+      "secondary": [
+        "Fire"
+      ],
+      "tertiary": [
+        "Grow",
+        "Power"
+      ]
+    },
+    "audit_note": "Named fire mana storage; Magic center, Store top, Fire right, Grow + Power left. Label supports intended purpose only.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "label only",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 10,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F015",
+    "name": "Transfer to great flame",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Magic",
+        "Store",
+        "Fire"
+      ],
+      "secondary": [
+        "This"
+      ],
+      "tertiary": [
+        "Move",
+        "Magic",
+        "Fire"
+      ]
+    },
+    "outcome_summary": "Transfer to the great flame (brief label only).",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Magic",
+        "Store",
+        "Fire"
+      ],
+      "secondary": [
+        "This"
+      ],
+      "tertiary": [
+        "Move",
+        "Magic",
+        "Fire"
+      ]
+    },
+    "audit_note": "Brief transfer-to-great-flame label, not full effect description. This center and right; Store + Magic + Fire top; Move + Magic + Fire left.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "label only",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 11,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F016",
+    "name": "Growth",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Grow"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "They grow.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Grow"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "audit_note": "Single Grow operation applied to Life; written “they grow.” No evidence of rate, size limit, or applicability to nonliving targets.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 11,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F017",
+    "name": "Movement reversal",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Move"
+      ],
+      "secondary": [
+        "Reverse"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "If they try to move in a direction, it is reversed for a duration.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Move"
+      ],
+      "secondary": [
+        "Reverse"
+      ],
+      "tertiary": []
+    },
+    "audit_note": "Life center, Move top, Reverse right. Written result reverses attempted movement; clean example of secondary modifying primary. Does not validate Move’s disputed composition.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 11,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F018",
+    "name": "Body reversion",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Reverse",
+        "Time"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "Reverts caster’s body to an earlier state; exhaustion on next rest.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Reverse",
+        "Time"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "audit_note": "Self center; Reverse + Time top. Explicit earlier body state and delayed exhaustion. Does not imply all reversal is time travel.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "parallel_source": {
+      "document": "Class.pdf",
+      "page": 11,
+      "note": "overlapping historical drawing; not independent experimental confirmation"
+    },
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F019",
+    "name": "Energy shield",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Energy",
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Target",
+        "Circumvent",
+        "Violence"
+      ],
+      "tertiary": [
+        "Violence",
+        "Change",
+        "Magic"
+      ]
+    },
+    "outcome_summary": "Creates dormant energy sphere; redirects attacks and converts them into equivalent energy.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Energy",
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Target",
+        "Circumvent",
+        "Violence"
+      ],
+      "tertiary": [
+        "Violence",
+        "Change",
+        "Magic"
+      ]
+    },
+    "audit_note": "Self center; Energy + Manifest + Sphere top; Target + Circumvent + Violence right; Violence + Change + Magic left. Written attack redirection and conversion to energy; attribution of each effect to a single rune remains uncertain.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F020",
+    "name": "Magic capture plate",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Move",
+        "Store"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Cold",
+        "Material"
+      ]
+    },
+    "outcome_summary": "Draws magic from closest accessible source, stores some, returns some and cools material; special plate returns energy to spell.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Move",
+        "Store"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Cold",
+        "Material"
+      ]
+    },
+    "audit_note": "Magic center; Move + Store top; Target + Destination right; Cold + Material left. Written nearest accessible source, partial storage and return, cooling material. No universal exchange law established.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F021",
+    "name": "Natural regeneration",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Life",
+        "Increase",
+        "Nature"
+      ],
+      "secondary": [
+        "Reverse",
+        "Harm"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Activates natural healing, restores limbs and HP; failure can cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Life",
+        "Increase",
+        "Nature"
+      ],
+      "secondary": [
+        "Reverse",
+        "Harm"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "audit_note": "Person center; Life + Increase + Nature top; Reverse + Harm right; Stagnancy left. Written natural healing and limb restoration; failure can cause soulsplit. Stagnancy’s contribution unresolved.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F022",
+    "name": "Soul relocation",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Thought",
+        "Change",
+        "Target"
+      ],
+      "secondary": [
+        "Target",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "Journey"
+      ]
+    },
+    "outcome_summary": "Retargets to a soul thought of by original target, then teleports that soul to original target location.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Thought",
+        "Change",
+        "Target"
+      ],
+      "secondary": [
+        "Target",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "Journey"
+      ]
+    },
+    "audit_note": "Soul center; Thought + Change + Target top; Target + Move right; Circumvent + Journey left. Written retargeting to a thought-of soul and teleportation to initial target location. Selection and movement are distinct but exact same-zone parsing unknown.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F023",
+    "name": "Soul repair",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Repair",
+        "Soul"
+      ],
+      "secondary": [
+        "Free",
+        "Entropy"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Repairs soul, heals soulsplit, releases accumulated entropy into air; excess causes necrotic damage.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Repair",
+        "Soul"
+      ],
+      "secondary": [
+        "Free",
+        "Entropy"
+      ],
+      "tertiary": []
+    },
+    "audit_note": "Person center; Repair + Soul top; Free + Entropy right. Explicit soul repair, release of accumulated entropy, negation of some entropy, residual necrotic damage. Does not establish a general entropy equation.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F024",
+    "name": "Magic lock",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Bind",
+        "Magic"
+      ],
+      "secondary": [
+        "Revoke",
+        "Person",
+        "Store"
+      ],
+      "tertiary": [
+        "Store",
+        "Ego"
+      ]
+    },
+    "outcome_summary": "Locks magic flow on inscribed object except for person who first activated it.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Bind",
+        "Magic"
+      ],
+      "secondary": [
+        "Revoke",
+        "Person",
+        "Store"
+      ],
+      "tertiary": [
+        "Store",
+        "Ego"
+      ]
+    },
+    "audit_note": "This center; Bind + Magic top; Revoke + Person + Store right; Store + Ego left. Written lock on inscribed object with exception for initial activator; no single glyph independently proves authentication.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F025",
+    "name": "Polymorph",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Mold"
+      ],
+      "secondary": [
+        "Beast"
+      ],
+      "tertiary": [
+        "Thought",
+        "Sight"
+      ]
+    },
+    "outcome_summary": "Polymorph label; no detailed mechanism.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Mold"
+      ],
+      "secondary": [
+        "Beast"
+      ],
+      "tertiary": [
+        "Thought",
+        "Sight"
+      ]
+    },
+    "audit_note": "Person center; Mold top; Beast right; Thought + Sight left. Named Polymorph only. Exact choice of beast, duration, and eligibility unknown.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "label only",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F026",
+    "name": "Electromagnet",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Electricity",
+        "Manifest"
+      ],
+      "secondary": [
+        "Speed",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "This"
+      ]
+    },
+    "outcome_summary": "Produces spinning electric current; induces magnetic field if material metallic.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Electricity",
+        "Manifest"
+      ],
+      "secondary": [
+        "Speed",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "This"
+      ]
+    },
+    "audit_note": "This center; Electricity + Manifest top; Speed + Move right; Circumvent + This left. Written spinning electric current and conditional magnetic field if metallic. “The” is extraneous printed text in PDF, not a rune.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F027",
+    "name": "Field Creator",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Idea"
+      ],
+      "primary": [
+        "Energy",
+        "Change",
+        "Magic"
+      ],
+      "secondary": [
+        "Move",
+        "This"
+      ],
+      "tertiary": [
+        "Store",
+        "Column",
+        "Blood"
+      ]
+    },
+    "outcome_summary": "Creates magic capture field; stores magic in aligned blood; targets nearest idea.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Idea"
+      ],
+      "primary": [
+        "Energy",
+        "Change",
+        "Magic"
+      ],
+      "secondary": [
+        "Move",
+        "This"
+      ],
+      "tertiary": [
+        "Store",
+        "Column",
+        "Blood"
+      ]
+    },
+    "audit_note": "Idea center; Energy + Change + Magic top; Move + This right; Store + Column + Blood left. Written capture field, storage in column-aligned blood, targets nearest idea. Nearest selection is contextual, not a default for Idea.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F028",
+    "name": "Location Storage Module",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Thought"
+      ],
+      "primary": [
+        "Idea",
+        "Store",
+        "Destination"
+      ],
+      "secondary": [
+        "Name",
+        "This"
+      ],
+      "tertiary": [
+        "Entangled"
+      ]
+    },
+    "outcome_summary": "Stores thought of a location at activation and creates a name for itself.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Thought"
+      ],
+      "primary": [
+        "Idea",
+        "Store",
+        "Destination"
+      ],
+      "secondary": [
+        "Name",
+        "This"
+      ],
+      "tertiary": [
+        "Entangled"
+      ]
+    },
+    "audit_note": "Thought center; Idea + Store + Destination top; Name + This right; Entangled left. Written location thought storage and naming itself. No proof of general naming uniqueness or scope.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F029",
+    "name": "Translator",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Name"
+      ],
+      "primary": [
+        "Store",
+        "Idea",
+        "Target"
+      ],
+      "secondary": [
+        "Move",
+        "This",
+        "Copy"
+      ],
+      "tertiary": [
+        "Slow"
+      ]
+    },
+    "outcome_summary": "Targets stored idea in nearest named entity, moves it to itself slowly, creating copy.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established.",
+    "prior_transcription": {
+      "target": [
+        "Name"
+      ],
+      "primary": [
+        "Store",
+        "Idea",
+        "Target"
+      ],
+      "secondary": [
+        "Move",
+        "This",
+        "Copy"
+      ],
+      "tertiary": [
+        "Slow"
+      ]
+    },
+    "audit_note": "Name center; Store + Idea + Target top; Move + This + Copy right; Slow left. Written nearest named entity, slow transfer and copy. Copy is supported contextually; whether Move is destructive absent Copy remains unknown.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "outcome_status": "written",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed",
+    "creator_clarification": {
+      "rule": "Q07",
+      "text": "Intended result: a copy is left behind and the original is moved."
+    },
+    "reference_rule": "Self=caster; This=inscribed object (Q03); no context override."
+  },
+  {
+    "id": "F030",
+    "name": "Flash",
+    "source": {
+      "document": "Class.pdf",
+      "page": 10
+    },
+    "zones": {
+      "target": [
+        "Light"
+      ],
+      "primary": [
+        "Manifest"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "Flash (label only).",
+    "evidence_type": "label only",
+    "outcome_status": "label only",
+    "audit_note": "Simple named Manifest-on-Light construction; no explicit effect magnitude or duration.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F031",
+    "name": "Power carryover",
+    "source": {
+      "document": "Class.pdf",
+      "page": 10
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Power"
+      ],
+      "secondary": [
+        "Power"
+      ],
+      "tertiary": [
+        "Power"
+      ]
+    },
+    "outcome_summary": "The next forging you produce will have the power put into this forging.",
+    "evidence_type": "written",
+    "outcome_status": "written",
+    "audit_note": "Repeated Power through all three modifier zones; supports carryover of power, not a formula or proof that a single Power stores it.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  },
+  {
+    "id": "F032",
+    "name": "Unnamed Life / Bind / Darkness",
+    "source": {
+      "document": "Class.pdf",
+      "page": 11
+    },
+    "zones": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Bind"
+      ],
+      "secondary": [
+        "Darkness"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": null,
+    "evidence_type": "no described outcome",
+    "outcome_status": "no described outcome",
+    "audit_note": "No written outcome. Do not infer blindness, death, or immobilization from glyphs alone.",
+    "zone_scope": "target <- primary <- secondary <- tertiary; same-zone runes interpreted jointly as one; no binary grouping or sequence",
+    "zone_transcription_status": "visually rechecked; glyph matches are interpretive",
+    "pre_review_zone_scope": "target <- primary <- secondary <- tertiary; same-zone relationships unspecified",
+    "creator_grammar_refs": [
+      "Q01",
+      "Q08"
+    ],
+    "individual_transcription_review": "not individually reviewed"
+  }
+]

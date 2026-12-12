@@ -1,0 +1,306 @@
+[
+  {
+    "rune_id": "R0002",
+    "asset": "variants_original/R0002_O0003.png",
+    "source_observation": {
+      "observation_id": "O0003",
+      "asset": "glyphs/variants/O0003.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          192,
+          388,
+          246,
+          450
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0003",
+    "asset": "variants_original/R0003_O0002.png",
+    "source_observation": {
+      "observation_id": "O0002",
+      "asset": "glyphs/variants/O0002.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          133,
+          386,
+          187,
+          448
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0004",
+    "asset": "variants_original/R0004_O0004.png",
+    "source_observation": {
+      "observation_id": "O0004",
+      "asset": "glyphs/variants/O0004.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          253,
+          387,
+          305,
+          449
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0005",
+    "asset": "variants_original/R0005_O0005.png",
+    "source_observation": {
+      "observation_id": "O0005",
+      "asset": "glyphs/variants/O0005.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          311,
+          389,
+          365,
+          449
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0006",
+    "asset": "variants_original/R0006_O0006.png",
+    "source_observation": {
+      "observation_id": "O0006",
+      "asset": "glyphs/variants/O0006.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          369,
+          385,
+          423,
+          447
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0007",
+    "asset": "variants_original/R0007_O0007.png",
+    "source_observation": {
+      "observation_id": "O0007",
+      "asset": "glyphs/variants/O0007.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          432,
+          387,
+          486,
+          447
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0008",
+    "asset": "variants_original/R0008_O0010.png",
+    "source_observation": {
+      "observation_id": "O0010",
+      "asset": "glyphs/variants/O0010.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          608,
+          388,
+          662,
+          448
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0009",
+    "asset": "variants_original/R0009_O0009.png",
+    "source_observation": {
+      "observation_id": "O0009",
+      "asset": "glyphs/variants/O0009.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          555,
+          386,
+          601,
+          450
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0010",
+    "asset": "variants_original/R0010_O0015.png",
+    "source_observation": {
+      "observation_id": "O0015",
+      "asset": "glyphs/variants/O0015.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          285,
+          442,
+          337,
+          504
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0011",
+    "asset": "variants_original/R0011_O0011.png",
+    "source_observation": {
+      "observation_id": "O0011",
+      "asset": "glyphs/variants/O0011.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          666,
+          387,
+          720,
+          447
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0012",
+    "asset": "variants_original/R0012_O0016.png",
+    "source_observation": {
+      "observation_id": "O0016",
+      "asset": "glyphs/variants/O0016.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          465,
+          777,
+          511,
+          817
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0013",
+    "asset": "variants_original/R0013_O0008.png",
+    "source_observation": {
+      "observation_id": "O0008",
+      "asset": "glyphs/variants/O0008.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          492,
+          387,
+          546,
+          449
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0014",
+    "asset": "variants_original/R0014_O0012.png",
+    "source_observation": {
+      "observation_id": "O0012",
+      "asset": "glyphs/variants/O0012.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          107,
+          443,
+          159,
+          497
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0015",
+    "asset": "variants_original/R0015_O0013.png",
+    "source_observation": {
+      "observation_id": "O0013",
+      "asset": "glyphs/variants/O0013.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          167,
+          445,
+          215,
+          497
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0018",
+    "asset": "variants_original/R0018_O0014.png",
+    "source_observation": {
+      "observation_id": "O0014",
+      "asset": "glyphs/variants/O0014.png",
+      "status": "Provisional",
+      "source": {
+        "document": "Calligraphic Runedex.pdf",
+        "page": 2,
+        "evidence_pixel_box": [
+          221,
+          447,
+          275,
+          495
+        ]
+      }
+    }
+  },
+  {
+    "rune_id": "R0083",
+    "asset": "variants_original/R0083_R0112.png",
+    "source_observation": {
+      "asset": "glyphs/R0112.png",
+      "source_references": [
+        {
+          "document": "Class.pdf",
+          "page": 4
+        },
+        {
+          "document": "Rune Portraits.pdf",
+          "page": 2
+        }
+      ],
+      "status": "creator-confirmed identity",
+      "historical_rune_id": "R0112"
+    }
+  }
+]
