@@ -1,0 +1,196 @@
+{
+  "schema": "manaforger-semantic-review/1",
+  "base_version": "0.3-semantic-draft",
+  "reviews": [
+    {
+      "rune_id": "R0002",
+      "decision": "approved",
+      "definition": "The principle of disruption, dissolution or loss of established arrangement.",
+      "composition_interpretation": "Revoke doubles Entropy; Life combines it with Order. This is not a thermodynamic definition.",
+      "note": "while not thermodynamic, it's more the mathematical definition. S. It's also chaos. life comes from a broil of chaos that could not have existed without some order. "
+    },
+    {
+      "rune_id": "R0001",
+      "decision": "approved",
+      "definition": "The capacity or medium through which runic effects are powered or realized.",
+      "composition_interpretation": "Mana storage uses its glyph; its relation to the four foundations is not established.",
+      "note": "from all thigns magic comes, and to all things it goes. it can be represented as the progenitor of the foundatuional runes. "
+    },
+    {
+      "rune_id": "R0003",
+      "decision": "approved",
+      "definition": "The principle of coherence, arrangement and maintained structure.",
+      "composition_interpretation": "Control doubles Order; Life combines it with Entropy.",
+      "note": "control is a derivation of order, the act of making the orderly more ordered. making an arrangement out of the unarranged. "
+    },
+    {
+      "rune_id": "R0004",
+      "decision": "approved",
+      "definition": "The principle of making a concept present or giving it form.",
+      "composition_interpretation": "Mold doubles Manifest; material and elemental recipes repeatedly use it.",
+      "note": "to manifest an idea. "
+    },
+    {
+      "rune_id": "R0005",
+      "decision": "approved",
+      "definition": "The principle of temporal succession and duration.",
+      "composition_interpretation": "Change, Reverse and Stagnancy combine it with other temporal or disruptive concepts.",
+      "note": ""
+    },
+    {
+      "rune_id": "R0007",
+      "decision": "approved",
+      "definition": "The lunar concept or form represented by the Moon rune.",
+      "composition_interpretation": "Entropy and Manifest establish ancestry, but do not explain lunar or geometric meaning unambiguously.",
+      "note": "as the sun and moon are mytholocially oppisites, and order and entropy are as well, thier manifestations take similar shapes. "
+    },
+    {
+      "rune_id": "R0011",
+      "decision": "approved",
+      "definition": "The solar concept or source of illumination and energetic presence.",
+      "composition_interpretation": "Order and Manifest suggest a coherent manifestation; exact solar interpretation is uncertain.",
+      "note": "as the sun and moon are mytholocially oppisites, and order and entropy are as well, thier manifestations take similar shapes. "
+    },
+    {
+      "rune_id": "R0014",
+      "decision": "approved",
+      "definition": "Form or shaping of something into a defined configuration.",
+      "composition_interpretation": "Repeated Manifest suggests form made explicit; no alternative geometry is proposed.",
+      "note": "to manifest a manifested thing it to change its shape. to mold it. "
+    },
+    {
+      "rune_id": "R0015",
+      "decision": "approved",
+      "definition": "Persistence without progression or meaningful alteration.",
+      "composition_interpretation": "Repeated Time may indicate duration without change; the exact rationale is uncertain.",
+      "note": "time alone moves at a normal pace, but time componded becomes stagnant. not stopped, but compondingly more slow. "
+    },
+    {
+      "rune_id": "R0016",
+      "decision": "approved",
+      "definition": "Rate at which movement or a process progresses.",
+      "composition_interpretation": "Stagnancy and Reverse suggest a contrast with arrested progression; precise rationale uncertain.",
+      "note": "to reverse a stagnant flow is to create a speedy one, as reverse does not simply revert somehthing to it;s original state but mirrors it to it's oppisite. "
+    },
+    {
+      "rune_id": "R0033",
+      "decision": "approved",
+      "definition": "A three-dimensional rounded form.",
+      "composition_interpretation": "Mold and Moon suggest shaping a lunar form; exact geometric logic is deferred.",
+      "note": "taking the from of a celestial body. or to use the moon as a mold. any spereical rune could work here, such as sun. "
+    },
+    {
+      "rune_id": "R0036",
+      "decision": "corrected",
+      "definition": "Change of position or progression through space.",
+      "composition_interpretation": "Historical Speed + Control is disputed; proposed Speed + Change remains deferred.",
+      "note": "to change the speed of something, you need to move it, apply force to it. maybe manifest and speed could do it too. "
+    },
+    {
+      "rune_id": "R0038",
+      "decision": "approved",
+      "definition": "A planar four-sided form with equal sides and right angles.",
+      "composition_interpretation": "Line and Grow suggest extension of linear form; exact construction rationale uncertain.",
+      "note": "a linear form, grown from a line to a plane, is a rectangle, or square in this case. the same logic for square to cube"
+    },
+    {
+      "rune_id": "R0041",
+      "decision": "approved",
+      "definition": "A planar three-sided form.",
+      "composition_interpretation": "Durability and Mold suggest stable shaped form; geometric rationale uncertain.",
+      "note": "stability made incarnate is a triangle. it's the most sturdy shape and would natrually fall out of durability. "
+    },
+    {
+      "rune_id": "R0042",
+      "decision": "approved",
+      "definition": "A tapering three-dimensional form with a circular base and apex.",
+      "composition_interpretation": "Triangle and Sphere suggest combining taper and roundness; not a formal geometric construction.",
+      "note": ""
+    },
+    {
+      "rune_id": "R0043",
+      "decision": "approved",
+      "definition": "A closed planar round form.",
+      "composition_interpretation": "Sphere and Change suggest transformation of rounded volume into planar form.",
+      "note": ""
+    },
+    {
+      "rune_id": "R0051",
+      "decision": "approved",
+      "definition": "A particular present entity or referent indicated in context.",
+      "composition_interpretation": "Self and Manifest suggest identity made particular or present; reference rules are unspecified.",
+      "note": "mainfestation of self is oneself, said as a person, will alwasy refer to the corperal body they are in: this body. this. "
+    },
+    {
+      "rune_id": "R0049",
+      "decision": "approved",
+      "definition": "The individuating sense or experience of oneself.",
+      "composition_interpretation": "Mind and Entropy suggest a differentiated mental identity; precise rationale uncertain.",
+      "note": "the ego is the chaos of mind. while mind implies constructed or orderd thoughts, ego proceeds more chaotially until moved via order"
+    },
+    {
+      "rune_id": "R0053",
+      "decision": "approved",
+      "definition": "A condition of connectedness or interdependence that constrains separation.",
+      "composition_interpretation": "Bind and Ego suggest attachment involving individual identity; physical scope uncertain.",
+      "note": "binding of an ego results in entangled mind states. and giving bind an ego, or making it more conceptual, results in entanglement rather than simply bind. maybe the entropy rune works better here."
+    },
+    {
+      "rune_id": "R0064",
+      "decision": "approved",
+      "definition": "Augmentation in amount, intensity or extent.",
+      "composition_interpretation": "Change and Light suggest amplified manifestation; the specific role of Light is uncertain.",
+      "note": "similar to the moon/sun analogy, light is conceptually a positive, so to change somethign positively is to increase it. simialrly, change+darkness shoudl result in teh decrease rune. "
+    },
+    {
+      "rune_id": "R0067",
+      "decision": "approved",
+      "definition": "A sudden discharge of energetic force, represented by lightning.",
+      "composition_interpretation": "Energy and Lost suggest uncontrolled or displaced energy; precise rationale uncertain.",
+      "note": "the act of energy being discharged suddenly, or having no home, or being lost, creates lightning. "
+    },
+    {
+      "rune_id": "R0074",
+      "decision": "approved",
+      "definition": "Electrical energy or activity beyond a single lightning event.",
+      "composition_interpretation": "Lightning and Entropy suggest disruptive electrical activity; exact distinction uncertain.",
+      "note": "the entropic or chaotic form of lightning is electricity. or electrons to be percice, but electricity is as far down the science road as i'm willing to go with the runes"
+    },
+    {
+      "rune_id": "R0084",
+      "decision": "approved",
+      "definition": "Separation or examination of a bound whole into constituent parts.",
+      "composition_interpretation": "Destroy and Bind suggest undoing a binding; analytical versus destructive scope uncertain.",
+      "note": "binding destruction to certain parts ina. dissection. controlled destruction. "
+    },
+    {
+      "rune_id": "R0085",
+      "decision": "approved",
+      "definition": "A deep attachment involving intimate understanding or exposure of relational bonds.",
+      "composition_interpretation": "Dissect and Family suggest examining or opening relational connections; emotional rationale requires review.",
+      "note": "the dissection of family is love. what makes a family is not blood but love. you're family if there's love. "
+    },
+    {
+      "rune_id": "R0089",
+      "decision": "approved",
+      "definition": "Confidence or willingness to rely on another despite exposure or vulnerability.",
+      "composition_interpretation": "Dissect and Love suggest openness within attachment; rationale is interpretive.",
+      "note": "the inner workings of a love is trust in the loved one. the ket component "
+    },
+    {
+      "rune_id": "R0095",
+      "decision": "approved",
+      "definition": "An absence or emptiness given conceptual presence.",
+      "composition_interpretation": "Apathy and Manifest suggest manifested absence of concern; physical versus emotional scope uncertain.",
+      "note": "both physical and emotional void. manifested apathy creates both. "
+    },
+    {
+      "rune_id": "R0104",
+      "note": "the foundation of nature is earth. maybe dissection would work better here. "
+    },
+    {
+      "rune_id": "R0107",
+      "note": "ichor need not be biolocial or divine, it's defined in this lore as a energy carrying liquid"
+    }
+  ]
+}

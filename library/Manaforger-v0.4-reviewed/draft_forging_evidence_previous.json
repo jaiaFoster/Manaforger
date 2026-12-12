@@ -1,0 +1,778 @@
+[
+  {
+    "id": "F001",
+    "name": "Conditional damage reversal",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Increase",
+        "Harm"
+      ],
+      "secondary": [
+        "Reverse",
+        "Time"
+      ],
+      "tertiary": [
+        "Harm"
+      ]
+    },
+    "outcome_summary": "When major harm would occur, reverse HP to an earlier turn.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F002",
+    "name": "Fireball",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Fire"
+      ],
+      "primary": [
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Direction"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Fireball (named in Class p8; no outcome written here).",
+    "evidence_type": "cross-source",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F003",
+    "name": "Revival",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Vessel"
+      ],
+      "secondary": [
+        "Revival",
+        "Control"
+      ],
+      "tertiary": [
+        "Material",
+        "Circumvent"
+      ]
+    },
+    "outcome_summary": "Moves a willing soul back into a body and heals it; consumes wealth; failure can cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F004",
+    "name": "Pseudo time travel",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 3
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Move",
+        "Soul"
+      ],
+      "secondary": [
+        "Circumvent",
+        "Time"
+      ],
+      "tertiary": [
+        "Reverse"
+      ]
+    },
+    "outcome_summary": "Moves the caster’s soul back into their earlier body; failure may cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F005",
+    "name": "Disorienting fog",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Destination",
+        "Reverse"
+      ],
+      "secondary": [
+        "Change",
+        "Slow"
+      ],
+      "tertiary": [
+        "Darkness"
+      ]
+    },
+    "outcome_summary": "Dark fog makes persons lost and causes them to exit the side they entered after wandering.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F006",
+    "name": "Healing",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Reverse",
+        "Harm"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "Heals target for 1d8 per slot plus intelligence.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F007",
+    "name": "Teleportation column",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Column"
+      ],
+      "primary": [
+        "Journey",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Transports creatures standing in the column to the location they are thinking of.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F008",
+    "name": "Remote eye",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Manifest"
+      ],
+      "primary": [
+        "Control",
+        "Sight",
+        "Sphere"
+      ],
+      "secondary": [
+        "Store",
+        "Sight"
+      ],
+      "tertiary": [
+        "Self",
+        "Mind"
+      ]
+    },
+    "outcome_summary": "Creates a hovering traveling eyeball-like sphere; caster sees what it sees.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F009",
+    "name": "Invisibility",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 4
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Sight",
+        "Circumvent"
+      ],
+      "secondary": [
+        "Change",
+        "Light"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Grants invisibility for a duration.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F010",
+    "name": "Fling / Blight?",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Move",
+        "Energy"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "outcome_summary": "Fling label also occurs in Class p10; no definite effect text here.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F011",
+    "name": "Magical night",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Sun"
+      ],
+      "primary": [
+        "Bind"
+      ],
+      "secondary": [
+        "Speed"
+      ],
+      "tertiary": [
+        "Entropy"
+      ]
+    },
+    "outcome_summary": "On successful roll, creates magical night/darkness with limited visibility.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F012",
+    "name": "Mana absorption inscription",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Vessel",
+        "Destroy",
+        "Entropy"
+      ],
+      "secondary": [
+        "Magic",
+        "Store",
+        "Goal"
+      ],
+      "tertiary": [
+        "Death"
+      ]
+    },
+    "outcome_summary": "Absorbs mana used by host; stores it until threshold then releases necrotic damage. Specialized pattern: zone ordering not established.",
+    "evidence_type": "special pattern",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established. Specialized geometry; listed zones are positional observations only; inventory may be incomplete."
+  },
+  {
+    "id": "F013",
+    "name": "Adrian’s forging",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Revival",
+        "Fire"
+      ],
+      "secondary": [
+        "Store",
+        "Fire",
+        "Magic"
+      ],
+      "tertiary": [
+        "Ego",
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Named specialized multi-zone diagram; no written outcome. Partial glyph inventory only.",
+    "evidence_type": "special pattern",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established. Specialized geometry; listed zones are positional observations only; inventory may be incomplete."
+  },
+  {
+    "id": "F014",
+    "name": "Mana storage (fire)",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 5
+    },
+    "zones": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Store"
+      ],
+      "secondary": [
+        "Fire"
+      ],
+      "tertiary": [
+        "Grow",
+        "Power"
+      ]
+    },
+    "outcome_summary": "Named fire mana storage; mechanism not fully specified.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F015",
+    "name": "Transfer to great flame",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Magic",
+        "Store",
+        "Fire"
+      ],
+      "secondary": [
+        "This"
+      ],
+      "tertiary": [
+        "Move",
+        "Magic",
+        "Fire"
+      ]
+    },
+    "outcome_summary": "Transfer to the great flame (brief label only).",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F016",
+    "name": "Growth",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Grow"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "They grow.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F017",
+    "name": "Movement reversal",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Life"
+      ],
+      "primary": [
+        "Move"
+      ],
+      "secondary": [
+        "Reverse"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "If they try to move in a direction, it is reversed for a duration.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F018",
+    "name": "Body reversion",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 6
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Reverse",
+        "Time"
+      ],
+      "secondary": [],
+      "tertiary": []
+    },
+    "outcome_summary": "Reverts caster’s body to an earlier state; exhaustion on next rest.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F019",
+    "name": "Energy shield",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Self"
+      ],
+      "primary": [
+        "Energy",
+        "Manifest",
+        "Sphere"
+      ],
+      "secondary": [
+        "Target",
+        "Circumvent",
+        "Violence"
+      ],
+      "tertiary": [
+        "Violence",
+        "Change",
+        "Magic"
+      ]
+    },
+    "outcome_summary": "Creates dormant energy sphere; redirects attacks and converts them into equivalent energy.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F020",
+    "name": "Magic capture plate",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Magic"
+      ],
+      "primary": [
+        "Move",
+        "Store"
+      ],
+      "secondary": [
+        "Target",
+        "Destination"
+      ],
+      "tertiary": [
+        "Cold",
+        "Material"
+      ]
+    },
+    "outcome_summary": "Draws magic from closest accessible source, stores some, returns some and cools material; special plate returns energy to spell.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F021",
+    "name": "Natural regeneration",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 7
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Life",
+        "Increase",
+        "Nature"
+      ],
+      "secondary": [
+        "Reverse",
+        "Harm"
+      ],
+      "tertiary": [
+        "Stagnancy"
+      ]
+    },
+    "outcome_summary": "Activates natural healing, restores limbs and HP; failure can cause soulsplit.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F022",
+    "name": "Soul relocation",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Soul"
+      ],
+      "primary": [
+        "Thought",
+        "Change",
+        "Target"
+      ],
+      "secondary": [
+        "Target",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "Journey"
+      ]
+    },
+    "outcome_summary": "Retargets to a soul thought of by original target, then teleports that soul to original target location.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F023",
+    "name": "Soul repair",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Repair",
+        "Soul"
+      ],
+      "secondary": [
+        "Free",
+        "Entropy"
+      ],
+      "tertiary": []
+    },
+    "outcome_summary": "Repairs soul, heals soulsplit, releases accumulated entropy into air; excess causes necrotic damage.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F024",
+    "name": "Magic lock",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Bind",
+        "Magic"
+      ],
+      "secondary": [
+        "Revoke",
+        "Person",
+        "Store"
+      ],
+      "tertiary": [
+        "Store",
+        "Ego"
+      ]
+    },
+    "outcome_summary": "Locks magic flow on inscribed object except for person who first activated it.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F025",
+    "name": "Polymorph",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 8
+    },
+    "zones": {
+      "target": [
+        "Person"
+      ],
+      "primary": [
+        "Mold"
+      ],
+      "secondary": [
+        "Beast"
+      ],
+      "tertiary": [
+        "Thought",
+        "Sight"
+      ]
+    },
+    "outcome_summary": "Polymorph label; no detailed mechanism.",
+    "evidence_type": "label only",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F026",
+    "name": "Electromagnet",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "This"
+      ],
+      "primary": [
+        "Electricity",
+        "Manifest"
+      ],
+      "secondary": [
+        "Speed",
+        "Move"
+      ],
+      "tertiary": [
+        "Circumvent",
+        "This"
+      ]
+    },
+    "outcome_summary": "Produces spinning electric current; induces magnetic field if material metallic.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F027",
+    "name": "Field Creator",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Idea"
+      ],
+      "primary": [
+        "Energy",
+        "Change",
+        "Magic"
+      ],
+      "secondary": [
+        "Move",
+        "This"
+      ],
+      "tertiary": [
+        "Store",
+        "Column",
+        "Blood"
+      ]
+    },
+    "outcome_summary": "Creates magic capture field; stores magic in aligned blood; targets nearest idea.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F028",
+    "name": "Location Storage Module",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Thought"
+      ],
+      "primary": [
+        "Idea",
+        "Store",
+        "Destination"
+      ],
+      "secondary": [
+        "Name",
+        "This"
+      ],
+      "tertiary": [
+        "Entangled"
+      ]
+    },
+    "outcome_summary": "Stores thought of a location at activation and creates a name for itself.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  },
+  {
+    "id": "F029",
+    "name": "Translator",
+    "source": {
+      "document": "forgings.pdf",
+      "page": 9
+    },
+    "zones": {
+      "target": [
+        "Name"
+      ],
+      "primary": [
+        "Store",
+        "Idea",
+        "Target"
+      ],
+      "secondary": [
+        "Move",
+        "This",
+        "Copy"
+      ],
+      "tertiary": [
+        "Slow"
+      ]
+    },
+    "outcome_summary": "Targets stored idea in nearest named entity, moves it to itself slowly, creating copy.",
+    "evidence_type": "written",
+    "notes": "Zone glyph transcriptions are inferred visual matches; intra-zone composition/order not established."
+  }
+]

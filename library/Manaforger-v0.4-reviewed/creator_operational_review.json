@@ -1,0 +1,41 @@
+{
+  "schema": "manaforger-operational-review/1",
+  "base_version": "0.4-validation-draft",
+  "exported_at": "2026-12-11T04:05:45.307Z",
+  "questions": {
+    "Q01": {
+      "text": "the runes are combined as if it were one rune, no bianary or sequental anything matters. this is risky due to the uncertain and chaotic nature of it",
+      "decision": "approved"
+    },
+    "Q02": {
+      "decision": "approved",
+      "text": "the answer is all three, depending on the central rune. in general, and in the remote eye spell, manifest creates something. "
+    },
+    "Q03": {
+      "decision": "approved",
+      "text": "self means caster, this is object bearing the inscription, context does not ovverride. "
+    },
+    "Q04": {
+      "decision": "approved",
+      "text": "generally it needs a target or property to invert. but in rare cases it can work on it's own like in a blood fountain matrix "
+    },
+    "Q05": {
+      "decision": "approved",
+      "text": "all should be encoded. intent matters very little if at all unless it's part of the encoded runic transcribing"
+    },
+    "Q06": {
+      "decision": "approved",
+      "text": "magic is any form of magic whether it be manifested or inert. energy is a state of magic already manifested e.g. fire. power is inert energy e.g. aura or stored energy"
+    },
+    "Q07": {
+      "decision": "approved",
+      "text": "an idea is a group of thoughts. it does not remove it's source but it moves the source itself. in this forging i wanted a copy left behind AND the original moved. "
+    },
+    "Q08": {
+      "decision": "approved",
+      "text": "grammer is consistent across layouts and lobes, but some layouts offere additional benefits such as more spaces to put runes. "
+    }
+  },
+  "runes": {},
+  "forgings": {}
+}

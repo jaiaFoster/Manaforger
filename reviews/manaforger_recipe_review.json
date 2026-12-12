@@ -1,0 +1,439 @@
+{
+  "schema": "manaforger-recipe-review/1",
+  "base_version": "0.1-preview",
+  "exported_at": "2026-12-11T01:10:56.107Z",
+  "review_count": 30,
+  "reviews": [
+    {
+      "recipe_id": "C0034",
+      "original": {
+        "result_id": "R0034",
+        "constituents": [
+          "R0016",
+          "R0013"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:02:06.780Z"
+    },
+    {
+      "recipe_id": "C0036",
+      "original": {
+        "result_id": "R0036",
+        "constituents": [
+          "R0016",
+          "R0013"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "deferred",
+      "note": "This should not share a recipie with direction. should be speed + change",
+      "reviewed_at": "2026-12-11T01:04:28.329Z"
+    },
+    {
+      "recipe_id": "C0085",
+      "original": {
+        "result_id": "R0085",
+        "constituents": [
+          "R0084",
+          "R0112"
+        ]
+      },
+      "source": "Class.pdf|4",
+      "decision": "corrected",
+      "note": "it's family.",
+      "proposed": {
+        "constituents": [
+          "R0084",
+          "R0083"
+        ],
+        "result_id": "R0085"
+      },
+      "reviewed_at": "2026-12-11T01:05:18.497Z"
+    },
+    {
+      "recipe_id": "C0112",
+      "original": {
+        "result_id": "R0112",
+        "constituents": [
+          "R0048",
+          "R0077"
+        ]
+      },
+      "source": "Rune Portraits.pdf|2",
+      "decision": "corrected",
+      "note": "it's family.",
+      "proposed": {
+        "constituents": [
+          "R0048",
+          "R0077"
+        ],
+        "result_id": "R0083"
+      },
+      "reviewed_at": "2026-12-11T01:06:04.363Z"
+    },
+    {
+      "recipe_id": "C0080",
+      "original": {
+        "result_id": "R0080",
+        "constituents": [
+          "R0047",
+          "R0047"
+        ]
+      },
+      "source": "Class.pdf|4",
+      "decision": "corrected",
+      "note": "just representing multiples, so people, rather than a literal pair",
+      "proposed": {
+        "constituents": [
+          "R0047",
+          "R0047"
+        ],
+        "result_id": "R0080"
+      },
+      "reviewed_at": "2026-12-11T01:06:42.200Z"
+    },
+    {
+      "recipe_id": "C0083",
+      "original": {
+        "result_id": "R0083",
+        "constituents": [
+          "R0077",
+          "R0048"
+        ]
+      },
+      "source": "Class.pdf|4",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:07:25.608Z"
+    },
+    {
+      "recipe_id": "C0007",
+      "original": {
+        "result_id": "R0007",
+        "constituents": [
+          "R0002",
+          "R0004"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "corrected",
+      "note": "correct, but these are the ones i'm least confident about. if there's another way to derive shapes from the core runes i'm all for it",
+      "proposed": {
+        "constituents": [
+          "R0002",
+          "R0004"
+        ],
+        "result_id": "R0007"
+      },
+      "reviewed_at": "2026-12-11T01:09:06.190Z"
+    },
+    {
+      "recipe_id": "C0008",
+      "original": {
+        "result_id": "R0008",
+        "constituents": [
+          "R0002",
+          "R0005"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:08:14.724Z"
+    },
+    {
+      "recipe_id": "C0010",
+      "original": {
+        "result_id": "R0010",
+        "constituents": [
+          "R0009",
+          "R0011"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:08:17.091Z"
+    },
+    {
+      "recipe_id": "C0014",
+      "original": {
+        "result_id": "R0014",
+        "constituents": [
+          "R0004",
+          "R0004"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:08:18.907Z"
+    },
+    {
+      "recipe_id": "C0015",
+      "original": {
+        "result_id": "R0015",
+        "constituents": [
+          "R0005",
+          "R0005"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:12.523Z"
+    },
+    {
+      "recipe_id": "C0016",
+      "original": {
+        "result_id": "R0016",
+        "constituents": [
+          "R0015",
+          "R0017"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:15.207Z"
+    },
+    {
+      "recipe_id": "C0019",
+      "original": {
+        "result_id": "R0019",
+        "constituents": [
+          "R0017",
+          "R0018"
+        ]
+      },
+      "source": "Class.pdf|1",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:21.557Z"
+    },
+    {
+      "recipe_id": "C0020",
+      "original": {
+        "result_id": "R0020",
+        "constituents": [
+          "R0018",
+          "R0019"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:25.006Z"
+    },
+    {
+      "recipe_id": "C0022",
+      "original": {
+        "result_id": "R0022",
+        "constituents": [
+          "R0004",
+          "R0021"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:27.590Z"
+    },
+    {
+      "recipe_id": "C0027",
+      "original": {
+        "result_id": "R0027",
+        "constituents": [
+          "R0006",
+          "R0008"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:32.656Z"
+    },
+    {
+      "recipe_id": "C0029",
+      "original": {
+        "result_id": "R0029",
+        "constituents": [
+          "R0022",
+          "R0017"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:34.706Z"
+    },
+    {
+      "recipe_id": "C0030",
+      "original": {
+        "result_id": "R0030",
+        "constituents": [
+          "R0029",
+          "R0004"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:37.224Z"
+    },
+    {
+      "recipe_id": "C0031",
+      "original": {
+        "result_id": "R0031",
+        "constituents": [
+          "R0022",
+          "R0030"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:40.556Z"
+    },
+    {
+      "recipe_id": "C0032",
+      "original": {
+        "result_id": "R0032",
+        "constituents": [
+          "R0022",
+          "R0004"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:09:45.124Z"
+    },
+    {
+      "recipe_id": "C0033",
+      "original": {
+        "result_id": "R0033",
+        "constituents": [
+          "R0014",
+          "R0007"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "corrected",
+      "note": "correct. same comment about the derivation of shapes from core concepts",
+      "proposed": {
+        "constituents": [
+          "R0014",
+          "R0007"
+        ],
+        "result_id": "R0033"
+      },
+      "reviewed_at": "2026-12-11T01:10:09.189Z"
+    },
+    {
+      "recipe_id": "C0037",
+      "original": {
+        "result_id": "R0037",
+        "constituents": [
+          "R0034",
+          "R0014"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:17.755Z"
+    },
+    {
+      "recipe_id": "C0038",
+      "original": {
+        "result_id": "R0038",
+        "constituents": [
+          "R0037",
+          "R0027"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:19.673Z"
+    },
+    {
+      "recipe_id": "C0039",
+      "original": {
+        "result_id": "R0039",
+        "constituents": [
+          "R0038",
+          "R0008"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:22.206Z"
+    },
+    {
+      "recipe_id": "C0040",
+      "original": {
+        "result_id": "R0040",
+        "constituents": [
+          "R0012",
+          "R0013"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:24.157Z"
+    },
+    {
+      "recipe_id": "C0041",
+      "original": {
+        "result_id": "R0041",
+        "constituents": [
+          "R0040",
+          "R0014"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:25.206Z"
+    },
+    {
+      "recipe_id": "C0042",
+      "original": {
+        "result_id": "R0042",
+        "constituents": [
+          "R0041",
+          "R0033"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:26.840Z"
+    },
+    {
+      "recipe_id": "C0043",
+      "original": {
+        "result_id": "R0043",
+        "constituents": [
+          "R0033",
+          "R0008"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:28.122Z"
+    },
+    {
+      "recipe_id": "C0044",
+      "original": {
+        "result_id": "R0044",
+        "constituents": [
+          "R0043",
+          "R0037"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:29.623Z"
+    },
+    {
+      "recipe_id": "C0045",
+      "original": {
+        "result_id": "R0045",
+        "constituents": [
+          "R0036",
+          "R0034"
+        ]
+      },
+      "source": "Class.pdf|2",
+      "decision": "approved",
+      "reviewed_at": "2026-12-11T01:10:31.140Z"
+    }
+  ]
+}
