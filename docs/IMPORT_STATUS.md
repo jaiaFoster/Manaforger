@@ -1,5 +1,9 @@
 # GitHub import status
 
-The repository bootstrap directly imports reviewed core data (complete JSON registry and compositions, some JSON serialization compacted), original 111 vector glyphs and 104 experimental SVGs, Python generator, creator review files, research logs and benchmark data. Large earlier archival snapshots, source PDFs, cropped evidence images and some larger historical research data are supplied in the complete workspace archive until separately committed. Do not assume those are in GitHub without checking. See `docs/ASSET_MANIFEST.md`.
+The GitHub repository directly contains the complete v0.8 generator inputs (JSON-equivalent compact serialization), reviewed rune registry and recipes, 111 original native SVGs, 104 experimental SVGs, generator and gallery-builder Python code, numerical benchmarks, creator reviews, project instructions and research notes. All 283 staged core files were verified against expected Git blob hashes; two additional files are the initial README and canonical registry alias.
 
-The v0.8 input files are complete JSON-equivalent copies of the benchmark snapshot. Source files and exact release formatting are available in the portable workspace.
+All five original PDFs are preserved. Three are committed as ordinary PDFs. Class.pdf and forgings.pdf are committed as byte-exact binary parts because the upload connector rejects large single binary payloads. Run `python scripts/restore_sources.py` after cloning to reconstruct them and verify SHA-256 checksums. Every part was matched against the original local Git blob hash.
+
+The previous release directories are partially imported as directly browsable source code and tables. Some larger historical geometry datasets, evidence crops, HTML explorers, and prior release ZIPs reside in the separate complete workspace archive provided in the handoff. See the asset manifest. The v0.8 experiment itself has all required direct inputs and can be run without retrieving older releases. Source extraction and older v0.5–v0.7 pipelines require the corresponding archived layouts/assets.
+
+No canonical glyph or recipe was changed in this import. Historical JSON formatting in some engine inputs was compacted without changing values. Source file IDs and human review notes remain intact.
