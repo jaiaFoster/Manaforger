@@ -1,0 +1,8 @@
+# Sealed final test set: 6 of the 20 creator-reviewed cases, drawn with random.Random(20261212).sample(sorted-by-case-id names, 6).
+# Do NOT use these for designing operators, fitting parameters or choosing between candidates. Score them once, at the end.
+Cube
+Darkness
+Energy
+Mold
+Power
+Sun
