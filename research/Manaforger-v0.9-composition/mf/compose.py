@@ -37,6 +37,8 @@ REVIEWED = {
  "Direction": ("ATTACH", "Speed", "Control", (), {}),
 }
 
+PREREG_SUP = False  # True reproduces the pre-registered run (outputs/prereg/)
+
 def target_free_ruling(name):
     r = RT[name]; a, b = r["parent_a"], r["parent_b"]
     if a == b: return a, b, 1.0
@@ -53,7 +55,9 @@ def plan(rec):
         return dict(name=name, family="SELF", scaffold=a, modifier=a, operator_parents=[], extra={},
                     ruling_source="same parent twice (unreviewed: generic self-juxtaposition)", ratio=1.0)
     s, m, w = target_free_ruling(name); ratio = (1 - w) / w
-    fam = "IA" if ratio < 0.45 else "JS" if ratio < 0.8 else "SUP"
+    # rev1 (post-hoc, logged): heuristic 'superimpose / balanced blend' -> juxtapose/stack. Fusion is the weakest
+    # blending operation (PRIOR_ART_REPORT); creator-specified superimpositions (reviewed cases) are kept.
+    fam = "IA" if ratio < 0.45 else "JS" if (ratio < 0.8 or not PREREG_SUP) else "SUP"
     return dict(name=name, family=fam, scaffold=s, modifier=m, operator_parents=[], extra={},
                 ruling_source=f"target-free ink share {round(100*w)}/{round(100*(1-w))}", ratio=ratio)
 

@@ -43,4 +43,5 @@ Uses only the parents' glyphs and the candidate. Note: containment is both selec
 The 20 recipes are drawn with `random.Random(20261213)` from all 104 after the final run.
 
 ## Changes after pre-registration
-(none yet)
+1. **rev1 (after viewing the development contact sheet and `outputs/prereg/results_dev.md`)**: for *unreviewed* recipes the heuristic "superimpose / balanced blend" mode (29 recipes) is replaced by juxtapose/stack. Reason: those glyphs were visibly the fusion clutter the prior-art report predicts; Bliss rules and VisiBlends prefer sequencing. Creator-specified superimpositions (Life, Mind, Love, Energy) are unchanged. The random-parent control uses the same rule. The pre-registered run is kept in `outputs/prereg/` and both are reported. Because this change was chosen after looking at development results, the unreviewed split is no longer a clean held-out test for mode choice (θ is still LOO). The sealed six all have creator-specified plans, so rev1 does not affect them.
+2. Blinded review: originals are shown re-rendered through the same pen from their stroke graphs (BPL-style), so judges compare form rather than ink texture. Decided before any judge saw anything.

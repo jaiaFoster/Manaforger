@@ -1,0 +1,650 @@
+{
+ "seed": 20261213,
+ "recipes": [
+  "Circle",
+  "Plant",
+  "Electricity",
+  "Lightning",
+  "Family",
+  "Ichor",
+  "Sound",
+  "Energy",
+  "Change",
+  "This",
+  "Fire",
+  "Person",
+  "Ocean",
+  "Undeath",
+  "Power",
+  "Moon",
+  "Control",
+  "Revival",
+  "Steam",
+  "Apprehension"
+ ],
+ "task1": {
+  "pair_01": {
+   "recipe": "Circle",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_02": {
+   "recipe": "Plant",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_03": {
+   "recipe": "Electricity",
+   "hand_drawn": "LEFT"
+  },
+  "pair_04": {
+   "recipe": "Lightning",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_05": {
+   "recipe": "Family",
+   "hand_drawn": "LEFT"
+  },
+  "pair_06": {
+   "recipe": "Ichor",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_07": {
+   "recipe": "Sound",
+   "hand_drawn": "LEFT"
+  },
+  "pair_08": {
+   "recipe": "Energy",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_09": {
+   "recipe": "Change",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_10": {
+   "recipe": "This",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_11": {
+   "recipe": "Fire",
+   "hand_drawn": "LEFT"
+  },
+  "pair_12": {
+   "recipe": "Person",
+   "hand_drawn": "LEFT"
+  },
+  "pair_13": {
+   "recipe": "Ocean",
+   "hand_drawn": "LEFT"
+  },
+  "pair_14": {
+   "recipe": "Undeath",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_15": {
+   "recipe": "Power",
+   "hand_drawn": "LEFT"
+  },
+  "pair_16": {
+   "recipe": "Moon",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_17": {
+   "recipe": "Control",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_18": {
+   "recipe": "Revival",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_19": {
+   "recipe": "Steam",
+   "hand_drawn": "RIGHT"
+  },
+  "pair_20": {
+   "recipe": "Apprehension",
+   "hand_drawn": "LEFT"
+  }
+ },
+ "task2": {
+  "glyph_01": {
+   "recipe": "Circle",
+   "options": [
+    "Thunder",
+    "Give",
+    "Sphere",
+    "Change",
+    "Fear",
+    "Hostility"
+   ],
+   "true_parents": [
+    "Sphere",
+    "Change"
+   ]
+  },
+  "glyph_02": {
+   "recipe": "Plant",
+   "options": [
+    "Nature",
+    "Mold",
+    "Circumvent",
+    "Weakness",
+    "Grow",
+    "Apprehension"
+   ],
+   "true_parents": [
+    "Grow",
+    "Nature"
+   ]
+  },
+  "glyph_03": {
+   "recipe": "Electricity",
+   "options": [
+    "Liquid",
+    "Earth",
+    "Lightning",
+    "Vessel",
+    "Undeath",
+    "Entropy"
+   ],
+   "true_parents": [
+    "Lightning",
+    "Entropy"
+   ]
+  },
+  "glyph_04": {
+   "recipe": "Lightning",
+   "options": [
+    "Energy",
+    "Violence",
+    "Manifest",
+    "Life",
+    "Lost",
+    "Stagnancy"
+   ],
+   "true_parents": [
+    "Energy",
+    "Lost"
+   ]
+  },
+  "glyph_05": {
+   "recipe": "Family",
+   "options": [
+    "Blood",
+    "Mind",
+    "Plant",
+    "Square",
+    "Sight",
+    "Nature"
+   ],
+   "true_parents": [
+    "Blood",
+    "Mind"
+   ]
+  },
+  "glyph_06": {
+   "recipe": "Ichor",
+   "options": [
+    "Thunder",
+    "Energy",
+    "Ignorance",
+    "Move",
+    "Liquid",
+    "Target"
+   ],
+   "true_parents": [
+    "Liquid",
+    "Energy"
+   ]
+  },
+  "glyph_07": {
+   "recipe": "Sound",
+   "options": [
+    "Water",
+    "Dissect",
+    "Love",
+    "Succeed",
+    "Mind",
+    "Vibration"
+   ],
+   "true_parents": [
+    "Mind",
+    "Vibration"
+   ]
+  },
+  "glyph_08": {
+   "recipe": "Energy",
+   "options": [
+    "Power",
+    "Dissect",
+    "Death",
+    "Hinder",
+    "Earth",
+    "Sun"
+   ],
+   "true_parents": [
+    "Sun",
+    "Power"
+   ]
+  },
+  "glyph_09": {
+   "recipe": "Change",
+   "options": [
+    "Love",
+    "Time",
+    "Steal",
+    "Power",
+    "Liquid",
+    "Entropy"
+   ],
+   "true_parents": [
+    "Entropy",
+    "Time"
+   ]
+  },
+  "glyph_10": {
+   "recipe": "This",
+   "options": [
+    "Courage",
+    "Self",
+    "Slow",
+    "Manifest",
+    "Undeath",
+    "Vibration"
+   ],
+   "true_parents": [
+    "Self",
+    "Manifest"
+   ]
+  },
+  "glyph_11": {
+   "recipe": "Fire",
+   "options": [
+    "Succeed",
+    "Darkness",
+    "Vibration",
+    "Direction",
+    "Heat",
+    "Manifest"
+   ],
+   "true_parents": [
+    "Heat",
+    "Manifest"
+   ]
+  },
+  "glyph_12": {
+   "recipe": "Person",
+   "options": [
+    "Steam",
+    "Beast",
+    "Sun",
+    "Goal",
+    "Order",
+    "Apprehension"
+   ],
+   "true_parents": [
+    "Order",
+    "Beast"
+   ]
+  },
+  "glyph_13": {
+   "recipe": "Ocean",
+   "options": [
+    "Stagnancy",
+    "Sun",
+    "Succeed",
+    "Water",
+    "Life",
+    "Triangle"
+   ],
+   "true_parents": [
+    "Water",
+    "Life"
+   ]
+  },
+  "glyph_14": {
+   "recipe": "Undeath",
+   "options": [
+    "Death",
+    "Sphere",
+    "Order",
+    "Heat",
+    "Revival",
+    "Circle"
+   ],
+   "true_parents": [
+    "Death",
+    "Revival"
+   ]
+  },
+  "glyph_15": {
+   "recipe": "Power",
+   "options": [
+    "Time",
+    "Order",
+    "Ceramic",
+    "Eclipse",
+    "Beast",
+    "Ice"
+   ],
+   "true_parents": [
+    "Order",
+    "Time"
+   ]
+  },
+  "glyph_16": {
+   "recipe": "Moon",
+   "options": [
+    "Manifest",
+    "Entropy",
+    "Sun",
+    "Earth",
+    "Idea",
+    "Fire"
+   ],
+   "true_parents": [
+    "Entropy",
+    "Manifest"
+   ]
+  },
+  "glyph_17": {
+   "recipe": "Control",
+   "options": [
+    "Revival",
+    "Cold",
+    "Mold",
+    "Column",
+    "Increase",
+    "Order"
+   ],
+   "true_parents": [
+    "Order"
+   ]
+  },
+  "glyph_18": {
+   "recipe": "Revival",
+   "options": [
+    "Undeath",
+    "Order",
+    "Soul",
+    "Reverse",
+    "Heat",
+    "Death"
+   ],
+   "true_parents": [
+    "Reverse",
+    "Death"
+   ]
+  },
+  "glyph_19": {
+   "recipe": "Steam",
+   "options": [
+    "Fire",
+    "Self",
+    "Cone",
+    "Destination",
+    "Water",
+    "Undeath"
+   ],
+   "true_parents": [
+    "Water",
+    "Fire"
+   ]
+  },
+  "glyph_20": {
+   "recipe": "Apprehension",
+   "options": [
+    "Cone",
+    "Weakness",
+    "Fire",
+    "Stagnancy",
+    "Control",
+    "Magic"
+   ],
+   "true_parents": [
+    "Weakness",
+    "Stagnancy"
+   ]
+  }
+ },
+ "task3": {
+  "glyph_01": {
+   "recipe": "Electricity",
+   "system": "v0.9"
+  },
+  "glyph_02": {
+   "recipe": "Person",
+   "system": "v0.9"
+  },
+  "glyph_03": {
+   "recipe": "Moon",
+   "system": "v0.8"
+  },
+  "glyph_04": {
+   "recipe": "Control",
+   "system": "v0.8"
+  },
+  "glyph_05": {
+   "recipe": "Apprehension",
+   "system": "original"
+  },
+  "glyph_06": {
+   "recipe": "Sound",
+   "system": "v0.8"
+  },
+  "glyph_07": {
+   "recipe": "Change",
+   "system": "v0.9"
+  },
+  "glyph_08": {
+   "recipe": "Moon",
+   "system": "v0.9"
+  },
+  "glyph_09": {
+   "recipe": "Fire",
+   "system": "original"
+  },
+  "glyph_10": {
+   "recipe": "Family",
+   "system": "v0.8"
+  },
+  "glyph_11": {
+   "recipe": "Circle",
+   "system": "v0.8"
+  },
+  "glyph_12": {
+   "recipe": "Revival",
+   "system": "v0.9"
+  },
+  "glyph_13": {
+   "recipe": "Power",
+   "system": "original"
+  },
+  "glyph_14": {
+   "recipe": "Plant",
+   "system": "original"
+  },
+  "glyph_15": {
+   "recipe": "Plant",
+   "system": "v0.8"
+  },
+  "glyph_16": {
+   "recipe": "Ichor",
+   "system": "v0.9"
+  },
+  "glyph_17": {
+   "recipe": "Revival",
+   "system": "v0.8"
+  },
+  "glyph_18": {
+   "recipe": "Undeath",
+   "system": "original"
+  },
+  "glyph_19": {
+   "recipe": "Undeath",
+   "system": "v0.8"
+  },
+  "glyph_20": {
+   "recipe": "Revival",
+   "system": "original"
+  },
+  "glyph_21": {
+   "recipe": "Sound",
+   "system": "v0.9"
+  },
+  "glyph_22": {
+   "recipe": "Undeath",
+   "system": "v0.9"
+  },
+  "glyph_23": {
+   "recipe": "Fire",
+   "system": "v0.9"
+  },
+  "glyph_24": {
+   "recipe": "Apprehension",
+   "system": "v0.8"
+  },
+  "glyph_25": {
+   "recipe": "Steam",
+   "system": "v0.9"
+  },
+  "glyph_26": {
+   "recipe": "Energy",
+   "system": "original"
+  },
+  "glyph_27": {
+   "recipe": "Fire",
+   "system": "v0.8"
+  },
+  "glyph_28": {
+   "recipe": "Lightning",
+   "system": "original"
+  },
+  "glyph_29": {
+   "recipe": "Lightning",
+   "system": "v0.9"
+  },
+  "glyph_30": {
+   "recipe": "Energy",
+   "system": "v0.8"
+  },
+  "glyph_31": {
+   "recipe": "Power",
+   "system": "v0.8"
+  },
+  "glyph_32": {
+   "recipe": "Power",
+   "system": "v0.9"
+  },
+  "glyph_33": {
+   "recipe": "Lightning",
+   "system": "v0.8"
+  },
+  "glyph_34": {
+   "recipe": "Electricity",
+   "system": "original"
+  },
+  "glyph_35": {
+   "recipe": "This",
+   "system": "v0.8"
+  },
+  "glyph_36": {
+   "recipe": "Ocean",
+   "system": "original"
+  },
+  "glyph_37": {
+   "recipe": "Control",
+   "system": "original"
+  },
+  "glyph_38": {
+   "recipe": "Sound",
+   "system": "original"
+  },
+  "glyph_39": {
+   "recipe": "Family",
+   "system": "v0.9"
+  },
+  "glyph_40": {
+   "recipe": "Plant",
+   "system": "v0.9"
+  },
+  "glyph_41": {
+   "recipe": "Energy",
+   "system": "v0.9"
+  },
+  "glyph_42": {
+   "recipe": "Family",
+   "system": "original"
+  },
+  "glyph_43": {
+   "recipe": "Ocean",
+   "system": "v0.8"
+  },
+  "glyph_44": {
+   "recipe": "This",
+   "system": "v0.9"
+  },
+  "glyph_45": {
+   "recipe": "Change",
+   "system": "original"
+  },
+  "glyph_46": {
+   "recipe": "Steam",
+   "system": "v0.8"
+  },
+  "glyph_47": {
+   "recipe": "Control",
+   "system": "v0.9"
+  },
+  "glyph_48": {
+   "recipe": "Ocean",
+   "system": "v0.9"
+  },
+  "glyph_49": {
+   "recipe": "Person",
+   "system": "original"
+  },
+  "glyph_50": {
+   "recipe": "Steam",
+   "system": "original"
+  },
+  "glyph_51": {
+   "recipe": "Circle",
+   "system": "v0.9"
+  },
+  "glyph_52": {
+   "recipe": "Electricity",
+   "system": "v0.8"
+  },
+  "glyph_53": {
+   "recipe": "Ichor",
+   "system": "original"
+  },
+  "glyph_54": {
+   "recipe": "Change",
+   "system": "v0.8"
+  },
+  "glyph_55": {
+   "recipe": "Apprehension",
+   "system": "v0.9"
+  },
+  "glyph_56": {
+   "recipe": "Ichor",
+   "system": "v0.8"
+  },
+  "glyph_57": {
+   "recipe": "Moon",
+   "system": "original"
+  },
+  "glyph_58": {
+   "recipe": "Person",
+   "system": "v0.8"
+  },
+  "glyph_59": {
+   "recipe": "This",
+   "system": "original"
+  },
+  "glyph_60": {
+   "recipe": "Circle",
+   "system": "original"
+  }
+ }
+}

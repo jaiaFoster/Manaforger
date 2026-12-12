@@ -29,7 +29,7 @@ def random_control(rec, theta):
     x, y = random_parents(rec); p = C.plan(rec)
     if p["family"] in C.FIT_GROUP or p["family"] == "SELF":
         la, lb = ink_len(x), ink_len(y); s, m = (x, y) if la >= lb else (y, x); ratio = min(la, lb) / max(la, lb)
-        fam = "IA" if ratio < 0.45 else "JS" if ratio < 0.8 else "SUP"
+        fam = "IA" if ratio < 0.45 else "JS" if (ratio < 0.8 or not C.PREREG_SUP) else "SUP"
         q = dict(p, scaffold=s, modifier=m, family=fam, ratio=ratio, operator_parents=[], extra={})
         th = theta if C.FIT_GROUP.get(fam) == C.FIT_GROUP.get(p["family"]) else dict(C.DEFAULTS)
     else:
