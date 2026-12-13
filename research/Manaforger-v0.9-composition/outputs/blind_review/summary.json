@@ -1,0 +1,88 @@
+{
+ "judges": {
+  "judge_1": {
+   "task1_correct": 16,
+   "task1_n": 20,
+   "task1_p_one_sided": 0.0059,
+   "task1_note": "correct = picked the hand-drawn glyph; 50% = the generated glyph is indistinguishable",
+   "task2_both_parents": 18,
+   "task2_at_least_one": 20,
+   "task2_parent_hits": 37,
+   "task2_chance_hits": 13.3,
+   "task3_mean": {
+    "original": 3.65,
+    "v0.8": 2.4,
+    "v0.9": 2.65
+   },
+   "notes": "Hand-drawn cues: few, continuous strokes; one unified silhouette; asymmetric but intentional flow; sparse dots. Generated cues: many short disconnected fragments, parts that look stacked/juxtaposed side by side without integration, duplicated sub-motifs, crossings and tangles, inconsistent scale between components. For parents I matched distinctive sub-motifs (dot-in-oval, triangle, X-crossing, spiral, dashed box). Glyphs 13/19 share a Water-like body; the second parent there is a low-confidence guess. Task-1 pairs at confidence 1 are near coin-flips."
+  },
+  "judge_2": {
+   "task1_correct": 18,
+   "task1_n": 20,
+   "task1_p_one_sided": 0.0002,
+   "task1_note": "correct = picked the hand-drawn glyph; 50% = the generated glyph is indistinguishable",
+   "task2_both_parents": 18,
+   "task2_at_least_one": 20,
+   "task2_parent_hits": 37,
+   "task2_chance_hits": 13.3,
+   "task3_mean": {
+    "original": 3.45,
+    "v0.8": 2.55,
+    "v0.9": 2.25
+   },
+   "notes": "Task 1: I picked as hand-drawn the glyph that read as one unified gesture. Signs of generation were overlapping knots, two motifs pasted side by side, and stray fragments. Task 2: I matched distinctive motifs. Glyphs 13 and 19 share only Water across their option sets, so I took them as Water twice. Design leak: the Task 2 top glyphs repeat Task 1 images, which reveals generated items (e.g. pair_02 LEFT is Nature+Grow). My Task 1 answers came from form only, before I saw Task 2."
+  },
+  "judge_3": {
+   "task1_correct": 19,
+   "task1_n": 20,
+   "task1_p_one_sided": 0.0,
+   "task1_note": "correct = picked the hand-drawn glyph; 50% = the generated glyph is indistinguishable",
+   "task2_both_parents": 18,
+   "task2_at_least_one": 20,
+   "task2_parent_hits": 37,
+   "task2_chance_hits": 13.3,
+   "task3_mean": {
+    "original": 3.5,
+    "v0.8": 2.55,
+    "v0.9": 2.85
+   },
+   "notes": "Task1: I picked the glyph with one clear structure as hand-drawn. Glyphs with pieces placed side by side, pieces that overlap without connecting, or many loose fragments I took as generated. Low confidence, because both sides often looked like composites. Task2: I matched distinctive pieces of each parent (rings, triangles, spirals, fragmented squares, dots). Glyphs 13 and 19 may be Water combined with itself. Task3: Higher scores went to glyphs that are compact and balanced and read as one coherent form. Tangles, collisions and scattered clutter scored low."
+  }
+ },
+ "agreement": {
+  "judge_1 vs judge_2": {
+   "task1_same_choice": 0.8,
+   "task3_spearman": 0.81
+  },
+  "judge_1 vs judge_3": {
+   "task1_same_choice": 0.85,
+   "task3_spearman": 0.83
+  },
+  "judge_2 vs judge_3": {
+   "task1_same_choice": 0.95,
+   "task3_spearman": 0.85
+  }
+ },
+ "per_recipe_task1_fooled": {
+  "Circle": 1,
+  "Plant": 1,
+  "Electricity": 0,
+  "Lightning": 0,
+  "Family": 0,
+  "Ichor": 0,
+  "Sound": 0,
+  "Energy": 1,
+  "Change": 0,
+  "This": 3,
+  "Fire": 0,
+  "Person": 0,
+  "Ocean": 0,
+  "Undeath": 0,
+  "Power": 0,
+  "Moon": 0,
+  "Control": 0,
+  "Revival": 1,
+  "Steam": 0,
+  "Apprehension": 0
+ }
+}

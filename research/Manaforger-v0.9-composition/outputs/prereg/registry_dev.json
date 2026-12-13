@@ -1,0 +1,4121 @@
+[
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Life",
+  "rune_id": "R0006",
+  "inputs": [
+   "Entropy",
+   "Order"
+  ],
+  "input_ids": [
+   "R0002",
+   "R0003"
+  ],
+  "scaffold": "Entropy",
+  "modifier": "Order",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.096,
+   "scale_modifier": 1.016
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 25 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7178,
+   "mean_rec": 0.7426,
+   "imbalance": 0.027,
+   "copy": 38.9183
+  },
+  "selection_value": 1.017,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Moon",
+  "rune_id": "R0007",
+  "inputs": [
+   "Entropy",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0002",
+   "R0004"
+  ],
+  "scaffold": "Entropy",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 62/38",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.901,
+   "scale_modifier": 0.451
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 40 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5777,
+   "mean_rec": 0.6652,
+   "imbalance": 0.0163,
+   "copy": 16.6179
+  },
+  "selection_value": 0.874,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Change",
+  "rune_id": "R0008",
+  "inputs": [
+   "Entropy",
+   "Time"
+  ],
+  "input_ids": [
+   "R0002",
+   "R0005"
+  ],
+  "scaffold": "Entropy",
+  "modifier": "Time",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 58/42",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.685,
+   "scale_modifier": 0.561
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 43 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7232,
+   "mean_rec": 0.7288,
+   "imbalance": 0.0066,
+   "copy": 11.4071
+  },
+  "selection_value": 1.061,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Revoke",
+  "rune_id": "R0009",
+  "inputs": [
+   "Entropy",
+   "Entropy"
+  ],
+  "input_ids": [
+   "R0002",
+   "R0002"
+  ],
+  "scaffold": "Entropy",
+  "modifier": null,
+  "operator_parents": [
+   "Entropy#2"
+  ],
+  "mode_family": "OP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "operator cancel"
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.649,
+   "mean_rec": 0.649,
+   "imbalance": 0.0372,
+   "copy": 14.9289
+  },
+  "selection_value": 0.9363,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Eclipse",
+  "rune_id": "R0010",
+  "inputs": [
+   "Revoke",
+   "Sun"
+  ],
+  "input_ids": [
+   "R0009",
+   "R0011"
+  ],
+  "scaffold": "Sun",
+  "modifier": "Revoke",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 67/33",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.811,
+   "scale_modifier": 0.624
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7496,
+   "mean_rec": 0.7627,
+   "imbalance": 0.0103,
+   "copy": 14.6914
+  },
+  "selection_value": 1.1006,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Control",
+  "rune_id": "R0013",
+  "inputs": [
+   "Order",
+   "Order"
+  ],
+  "input_ids": [
+   "R0003",
+   "R0003"
+  ],
+  "scaffold": "Order",
+  "modifier": null,
+  "operator_parents": [
+   "Order#2"
+  ],
+  "mode_family": "OP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "operator focus_ring"
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.7257,
+   "mean_rec": 0.7257,
+   "imbalance": 0.1414,
+   "copy": 20.6028
+  },
+  "selection_value": 0.9472,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Stagnancy",
+  "rune_id": "R0015",
+  "inputs": [
+   "Time",
+   "Time"
+  ],
+  "input_ids": [
+   "R0005",
+   "R0005"
+  ],
+  "scaffold": "Time",
+  "modifier": null,
+  "operator_parents": [
+   "Time#2"
+  ],
+  "mode_family": "OP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "operator restrict"
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.7448,
+   "mean_rec": 0.7448,
+   "imbalance": 0.0135,
+   "copy": 36.0842
+  },
+  "selection_value": 1.0954,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Speed",
+  "rune_id": "R0016",
+  "inputs": [
+   "Stagnancy",
+   "Reverse"
+  ],
+  "input_ids": [
+   "R0015",
+   "R0017"
+  ],
+  "scaffold": "Stagnancy",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 61/39",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.88,
+   "scale_modifier": 0.26
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7471,
+   "mean_rec": 0.7476,
+   "imbalance": 0.0674,
+   "copy": 10.3915
+  },
+  "selection_value": 1.0335,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Reverse",
+  "rune_id": "R0017",
+  "inputs": [
+   "Revoke",
+   "Time"
+  ],
+  "input_ids": [
+   "R0009",
+   "R0005"
+  ],
+  "scaffold": "Revoke",
+  "modifier": "Time",
+  "operator_parents": [],
+  "mode_family": "STACK",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "stack side=-1 mirror=1",
+   "scale_scaffold": 1.078,
+   "scale_modifier": 0.374
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 37 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7352,
+   "mean_rec": 0.7406,
+   "imbalance": 0.0181,
+   "copy": 13.2875
+  },
+  "selection_value": 1.0674,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Death",
+  "rune_id": "R0018",
+  "inputs": [
+   "Revoke",
+   "Life"
+  ],
+  "input_ids": [
+   "R0009",
+   "R0006"
+  ],
+  "scaffold": "Life",
+  "modifier": "Revoke",
+  "operator_parents": [],
+  "mode_family": "INSET",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "inset disk=0 rot180=0",
+   "scale_scaffold": 1.058,
+   "scale_modifier": 0.308,
+   "disk_radius": 13.466
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 6 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6759,
+   "mean_rec": 0.729,
+   "imbalance": 0.017,
+   "copy": 60.1352
+  },
+  "selection_value": 0.8201,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Revival",
+  "rune_id": "R0019",
+  "inputs": [
+   "Reverse",
+   "Death"
+  ],
+  "input_ids": [
+   "R0017",
+   "R0018"
+  ],
+  "scaffold": "Death",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "stack side=-1 mirror=1",
+   "scale_scaffold": 1.039,
+   "scale_modifier": 0.851
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 41 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7751,
+   "mean_rec": 0.7791,
+   "imbalance": 0.0097,
+   "copy": 11.291
+  },
+  "selection_value": 1.1349,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Undeath",
+  "rune_id": "R0020",
+  "inputs": [
+   "Death",
+   "Revival"
+  ],
+  "input_ids": [
+   "R0018",
+   "R0019"
+  ],
+  "scaffold": "Revival",
+  "modifier": "Death",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 51/49",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.126,
+   "scale_modifier": 0.987
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 31 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7421,
+   "mean_rec": 0.7437,
+   "imbalance": 0.0285,
+   "copy": 29.3812
+  },
+  "selection_value": 1.0705,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Heat",
+  "rune_id": "R0022",
+  "inputs": [
+   "Manifest",
+   "Energy"
+  ],
+  "input_ids": [
+   "R0004",
+   "R0021"
+  ],
+  "scaffold": "Manifest",
+  "modifier": "Energy",
+  "operator_parents": [],
+  "mode_family": "AROUND",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "emission marks around scaffold",
+   "scale_scaffold": 1.179,
+   "scale_modifier": 0.219,
+   "n_marks": 6.0
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.7331,
+   "mean_rec": 0.7609,
+   "imbalance": 0.0501,
+   "copy": 21.0245
+  },
+  "selection_value": 1.0634,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Light",
+  "rune_id": "R0023",
+  "inputs": [
+   "Order",
+   "Energy"
+  ],
+  "input_ids": [
+   "R0003",
+   "R0021"
+  ],
+  "scaffold": "Order",
+  "modifier": "Energy",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.07,
+   "scale_modifier": 0.989
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 26 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7365,
+   "mean_rec": 0.7833,
+   "imbalance": 0.0239,
+   "copy": 25.4971
+  },
+  "selection_value": 1.0892,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Beast",
+  "rune_id": "R0024",
+  "inputs": [
+   "Nature",
+   "Life"
+  ],
+  "input_ids": [
+   "R0028",
+   "R0006"
+  ],
+  "scaffold": "Nature",
+  "modifier": "Life",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.182,
+   "scale_modifier": 1.005
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7482,
+   "mean_rec": 0.7531,
+   "imbalance": 0.0216,
+   "copy": 34.5075
+  },
+  "selection_value": 1.0882,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Free",
+  "rune_id": "R0026",
+  "inputs": [
+   "Revoke",
+   "Control"
+  ],
+  "input_ids": [
+   "R0009",
+   "R0013"
+  ],
+  "scaffold": "Control",
+  "modifier": "Revoke",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 65/35",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.896,
+   "scale_modifier": 0.269
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 41 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7144,
+   "mean_rec": 0.7235,
+   "imbalance": 0.0401,
+   "copy": 17.2124
+  },
+  "selection_value": 1.0161,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Grow",
+  "rune_id": "R0027",
+  "inputs": [
+   "Life",
+   "Change"
+  ],
+  "input_ids": [
+   "R0006",
+   "R0008"
+  ],
+  "scaffold": "Life",
+  "modifier": "Change",
+  "operator_parents": [],
+  "mode_family": "ATTACH_PAIR",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "attach pair left-right",
+   "scale_scaffold": 1.058,
+   "scale_modifier": 0.413
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.5908,
+   "mean_rec": 0.6754,
+   "imbalance": 0.029,
+   "copy": 18.4962
+  },
+  "selection_value": 0.8996,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Nature",
+  "rune_id": "R0028",
+  "inputs": [
+   "Life",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0006",
+   "R0004"
+  ],
+  "scaffold": "Life",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.058,
+   "scale_modifier": 1.12
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 28 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7263,
+   "mean_rec": 0.7552,
+   "imbalance": 0.0259,
+   "copy": 44.1883
+  },
+  "selection_value": 0.9923,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Cold",
+  "rune_id": "R0029",
+  "inputs": [
+   "Heat",
+   "Reverse"
+  ],
+  "input_ids": [
+   "R0022",
+   "R0017"
+  ],
+  "scaffold": "Heat",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.808,
+   "scale_modifier": 0.567
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 41 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7663,
+   "mean_rec": 0.7821,
+   "imbalance": 0.0239,
+   "copy": 10.6495
+  },
+  "selection_value": 1.1135,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ice",
+  "rune_id": "R0030",
+  "inputs": [
+   "Cold",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0029",
+   "R0004"
+  ],
+  "scaffold": "Manifest",
+  "modifier": "Cold",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.179,
+   "scale_modifier": 1.013
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6813,
+   "mean_rec": 0.7055,
+   "imbalance": 0.0155,
+   "copy": 24.0167
+  },
+  "selection_value": 1.0035,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Water",
+  "rune_id": "R0031",
+  "inputs": [
+   "Heat",
+   "Ice"
+  ],
+  "input_ids": [
+   "R0022",
+   "R0030"
+  ],
+  "scaffold": "Ice",
+  "modifier": "Heat",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 60/40",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.894,
+   "scale_modifier": 0.269
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7579,
+   "mean_rec": 0.7825,
+   "imbalance": 0.0339,
+   "copy": 12.3075
+  },
+  "selection_value": 1.0952,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Fire",
+  "rune_id": "R0032",
+  "inputs": [
+   "Heat",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0022",
+   "R0004"
+  ],
+  "scaffold": "Heat",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "REPLACE",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "replace smallest stroke",
+   "scale_scaffold": 1.077,
+   "scale_modifier": 0.314
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.5909,
+   "mean_rec": 0.6984,
+   "imbalance": 0.0471,
+   "copy": 32.3475
+  },
+  "selection_value": 0.8929,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Sphere",
+  "rune_id": "R0033",
+  "inputs": [
+   "Mold",
+   "Moon"
+  ],
+  "input_ids": [
+   "R0014",
+   "R0007"
+  ],
+  "scaffold": "Moon",
+  "modifier": "Mold",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.843,
+   "scale_modifier": 0.275
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5173,
+   "mean_rec": 0.613,
+   "imbalance": 0.0116,
+   "copy": 14.023
+  },
+  "selection_value": 0.7922,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Direction",
+  "rune_id": "R0034",
+  "inputs": [
+   "Speed",
+   "Control"
+  ],
+  "input_ids": [
+   "R0016",
+   "R0013"
+  ],
+  "scaffold": "Speed",
+  "modifier": "Control",
+  "operator_parents": [],
+  "mode_family": "ATTACH",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "attach top",
+   "scale_scaffold": 1.111,
+   "scale_modifier": 0.418
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.643,
+   "mean_rec": 0.7084,
+   "imbalance": 0.0248,
+   "copy": 15.1436
+  },
+  "selection_value": 0.9724,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Bind",
+  "rune_id": "R0035",
+  "inputs": [
+   "Reverse",
+   "Free"
+  ],
+  "input_ids": [
+   "R0017",
+   "R0026"
+  ],
+  "scaffold": "Free",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.921,
+   "scale_modifier": 0.567
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 40 training recipes",
+  "selection_terms": {
+   "min_rec": 0.761,
+   "mean_rec": 0.7783,
+   "imbalance": 0.0339,
+   "copy": 9.3688
+  },
+  "selection_value": 1.0962,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Line",
+  "rune_id": "R0037",
+  "inputs": [
+   "Direction",
+   "Mold"
+  ],
+  "input_ids": [
+   "R0034",
+   "R0014"
+  ],
+  "scaffold": "Mold",
+  "modifier": "Direction",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 52/48",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.1,
+   "scale_modifier": 0.984
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7364,
+   "mean_rec": 0.741,
+   "imbalance": 0.0218,
+   "copy": 37.7439
+  },
+  "selection_value": 1.049,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Square",
+  "rune_id": "R0038",
+  "inputs": [
+   "Line",
+   "Grow"
+  ],
+  "input_ids": [
+   "R0037",
+   "R0027"
+  ],
+  "scaffold": "Grow",
+  "modifier": "Line",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.088,
+   "scale_modifier": 0.984
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7429,
+   "mean_rec": 0.7546,
+   "imbalance": 0.009,
+   "copy": 45.9747
+  },
+  "selection_value": 1.0118,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Durability",
+  "rune_id": "R0040",
+  "inputs": [
+   "Power",
+   "Control"
+  ],
+  "input_ids": [
+   "R0012",
+   "R0013"
+  ],
+  "scaffold": "Control",
+  "modifier": "Power",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.195,
+   "scale_modifier": 1.034
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7171,
+   "mean_rec": 0.7257,
+   "imbalance": 0.0583,
+   "copy": 15.8327
+  },
+  "selection_value": 1.0066,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Triangle",
+  "rune_id": "R0041",
+  "inputs": [
+   "Durability",
+   "Mold"
+  ],
+  "input_ids": [
+   "R0040",
+   "R0014"
+  ],
+  "scaffold": "Durability",
+  "modifier": "Mold",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.68,
+   "scale_modifier": 0.452
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6506,
+   "mean_rec": 0.7022,
+   "imbalance": 0.042,
+   "copy": 13.1778
+  },
+  "selection_value": 0.9396,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Cone",
+  "rune_id": "R0042",
+  "inputs": [
+   "Triangle",
+   "Sphere"
+  ],
+  "input_ids": [
+   "R0041",
+   "R0033"
+  ],
+  "scaffold": "Sphere",
+  "modifier": "Triangle",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 60/40",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.828,
+   "scale_modifier": 0.289
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 47 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5857,
+   "mean_rec": 0.6891,
+   "imbalance": 0.0048,
+   "copy": 15.1381
+  },
+  "selection_value": 0.9054,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Circle",
+  "rune_id": "R0043",
+  "inputs": [
+   "Sphere",
+   "Change"
+  ],
+  "input_ids": [
+   "R0033",
+   "R0008"
+  ],
+  "scaffold": "Sphere",
+  "modifier": "Change",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 74/26",
+  "operations": {
+   "variant": "attach pair left-right",
+   "scale_scaffold": 1.105,
+   "scale_modifier": 0.531
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": -1.5,
+   "inset": 0.7,
+   "att": 0.45,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 7 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5274,
+   "mean_rec": 0.6278,
+   "imbalance": 0.0202,
+   "copy": 8.8012
+  },
+  "selection_value": 0.7961,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Column",
+  "rune_id": "R0044",
+  "inputs": [
+   "Circle",
+   "Line"
+  ],
+  "input_ids": [
+   "R0043",
+   "R0037"
+  ],
+  "scaffold": "Circle",
+  "modifier": "Line",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 70/31",
+  "operations": {
+   "variant": "attach pair left-right",
+   "scale_scaffold": 1.089,
+   "scale_modifier": 0.466
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": -1.5,
+   "inset": 1.2,
+   "att": 0.45,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 8 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5775,
+   "mean_rec": 0.6079,
+   "imbalance": 0.0167,
+   "copy": 15.5025
+  },
+  "selection_value": 0.8398,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Target",
+  "rune_id": "R0045",
+  "inputs": [
+   "Move",
+   "Direction"
+  ],
+  "input_ids": [
+   "R0036",
+   "R0034"
+  ],
+  "scaffold": "Move",
+  "modifier": "Direction",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 51/49",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.096,
+   "scale_modifier": 0.984
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 27 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7366,
+   "mean_rec": 0.7487,
+   "imbalance": 0.052,
+   "copy": 39.6655
+  },
+  "selection_value": 1.0081,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Slow",
+  "rune_id": "R0046",
+  "inputs": [
+   "Bind",
+   "Move"
+  ],
+  "input_ids": [
+   "R0035",
+   "R0036"
+  ],
+  "scaffold": "Bind",
+  "modifier": "Move",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 53/47",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.085,
+   "scale_modifier": 1.041
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 27 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7315,
+   "mean_rec": 0.7474,
+   "imbalance": 0.042,
+   "copy": 38.1588
+  },
+  "selection_value": 1.0239,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Person",
+  "rune_id": "R0047",
+  "inputs": [
+   "Order",
+   "Beast"
+  ],
+  "input_ids": [
+   "R0003",
+   "R0024"
+  ],
+  "scaffold": "Beast",
+  "modifier": "Order",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 50/50",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.064,
+   "scale_modifier": 1.016
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 27 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6858,
+   "mean_rec": 0.7033,
+   "imbalance": 0.017,
+   "copy": 42.7536
+  },
+  "selection_value": 0.9458,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Mind",
+  "rune_id": "R0048",
+  "inputs": [
+   "Person",
+   "Order"
+  ],
+  "input_ids": [
+   "R0047",
+   "R0003"
+  ],
+  "scaffold": "Person",
+  "modifier": "Order",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.053,
+   "scale_modifier": 1.016
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 25 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7151,
+   "mean_rec": 0.7188,
+   "imbalance": 0.0297,
+   "copy": 49.9777
+  },
+  "selection_value": 0.9146,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ego",
+  "rune_id": "R0049",
+  "inputs": [
+   "Mind",
+   "Entropy"
+  ],
+  "input_ids": [
+   "R0048",
+   "R0002"
+  ],
+  "scaffold": "Mind",
+  "modifier": "Entropy",
+  "operator_parents": [],
+  "mode_family": "AROUND",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "emission marks around scaffold",
+   "scale_scaffold": 1.069,
+   "scale_modifier": 0.23,
+   "n_marks": 6.0
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.6818,
+   "mean_rec": 0.6877,
+   "imbalance": 0.007,
+   "copy": 14.8601
+  },
+  "selection_value": 1.0187,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Self",
+  "rune_id": "R0050",
+  "inputs": [
+   "Ego",
+   "Control"
+  ],
+  "input_ids": [
+   "R0049",
+   "R0013"
+  ],
+  "scaffold": "Ego",
+  "modifier": "Control",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.789,
+   "scale_modifier": 0.299
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 40 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6932,
+   "mean_rec": 0.7248,
+   "imbalance": 0.01,
+   "copy": 24.0137
+  },
+  "selection_value": 1.0256,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "This",
+  "rune_id": "R0051",
+  "inputs": [
+   "Self",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0050",
+   "R0004"
+  ],
+  "scaffold": "Self",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "ENCLOSE",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "enclose in modifier strokes",
+   "scale_scaffold": 0.252,
+   "scale_modifier": 1.179
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "default (family not fitted)",
+  "selection_terms": {
+   "min_rec": 0.6244,
+   "mean_rec": 0.6778,
+   "imbalance": 0.0836,
+   "copy": 26.3396
+  },
+  "selection_value": 0.8796,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Plant",
+  "rune_id": "R0052",
+  "inputs": [
+   "Grow",
+   "Nature"
+  ],
+  "input_ids": [
+   "R0027",
+   "R0028"
+  ],
+  "scaffold": "Nature",
+  "modifier": "Grow",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 64/36",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.788,
+   "scale_modifier": 0.363
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7122,
+   "mean_rec": 0.7278,
+   "imbalance": 0.0088,
+   "copy": 17.909
+  },
+  "selection_value": 1.0473,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Entangled",
+  "rune_id": "R0053",
+  "inputs": [
+   "Bind",
+   "Ego"
+  ],
+  "input_ids": [
+   "R0035",
+   "R0049"
+  ],
+  "scaffold": "Ego",
+  "modifier": "Bind",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 63/37",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=0",
+   "scale_scaffold": 0.776,
+   "scale_modifier": 0.634
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7754,
+   "mean_rec": 0.7777,
+   "imbalance": 0.0187,
+   "copy": 18.2516
+  },
+  "selection_value": 1.1256,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Store",
+  "rune_id": "R0054",
+  "inputs": [
+   "Stagnancy",
+   "Control"
+  ],
+  "input_ids": [
+   "R0015",
+   "R0013"
+  ],
+  "scaffold": "Control",
+  "modifier": "Stagnancy",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.195,
+   "scale_modifier": 1.078
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6677,
+   "mean_rec": 0.6988,
+   "imbalance": 0.0541,
+   "copy": 39.6212
+  },
+  "selection_value": 0.9125,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Material",
+  "rune_id": "R0055",
+  "inputs": [
+   "Mold",
+   "Nature"
+  ],
+  "input_ids": [
+   "R0014",
+   "R0028"
+  ],
+  "scaffold": "Nature",
+  "modifier": "Mold",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 0.788,
+   "scale_modifier": 0.401
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6339,
+   "mean_rec": 0.693,
+   "imbalance": 0.0133,
+   "copy": 16.5792
+  },
+  "selection_value": 0.9471,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Violence",
+  "rune_id": "R0056",
+  "inputs": [
+   "Death",
+   "Darkness"
+  ],
+  "input_ids": [
+   "R0018",
+   "R0025"
+  ],
+  "scaffold": "Death",
+  "modifier": "Darkness",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 1.039,
+   "scale_modifier": 0.916
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7696,
+   "mean_rec": 0.7813,
+   "imbalance": 0.0126,
+   "copy": 10.5568
+  },
+  "selection_value": 1.1276,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Harm",
+  "rune_id": "R0057",
+  "inputs": [
+   "Violence",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0056",
+   "R0004"
+  ],
+  "scaffold": "Violence",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 0.692,
+   "scale_modifier": 0.442
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6425,
+   "mean_rec": 0.6537,
+   "imbalance": 0.0094,
+   "copy": 15.5682
+  },
+  "selection_value": 0.94,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Destroy",
+  "rune_id": "R0058",
+  "inputs": [
+   "Manifest",
+   "Revoke"
+  ],
+  "input_ids": [
+   "R0004",
+   "R0009"
+  ],
+  "scaffold": "Manifest",
+  "modifier": "Revoke",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 1.179,
+   "scale_modifier": 0.624
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 38 training recipes",
+  "selection_terms": {
+   "min_rec": 0.731,
+   "mean_rec": 0.7439,
+   "imbalance": 0.0528,
+   "copy": 14.0141
+  },
+  "selection_value": 1.0302,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Circumvent",
+  "rune_id": "R0059",
+  "inputs": [
+   "Destroy",
+   "Journey"
+  ],
+  "input_ids": [
+   "R0058",
+   "R0061"
+  ],
+  "scaffold": "Destroy",
+  "modifier": "Journey",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=1",
+   "scale_scaffold": 0.773,
+   "scale_modifier": 0.397
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7624,
+   "mean_rec": 0.7842,
+   "imbalance": 0.0692,
+   "copy": 15.831
+  },
+  "selection_value": 1.0653,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Destination",
+  "rune_id": "R0060",
+  "inputs": [
+   "Target",
+   "Journey"
+  ],
+  "input_ids": [
+   "R0045",
+   "R0061"
+  ],
+  "scaffold": "Journey",
+  "modifier": "Target",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 1.06,
+   "scale_modifier": 0.432
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.8186,
+   "mean_rec": 0.8241,
+   "imbalance": 0.038,
+   "copy": 18.1705
+  },
+  "selection_value": 1.1727,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Journey",
+  "rune_id": "R0061",
+  "inputs": [
+   "Time",
+   "Move"
+  ],
+  "input_ids": [
+   "R0005",
+   "R0036"
+  ],
+  "scaffold": "Time",
+  "modifier": "Move",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.118,
+   "scale_modifier": 1.041
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 28 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7398,
+   "mean_rec": 0.752,
+   "imbalance": 0.0274,
+   "copy": 36.3784
+  },
+  "selection_value": 1.0627,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Sight",
+  "rune_id": "R0062",
+  "inputs": [
+   "Light",
+   "Mind"
+  ],
+  "input_ids": [
+   "R0023",
+   "R0048"
+  ],
+  "scaffold": "Mind",
+  "modifier": "Light",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 64/36",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.802,
+   "scale_modifier": 0.276
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7953,
+   "mean_rec": 0.8198,
+   "imbalance": 0.0455,
+   "copy": 14.4001
+  },
+  "selection_value": 1.1397,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Thought",
+  "rune_id": "R0063",
+  "inputs": [
+   "Ego",
+   "Order"
+  ],
+  "input_ids": [
+   "R0049",
+   "R0003"
+  ],
+  "scaffold": "Ego",
+  "modifier": "Order",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 52/48",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.052,
+   "scale_modifier": 1.016
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 26 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7408,
+   "mean_rec": 0.7657,
+   "imbalance": 0.0178,
+   "copy": 50.4574
+  },
+  "selection_value": 0.972,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Increase",
+  "rune_id": "R0064",
+  "inputs": [
+   "Change",
+   "Light"
+  ],
+  "input_ids": [
+   "R0008",
+   "R0023"
+  ],
+  "scaffold": "Light",
+  "modifier": "Change",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.828,
+   "scale_modifier": 0.309
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.529,
+   "mean_rec": 0.6767,
+   "imbalance": 0.0428,
+   "copy": 17.6812
+  },
+  "selection_value": 0.8045,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Vibration",
+  "rune_id": "R0065",
+  "inputs": [
+   "Entangled",
+   "Move"
+  ],
+  "input_ids": [
+   "R0053",
+   "R0036"
+  ],
+  "scaffold": "Move",
+  "modifier": "Entangled",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.685,
+   "scale_modifier": 0.922
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.695,
+   "mean_rec": 0.7094,
+   "imbalance": 0.0202,
+   "copy": 13.8898
+  },
+  "selection_value": 1.0095,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Sound",
+  "rune_id": "R0066",
+  "inputs": [
+   "Mind",
+   "Vibration"
+  ],
+  "input_ids": [
+   "R0048",
+   "R0065"
+  ],
+  "scaffold": "Mind",
+  "modifier": "Vibration",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=0",
+   "scale_scaffold": 0.668,
+   "scale_modifier": 0.433
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6318,
+   "mean_rec": 0.6342,
+   "imbalance": 0.0124,
+   "copy": 13.3365
+  },
+  "selection_value": 0.9165,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Lightning",
+  "rune_id": "R0067",
+  "inputs": [
+   "Energy",
+   "Lost"
+  ],
+  "input_ids": [
+   "R0021",
+   "R0068"
+  ],
+  "scaffold": "Energy",
+  "modifier": "Lost",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 51/49",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.041,
+   "scale_modifier": 1.013
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7187,
+   "mean_rec": 0.7691,
+   "imbalance": 0.0115,
+   "copy": 26.679
+  },
+  "selection_value": 1.0768,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Lost",
+  "rune_id": "R0068",
+  "inputs": [
+   "Destination",
+   "Revoke"
+  ],
+  "input_ids": [
+   "R0060",
+   "R0009"
+  ],
+  "scaffold": "Destination",
+  "modifier": "Revoke",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 71/29",
+  "operations": {
+   "variant": "attach left",
+   "scale_scaffold": 1.15,
+   "scale_modifier": 0.323
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 7 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7503,
+   "mean_rec": 0.7676,
+   "imbalance": 0.0166,
+   "copy": 24.8076
+  },
+  "selection_value": 1.0925,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Storm",
+  "rune_id": "R0069",
+  "inputs": [
+   "Lightning",
+   "Nature"
+  ],
+  "input_ids": [
+   "R0067",
+   "R0028"
+  ],
+  "scaffold": "Nature",
+  "modifier": "Lightning",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "stack side=-1 mirror=1",
+   "scale_scaffold": 0.591,
+   "scale_modifier": 0.531
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7443,
+   "mean_rec": 0.7553,
+   "imbalance": 0.0138,
+   "copy": 15.1274
+  },
+  "selection_value": 1.0881,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Soul",
+  "rune_id": "R0070",
+  "inputs": [
+   "Ego",
+   "Energy"
+  ],
+  "input_ids": [
+   "R0049",
+   "R0021"
+  ],
+  "scaffold": "Ego",
+  "modifier": "Energy",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 58/42",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.727,
+   "scale_modifier": 0.39
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.792,
+   "mean_rec": 0.7942,
+   "imbalance": 0.0563,
+   "copy": 16.6352
+  },
+  "selection_value": 1.1128,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Vessel",
+  "rune_id": "R0071",
+  "inputs": [
+   "Store",
+   "Soul"
+  ],
+  "input_ids": [
+   "R0054",
+   "R0070"
+  ],
+  "scaffold": "Store",
+  "modifier": "Soul",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.654,
+   "scale_modifier": 0.421
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 47 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6759,
+   "mean_rec": 0.6967,
+   "imbalance": 0.0154,
+   "copy": 17.1887
+  },
+  "selection_value": 0.9889,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Repair",
+  "rune_id": "R0072",
+  "inputs": [
+   "Destroy",
+   "Reverse"
+  ],
+  "input_ids": [
+   "R0058",
+   "R0017"
+  ],
+  "scaffold": "Destroy",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 71/29",
+  "operations": {
+   "variant": "attach pair left-right",
+   "scale_scaffold": 1.114,
+   "scale_modifier": 0.312
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 8 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6706,
+   "mean_rec": 0.7041,
+   "imbalance": 0.0431,
+   "copy": 16.777
+  },
+  "selection_value": 0.9546,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Goal",
+  "rune_id": "R0073",
+  "inputs": [
+   "Destination",
+   "Mind"
+  ],
+  "input_ids": [
+   "R0060",
+   "R0048"
+  ],
+  "scaffold": "Destination",
+  "modifier": "Mind",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.15,
+   "scale_modifier": 1.016
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6725,
+   "mean_rec": 0.7308,
+   "imbalance": 0.012,
+   "copy": 31.2357
+  },
+  "selection_value": 1.0109,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Electricity",
+  "rune_id": "R0074",
+  "inputs": [
+   "Lightning",
+   "Entropy"
+  ],
+  "input_ids": [
+   "R0067",
+   "R0002"
+  ],
+  "scaffold": "Entropy",
+  "modifier": "Lightning",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 60/40",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.901,
+   "scale_modifier": 0.36
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 43 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7391,
+   "mean_rec": 0.7421,
+   "imbalance": 0.0015,
+   "copy": 12.932
+  },
+  "selection_value": 1.0886,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Idea",
+  "rune_id": "R0075",
+  "inputs": [
+   "Thought",
+   "Increase"
+  ],
+  "input_ids": [
+   "R0063",
+   "R0064"
+  ],
+  "scaffold": "Thought",
+  "modifier": "Increase",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 51/49",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.085,
+   "scale_modifier": 1.044
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 31 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6772,
+   "mean_rec": 0.7025,
+   "imbalance": 0.02,
+   "copy": 40.2032
+  },
+  "selection_value": 0.9534,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Liquid",
+  "rune_id": "R0076",
+  "inputs": [
+   "Mold",
+   "Water"
+  ],
+  "input_ids": [
+   "R0014",
+   "R0031"
+  ],
+  "scaffold": "Water",
+  "modifier": "Mold",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 73/27",
+  "operations": {
+   "variant": "attach left",
+   "scale_scaffold": 1.145,
+   "scale_modifier": 0.33
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 5 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5709,
+   "mean_rec": 0.6624,
+   "imbalance": 0.012,
+   "copy": 22.047
+  },
+  "selection_value": 0.8651,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Blood",
+  "rune_id": "R0077",
+  "inputs": [
+   "Liquid",
+   "Beast"
+  ],
+  "input_ids": [
+   "R0076",
+   "R0024"
+  ],
+  "scaffold": "Beast",
+  "modifier": "Liquid",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 67/33",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=0",
+   "scale_scaffold": 0.798,
+   "scale_modifier": 0.454
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7296,
+   "mean_rec": 0.742,
+   "imbalance": 0.0219,
+   "copy": 18.7712
+  },
+  "selection_value": 1.0587,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Name",
+  "rune_id": "R0078",
+  "inputs": [
+   "Ego",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0049",
+   "R0004"
+  ],
+  "scaffold": "Ego",
+  "modifier": "Manifest",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 65/35",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.873,
+   "scale_modifier": 0.451
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 40 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6616,
+   "mean_rec": 0.7078,
+   "imbalance": 0.025,
+   "copy": 20.7026
+  },
+  "selection_value": 0.9705,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Copy",
+  "rune_id": "R0079",
+  "inputs": [
+   "Increase",
+   "Increase"
+  ],
+  "input_ids": [
+   "R0064",
+   "R0064"
+  ],
+  "scaffold": "Increase",
+  "modifier": "Increase",
+  "operator_parents": [],
+  "mode_family": "SELF",
+  "ruling_source": "same parent twice (unreviewed: generic self-juxtaposition)",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 0.549,
+   "scale_modifier": 0.549
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 47 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7854,
+   "mean_rec": 0.7854,
+   "imbalance": 0.0068,
+   "copy": 16.6594
+  },
+  "selection_value": 1.1512,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Community",
+  "rune_id": "R0081",
+  "inputs": [
+   "People",
+   "Idea"
+  ],
+  "input_ids": [
+   "R0080",
+   "R0075"
+  ],
+  "scaffold": "Idea",
+  "modifier": "People",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.813,
+   "scale_modifier": 0.514
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7574,
+   "mean_rec": 0.7582,
+   "imbalance": 0.0267,
+   "copy": 18.5103
+  },
+  "selection_value": 1.0898,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Government",
+  "rune_id": "R0082",
+  "inputs": [
+   "Control",
+   "Community"
+  ],
+  "input_ids": [
+   "R0013",
+   "R0081"
+  ],
+  "scaffold": "Community",
+  "modifier": "Control",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=1",
+   "scale_scaffold": 0.671,
+   "scale_modifier": 0.513
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6759,
+   "mean_rec": 0.7091,
+   "imbalance": 0.0337,
+   "copy": 19.3026
+  },
+  "selection_value": 0.9768,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Family",
+  "rune_id": "R0083",
+  "inputs": [
+   "Blood",
+   "Mind"
+  ],
+  "input_ids": [
+   "R0077",
+   "R0048"
+  ],
+  "scaffold": "Mind",
+  "modifier": "Blood",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 51/49",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.069,
+   "scale_modifier": 1.028
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.696,
+   "mean_rec": 0.7037,
+   "imbalance": 0.0244,
+   "copy": 52.0621
+  },
+  "selection_value": 0.8773,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Dissect",
+  "rune_id": "R0084",
+  "inputs": [
+   "Destroy",
+   "Bind"
+  ],
+  "input_ids": [
+   "R0058",
+   "R0035"
+  ],
+  "scaffold": "Destroy",
+  "modifier": "Bind",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 61/39",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.836,
+   "scale_modifier": 0.271
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7316,
+   "mean_rec": 0.7414,
+   "imbalance": 0.0183,
+   "copy": 20.9078
+  },
+  "selection_value": 1.064,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Love",
+  "rune_id": "R0085",
+  "inputs": [
+   "Dissect",
+   "Family"
+  ],
+  "input_ids": [
+   "R0084",
+   "R0083"
+  ],
+  "scaffold": "Family",
+  "modifier": "Dissect",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "creator notes (reviewed case)",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.069,
+   "scale_modifier": 1.013
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.741,
+   "mean_rec": 0.759,
+   "imbalance": 0.0207,
+   "copy": 58.9992
+  },
+  "selection_value": 0.9002,
+  "seed": null,
+  "split": "reviewed_dev"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Apathy",
+  "rune_id": "R0086",
+  "inputs": [
+   "Love",
+   "Reverse"
+  ],
+  "input_ids": [
+   "R0085",
+   "R0017"
+  ],
+  "scaffold": "Love",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "stack side=1 mirror=1",
+   "scale_scaffold": 0.68,
+   "scale_modifier": 0.851
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 39 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7454,
+   "mean_rec": 0.7659,
+   "imbalance": 0.0453,
+   "copy": 14.2953
+  },
+  "selection_value": 1.063,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Weakness",
+  "rune_id": "R0087",
+  "inputs": [
+   "Fear",
+   "Self"
+  ],
+  "input_ids": [
+   "R0088",
+   "R0050"
+  ],
+  "scaffold": "Self",
+  "modifier": "Fear",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 62/38",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.772,
+   "scale_modifier": 0.293
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6933,
+   "mean_rec": 0.7313,
+   "imbalance": 0.0029,
+   "copy": 20.6872
+  },
+  "selection_value": 1.0361,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Fear",
+  "rune_id": "R0088",
+  "inputs": [
+   "Dissect",
+   "Violence"
+  ],
+  "input_ids": [
+   "R0084",
+   "R0056"
+  ],
+  "scaffold": "Violence",
+  "modifier": "Dissect",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 53/47",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.107,
+   "scale_modifier": 1.013
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 29 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7223,
+   "mean_rec": 0.7486,
+   "imbalance": 0.0041,
+   "copy": 37.316
+  },
+  "selection_value": 1.0597,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Trust",
+  "rune_id": "R0089",
+  "inputs": [
+   "Dissect",
+   "Love"
+  ],
+  "input_ids": [
+   "R0084",
+   "R0085"
+  ],
+  "scaffold": "Dissect",
+  "modifier": "Love",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 56/44",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=0",
+   "scale_scaffold": 1.018,
+   "scale_modifier": 0.578
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7435,
+   "mean_rec": 0.7551,
+   "imbalance": 0.0187,
+   "copy": 13.298
+  },
+  "selection_value": 1.0824,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Strength",
+  "rune_id": "R0090",
+  "inputs": [
+   "Love",
+   "Self"
+  ],
+  "input_ids": [
+   "R0085",
+   "R0050"
+  ],
+  "scaffold": "Self",
+  "modifier": "Love",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=-1 mirror=1",
+   "scale_scaffold": 0.772,
+   "scale_modifier": 0.272
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 5.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7286,
+   "mean_rec": 0.7409,
+   "imbalance": 0.0076,
+   "copy": 19.1906
+  },
+  "selection_value": 1.0715,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Courage",
+  "rune_id": "R0091",
+  "inputs": [
+   "Love",
+   "Power"
+  ],
+  "input_ids": [
+   "R0085",
+   "R0012"
+  ],
+  "scaffold": "Power",
+  "modifier": "Love",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 55/45",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.088,
+   "scale_modifier": 1.034
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7625,
+   "mean_rec": 0.7745,
+   "imbalance": 0.0415,
+   "copy": 38.1413
+  },
+  "selection_value": 1.0691,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Intent",
+  "rune_id": "R0092",
+  "inputs": [
+   "Goal",
+   "Move"
+  ],
+  "input_ids": [
+   "R0073",
+   "R0036"
+  ],
+  "scaffold": "Move",
+  "modifier": "Goal",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 52/48",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.096,
+   "scale_modifier": 1.056
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 27 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7511,
+   "mean_rec": 0.7728,
+   "imbalance": 0.0657,
+   "copy": 34.9444
+  },
+  "selection_value": 1.0568,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Succeed",
+  "rune_id": "R0093",
+  "inputs": [
+   "Destination",
+   "Intent"
+  ],
+  "input_ids": [
+   "R0060",
+   "R0092"
+  ],
+  "scaffold": "Destination",
+  "modifier": "Intent",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 65/35",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=1",
+   "scale_scaffold": 0.862,
+   "scale_modifier": 0.268
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7728,
+   "mean_rec": 0.7801,
+   "imbalance": 0.01,
+   "copy": 21.5318
+  },
+  "selection_value": 1.1328,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Obtain",
+  "rune_id": "R0094",
+  "inputs": [
+   "Succeed",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0093",
+   "R0004"
+  ],
+  "scaffold": "Manifest",
+  "modifier": "Succeed",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 50/50",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.179,
+   "scale_modifier": 1.041
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 28 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6577,
+   "mean_rec": 0.6974,
+   "imbalance": 0.0239,
+   "copy": 19.555
+  },
+  "selection_value": 0.9674,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Void",
+  "rune_id": "R0095",
+  "inputs": [
+   "Apathy",
+   "Manifest"
+  ],
+  "input_ids": [
+   "R0086",
+   "R0004"
+  ],
+  "scaffold": "Manifest",
+  "modifier": "Apathy",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 60/40",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 0.884,
+   "scale_modifier": 0.278
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 43 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7275,
+   "mean_rec": 0.7363,
+   "imbalance": 0.0207,
+   "copy": 22.0342
+  },
+  "selection_value": 1.0549,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Apprehension",
+  "rune_id": "R0096",
+  "inputs": [
+   "Weakness",
+   "Stagnancy"
+  ],
+  "input_ids": [
+   "R0087",
+   "R0015"
+  ],
+  "scaffold": "Stagnancy",
+  "modifier": "Weakness",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=0",
+   "scale_scaffold": 1.135,
+   "scale_modifier": 1.051
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6719,
+   "mean_rec": 0.6801,
+   "imbalance": 0.0291,
+   "copy": 32.4661
+  },
+  "selection_value": 0.9678,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Envy",
+  "rune_id": "R0097",
+  "inputs": [
+   "Intent",
+   "Steal"
+  ],
+  "input_ids": [
+   "R0092",
+   "R0100"
+  ],
+  "scaffold": "Steal",
+  "modifier": "Intent",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 52/48",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.096,
+   "scale_modifier": 1.02
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 31 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7321,
+   "mean_rec": 0.7651,
+   "imbalance": 0.0244,
+   "copy": 45.8476
+  },
+  "selection_value": 0.9918,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Hostility",
+  "rune_id": "R0098",
+  "inputs": [
+   "Intent",
+   "Violence"
+  ],
+  "input_ids": [
+   "R0092",
+   "R0056"
+  ],
+  "scaffold": "Violence",
+  "modifier": "Intent",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.83,
+   "scale_modifier": 0.276
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7625,
+   "mean_rec": 0.773,
+   "imbalance": 0.0195,
+   "copy": 12.2059
+  },
+  "selection_value": 1.1095,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Exploit",
+  "rune_id": "R0099",
+  "inputs": [
+   "Hostility",
+   "Obtain"
+  ],
+  "input_ids": [
+   "R0098",
+   "R0094"
+  ],
+  "scaffold": "Obtain",
+  "modifier": "Hostility",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 52/48",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.109,
+   "scale_modifier": 1.059
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.731,
+   "mean_rec": 0.7352,
+   "imbalance": 0.0321,
+   "copy": 38.5978
+  },
+  "selection_value": 1.0238,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Steal",
+  "rune_id": "R0100",
+  "inputs": [
+   "Exploit",
+   "Obtain"
+  ],
+  "input_ids": [
+   "R0099",
+   "R0094"
+  ],
+  "scaffold": "Obtain",
+  "modifier": "Exploit",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 57/43",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.693,
+   "scale_modifier": 0.669
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 46 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6869,
+   "mean_rec": 0.7069,
+   "imbalance": 0.008,
+   "copy": 11.6535
+  },
+  "selection_value": 1.0124,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Give",
+  "rune_id": "R0101",
+  "inputs": [
+   "Steal",
+   "Reverse"
+  ],
+  "input_ids": [
+   "R0100",
+   "R0017"
+  ],
+  "scaffold": "Steal",
+  "modifier": "Reverse",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 59/41",
+  "operations": {
+   "variant": "stack side=1 mirror=0",
+   "scale_scaffold": 0.685,
+   "scale_modifier": 0.851
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 42 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6966,
+   "mean_rec": 0.7224,
+   "imbalance": 0.0159,
+   "copy": 16.5038
+  },
+  "selection_value": 1.0219,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Dedicate",
+  "rune_id": "R0102",
+  "inputs": [
+   "Give",
+   "Self"
+  ],
+  "input_ids": [
+   "R0101",
+   "R0050"
+  ],
+  "scaffold": "Self",
+  "modifier": "Give",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.029,
+   "scale_modifier": 1.034
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 31 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7123,
+   "mean_rec": 0.7327,
+   "imbalance": 0.0136,
+   "copy": 43.8219
+  },
+  "selection_value": 0.9822,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Steam",
+  "rune_id": "R0103",
+  "inputs": [
+   "Water",
+   "Fire"
+  ],
+  "input_ids": [
+   "R0031",
+   "R0032"
+  ],
+  "scaffold": "Water",
+  "modifier": "Fire",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 71/29",
+  "operations": {
+   "variant": "attach left",
+   "scale_scaffold": 1.145,
+   "scale_modifier": 0.339
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 5 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6573,
+   "mean_rec": 0.6856,
+   "imbalance": 0.0431,
+   "copy": 31.976
+  },
+  "selection_value": 0.932,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Earth",
+  "rune_id": "R0104",
+  "inputs": [
+   "Nature",
+   "Nature"
+  ],
+  "input_ids": [
+   "R0028",
+   "R0028"
+  ],
+  "scaffold": "Nature",
+  "modifier": "Nature",
+  "operator_parents": [],
+  "mode_family": "SELF",
+  "ruling_source": "same parent twice (unreviewed: generic self-juxtaposition)",
+  "operations": {
+   "variant": "stack side=-1 mirror=0",
+   "scale_scaffold": 0.591,
+   "scale_modifier": 0.591
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 44 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7534,
+   "mean_rec": 0.7534,
+   "imbalance": 0.017,
+   "copy": 12.7719
+  },
+  "selection_value": 1.0932,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Mud",
+  "rune_id": "R0105",
+  "inputs": [
+   "Water",
+   "Earth"
+  ],
+  "input_ids": [
+   "R0031",
+   "R0104"
+  ],
+  "scaffold": "Water",
+  "modifier": "Earth",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 74/26",
+  "operations": {
+   "variant": "attach pair left-right",
+   "scale_scaffold": 1.145,
+   "scale_modifier": 0.329
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 5 training recipes",
+  "selection_terms": {
+   "min_rec": 0.673,
+   "mean_rec": 0.7009,
+   "imbalance": 0.0277,
+   "copy": 13.1333
+  },
+  "selection_value": 0.9707,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ceramic",
+  "rune_id": "R0106",
+  "inputs": [
+   "Heat",
+   "Mud"
+  ],
+  "input_ids": [
+   "R0022",
+   "R0105"
+  ],
+  "scaffold": "Heat",
+  "modifier": "Mud",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 53/47",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=1",
+   "scale_scaffold": 1.077,
+   "scale_modifier": 1.046
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 31 training recipes",
+  "selection_terms": {
+   "min_rec": 0.5731,
+   "mean_rec": 0.6939,
+   "imbalance": 0.0489,
+   "copy": 41.7513
+  },
+  "selection_value": 0.8042,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ichor",
+  "rune_id": "R0107",
+  "inputs": [
+   "Liquid",
+   "Energy"
+  ],
+  "input_ids": [
+   "R0076",
+   "R0021"
+  ],
+  "scaffold": "Energy",
+  "modifier": "Liquid",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 61/39",
+  "operations": {
+   "variant": "juxtapose side=1 mirror=0",
+   "scale_scaffold": 0.781,
+   "scale_modifier": 0.454
+  },
+  "theta": {
+   "ratio_m": 0.75,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7451,
+   "mean_rec": 0.7737,
+   "imbalance": 0.0542,
+   "copy": 28.6013
+  },
+  "selection_value": 1.0577,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ocean",
+  "rune_id": "R0108",
+  "inputs": [
+   "Water",
+   "Life"
+  ],
+  "input_ids": [
+   "R0031",
+   "R0006"
+  ],
+  "scaffold": "Water",
+  "modifier": "Life",
+  "operator_parents": [],
+  "mode_family": "IA",
+  "ruling_source": "target-free ink share 69/31",
+  "operations": {
+   "variant": "attach left",
+   "scale_scaffold": 1.145,
+   "scale_modifier": 0.317
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 1.2,
+   "att": 0.3,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 4 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7261,
+   "mean_rec": 0.7319,
+   "imbalance": 0.0218,
+   "copy": 23.6277
+  },
+  "selection_value": 1.0452,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Thunder",
+  "rune_id": "R0109",
+  "inputs": [
+   "Sound",
+   "Lightning"
+  ],
+  "input_ids": [
+   "R0066",
+   "R0067"
+  ],
+  "scaffold": "Sound",
+  "modifier": "Lightning",
+  "operator_parents": [],
+  "mode_family": "JS",
+  "ruling_source": "target-free ink share 65/35",
+  "operations": {
+   "variant": "juxtapose side=-1 mirror=1",
+   "scale_scaffold": 0.732,
+   "scale_modifier": 0.48
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.75,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 45 training recipes",
+  "selection_terms": {
+   "min_rec": 0.6584,
+   "mean_rec": 0.7104,
+   "imbalance": 0.0368,
+   "copy": 19.671
+  },
+  "selection_value": 0.9567,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Hinder",
+  "rune_id": "R0110",
+  "inputs": [
+   "Grow",
+   "Slow"
+  ],
+  "input_ids": [
+   "R0027",
+   "R0046"
+  ],
+  "scaffold": "Slow",
+  "modifier": "Grow",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 53/47",
+  "operations": {
+   "variant": "superimpose rot180=1 mirror=0",
+   "scale_scaffold": 1.059,
+   "scale_modifier": 1.034
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.785,
+   "mean_rec": 0.7869,
+   "imbalance": 0.0213,
+   "copy": 44.2789
+  },
+  "selection_value": 1.0707,
+  "seed": null,
+  "split": "unreviewed"
+ },
+ {
+  "version": "v0.9-composition-A",
+  "status": "experimental",
+  "rune": "Ignorance",
+  "rune_id": "R0111",
+  "inputs": [
+   "Fear",
+   "Hostility"
+  ],
+  "input_ids": [
+   "R0088",
+   "R0098"
+  ],
+  "scaffold": "Hostility",
+  "modifier": "Fear",
+  "operator_parents": [],
+  "mode_family": "SUP",
+  "ruling_source": "target-free ink share 54/46",
+  "operations": {
+   "variant": "superimpose rot180=0 mirror=1",
+   "scale_scaffold": 1.115,
+   "scale_modifier": 1.114
+  },
+  "theta": {
+   "ratio_m": 1.0,
+   "gap": 2.0,
+   "inset": 0.95,
+   "att": 0.35,
+   "sup": 0.95,
+   "level": 1
+  },
+  "theta_fit": "grouped LOO on 30 training recipes",
+  "selection_terms": {
+   "min_rec": 0.7295,
+   "mean_rec": 0.7299,
+   "imbalance": 0.0186,
+   "copy": 38.3765
+  },
+  "selection_value": 1.0349,
+  "seed": null,
+  "split": "unreviewed"
+ }
+]

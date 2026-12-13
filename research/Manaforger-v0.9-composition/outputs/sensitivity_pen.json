@@ -1,0 +1,21 @@
+{
+ "note": "Sensitivity only (not a headline result): re-score pen-rendered systems with the pen weight matched to the\ncorpus median relative stroke weight (0.057 x 80-unit extent = 4.56) instead of 2.8. Tests how much of every\nsystem's score is lost to the thin pen under the ink-bbox normalisation of the approved score.",
+ "mean_score_all_104": {
+  "v0.9": {
+   "pen_2_8": 12.746018563448157,
+   "pen_4_56": 12.726450255559485
+  },
+  "v0.8": {
+   "pen_2_8": 13.078620196031684,
+   "pen_4_56": 12.93316819605165
+  },
+  "scaffold_copy_pen": {
+   "pen_2_8": 12.02002587426367,
+   "pen_4_56": 12.206382619784124
+  },
+  "random_control": {
+   "pen_2_8": 12.964815710968391,
+   "pen_4_56": 12.930663853539148
+  }
+ }
+}
